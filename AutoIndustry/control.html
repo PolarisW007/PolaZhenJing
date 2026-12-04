@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="以北美 2020 年款 911 Carrera S Coupé 为案例，图解七大系统、水平对置发动机与座舱。">
+  <meta name="author" content="熾駒 Polaris">
+  <title>转向、制动与车辆运动控制 · 保时捷 911 整车构造与原理图解 · PolaZhenjing</title>
+  <link rel="stylesheet" href="assets/reader.css">
+  <script src="assets/reader.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a>
+    <a class="collection" href="index.html">汽车工业</a>
+    <a class="top-contents" href="index.html#book-catalog">全书目录</a>
+  </div>
+</div>
+<main id="main-content" class="layout">
+
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary>章节导航</summary>
+        <nav aria-label="全书章节"><ul><li><a href="index.html"><span class="chapter-no">00</span><span>整车总览</span></a></li>
+<li><a href="body.html"><span class="chapter-no">01</span><span>车身与承载结构</span></a></li>
+<li><a href="engine.html"><span class="chapter-no">02</span><span>发动机本体</span></a></li>
+<li><a href="transmission.html"><span class="chapter-no">03</span><span>传动系统</span></a></li>
+<li><a href="suspension.html"><span class="chapter-no">04</span><span>悬架、车轮与轮胎</span></a></li>
+<li><a href="control.html" aria-current="page"><span class="chapter-no">05</span><span>转向、制动与车辆运动控制</span></a></li>
+<li><a href="electronics.html"><span class="chapter-no">06</span><span>电气电子系统</span></a></li>
+<li><a href="thermal.html"><span class="chapter-no">07</span><span>发动机辅助系统与座舱暖通</span></a></li>
+<li><a href="cabin.html"><span class="chapter-no">座舱</span><span>座舱与用车体验</span></a></li>
+<li><a href="appendix.html"><span class="chapter-no">附录</span><span>附录与视频出处</span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary>本章目录</summary>
+        <nav aria-label="页内目录"><ul><li><a href="#chapter5">5 转向、制动与车辆运动控制</a></li>
+<li><a href="#section19">5.1 转向柱 齿条与车轮转角</a></li>
+<li><a href="#section20">5.2 液压制动与卡钳</a></li>
+<li><a href="#section22">5.3 制动盘的力矩与散热</a></li>
+<li><a href="#section21">5.4 轮速 ABS 与稳定控制</a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader" aria-label="转向、制动与车辆运动控制">
+      <p class="reference-line"><strong>第 5 章　</strong><a href="index.html#contents">目录</a></p>
+<h1 id="chapter5"><strong>5　转向、制动与车辆运动控制</strong></h1>
+<p>方向盘通过转向柱和齿条改变前轮方向。踩制动踏板时，液压经管路传到各轮卡钳，使摩擦片夹紧制动盘。轮速、转向和车身运动信号则供 ABS 与 PSM 控制使用。</p>
+<div class="figure-grid"><figure id="fig-181"><a class="figure-media" href="assets/media/22a9ebc230ef44a5.webp" data-zoom aria-label="放大图像：图 181  前桥转向助力机构近照"><img src="assets/media/22a9ebc230ef44a5.webp" width="751" height="386" loading="lazy" decoding="async" alt="图 181  前桥转向助力机构近照"></a><figcaption><p class="figure-title"><strong>图 181　前桥转向助力机构近照</strong></p><p class="figure-credit">沿前轴横向找助力电机、齿条和两侧的转向拉杆。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=84" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:24</a></p></figcaption></figure>
+<figure id="fig-182"><a class="figure-media" href="assets/media/d548bcfc8705002a.webp" data-zoom aria-label="放大图像：图 182  卡钳与制动盘的装配位置"><img src="assets/media/d548bcfc8705002a.webp" width="751" height="386" loading="lazy" decoding="async" alt="图 182  卡钳与制动盘的装配位置"></a><figcaption><p class="figure-title"><strong>图 182　卡钳与制动盘的装配位置</strong></p><p class="figure-credit">卡钳横跨制动盘外缘，液压力经活塞和摩擦片作用到盘面。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=96" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:36</a></p></figcaption></figure></div>
+<p>看转向先找方向盘、齿条和轮架。看制动先顺踏板、主缸和管路找到卡钳，再看轮速反馈怎样使液压单元对各轮增压、保压或减压。</p>
+<h3 id="section-6"><strong>本章部件与路径</strong></h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>小节</strong></p></th><th scope="col"><p><strong>沿哪条路径读</strong></p></th></tr></thead><tbody><tr><td><p class="reference-line"><a href="#section19"><strong>5.1　转向柱 齿条与车轮转角</strong></a></p></td><td><p>方向盘 → 转向柱 → 齿条 → 轮架</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section20"><strong>5.2　液压制动与卡钳</strong></a></p></td><td><p>踏板 → 主缸 → 卡钳 → 制动盘</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section22"><strong>5.3　制动盘的力矩与散热</strong></a></p></td><td><p>轮端制动力矩 → 盘体储热 → 空气</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section21"><strong>5.4　轮速 ABS 与稳定控制</strong></a></p></td><td><p>轮速 → 控制器 → 阀体 → 各轮制动压力</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><strong>继续看　</strong><a href="suspension.html#section17">轮端定位与悬架</a>　<a href="electronics.html#section24">传感器、控制器与车内网络</a></p>
+<p class="reference-line"><strong>5.1　转向、制动与车辆运动控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section19"><strong>5.1　转向柱 齿条与车轮转角</strong></h2>
+<p>方向盘的旋转经转向柱和中间轴传到转向机。小齿轮带动齿条左右平移，拉杆再推动转向节，使前轮转向。电助力机构辅助这一路机械传动。</p>
+<figure id="fig-183"><a class="figure-media" href="assets/media/50eac07267cce748.webp" data-zoom aria-label="放大图像：图 183  方向盘至左右转向节的主要机构  ·  构造示意"><img src="assets/media/50eac07267cce748.webp" width="1280" height="342" loading="lazy" decoding="async" alt="图 183  方向盘至左右转向节的主要机构  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 183　方向盘至左右转向节的主要机构</strong>　·　构造示意</p></figcaption></figure>
+<p>在拆下的转向机构上沿着中间壳体、两侧防尘套和球头找力的去向。转向柱附近的时钟弹簧保持方向盘电连接。选装后轴转向另有独立执行器。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>方向盘骨架与花键</strong></p></td><td><p>承接手的扭矩，把角位移交给转向柱。</p></td></tr>
+<tr><td><p><strong>可溃缩转向柱与万向节</strong></p></td><td><p>绕开车身部件传力，并在符合条件的碰撞中允许轴向缩短。</p></td></tr>
+<tr><td><p><strong>扭矩与角度检测</strong></p></td><td><p>扭矩检测估计驾驶员用力，方向盘角信息还供稳定控制使用。</p></td></tr>
+<tr><td><p><strong>小齿轮、齿条和导向件</strong></p></td><td><p>把旋转变成直线。Carrera S 采用可变比电动助力，中央附近与大角度区传动比不同。</p></td></tr>
+<tr><td><p><strong>助力电机与减速传动</strong></p></td><td><p>按控制器指令叠加输出。标定还要应付低速大负荷和高温。</p></td></tr>
+<tr><td><p><strong>内拉杆、外球头与防尘套</strong></p></td><td><p>横移通过拉杆传到转向节，允许悬架相对运动。防尘套保护齿条端及关节。</p></td></tr>
+<tr><td><p><strong>转向节臂与主销几何</strong></p></td><td><p>决定拉杆力如何变成车轮转角，也影响回正和路面反馈。</p></td></tr>
+<tr><td><p><strong>时钟弹簧或旋转连接件</strong></p></td><td><p>方向盘转动时维持线缆连接，服务按键、喇叭或约束系统。具体模块按车型。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual19">部件照片与拆解画面</a></p>
+<p id="visual19" class="reference-line"><strong>5.1　转向柱 齿条与车轮转角</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>总成与安装位置</strong></h3>
+<div class="figure-grid"><figure id="fig-184"><a class="figure-media" href="assets/media/ee622da455d10864.webp" data-zoom aria-label="放大图像：图 184  前桥转向助力机构近照  ·  992 前轴展示件"><img src="assets/media/ee622da455d10864.webp" width="816" height="406" loading="lazy" decoding="async" alt="图 184  前桥转向助力机构近照  ·  992 前轴展示件"></a><figcaption><p class="figure-title"><strong>图 184　前桥转向助力机构近照</strong>　·　992 前轴展示件</p><p class="figure-credit">电机与横向转向机构集成，电线接到助力系统。轴上方的万向节属于半轴。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=84" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:24</a></p></figcaption></figure>
+<figure id="fig-185"><a class="figure-media" href="assets/media/2f5ae8e57eea33c1.webp" data-zoom aria-label="放大图像：图 185  转向柱总成  ·  Black Gold · 992.1 拆车"><img src="assets/media/2f5ae8e57eea33c1.webp" width="816" height="406" loading="lazy" decoding="async" alt="图 185  转向柱总成  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 185　转向柱总成</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">轴向支撑、花键连接与车内外安装界面的实物位置。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-steering-column" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-186"><a class="figure-media" href="assets/media/9441ba1a84f65c29.webp" data-zoom aria-label="放大图像：图 186  带助力机构的转向机  ·  Black Gold · 992.1 拆车"><img src="assets/media/9441ba1a84f65c29.webp" width="816" height="406" loading="lazy" decoding="async" alt="图 186  带助力机构的转向机  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 186　带助力机构的转向机</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">看中央壳体、两侧防尘套及拉杆。防尘套里面才是齿条运动区和内球节。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-steering-rack" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-187"><a class="figure-media" href="assets/media/4fdf763855030871.webp" data-zoom aria-label="放大图像：图 187  转向柱组合开关与时钟弹簧  ·  Black Gold · 992.1 拆车"><img src="assets/media/4fdf763855030871.webp" width="816" height="406" loading="lazy" decoding="async" alt="图 187  转向柱组合开关与时钟弹簧  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 187　转向柱组合开关与时钟弹簧</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">中孔对着转向轴，内部柔性连接随方向盘转动并保持电路导通。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-steering-column-switch-levers-clockspring" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-188"><a class="figure-media" href="assets/media/24db3486ad43dabe.webp" data-zoom aria-label="放大图像：图 188  转向柱调节开关  ·  Black Gold · 992.1 拆车"><img src="assets/media/24db3486ad43dabe.webp" width="816" height="406" loading="lazy" decoding="async" alt="图 188  转向柱调节开关  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 188　转向柱调节开关</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">控制调节执行件。方向盘向轮架传递转角仍沿柱轴和齿条。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-steering-column-adjustment-switch" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section19">回到本节原理</a></p>
+<p class="reference-line"><strong>5.2　转向、制动与车辆运动控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section20"><strong>5.2　液压制动与卡钳</strong></h2>
+<p>踏板和助力机构推主缸，压力沿制动管路送到轮端。卡钳活塞把摩擦片压向转动的制动盘，车辆的动能主要转化成热。</p>
+<figure id="fig-189"><a class="figure-media" href="assets/media/fd04a841b5777e25.webp" data-zoom aria-label="放大图像：图 189  液压回路和固定式卡钳简化剖面  ·  构造示意"><img src="assets/media/fd04a841b5777e25.webp" width="1280" height="342" loading="lazy" decoding="async" alt="图 189  液压回路和固定式卡钳简化剖面  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 189　液压回路和固定式卡钳简化剖面</strong>　·　构造示意</p></figcaption></figure>
+<p>卡钳跨在盘的外缘。识别固定卡钳时看对置活塞和摩擦片的相对方向，识别轮端时看制动盘如何固定到轮毂。驻车制动另有电动执行件。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>踏板、枢轴与踏板检测</strong></p></td><td><p>驾驶员施力并提出减速要求。枢轴和踏板臂的杠杆比决定脚感的一部分。</p></td></tr>
+<tr><td><p><strong>电动制动助力器</strong></p></td><td><p>用电执行助力。同期 Porsche 技术资料明确 992 从气动方案改为电动助力。</p></td></tr>
+<tr><td><p><strong>储液罐与串列主缸</strong></p></td><td><p>储液补偿液量，两组主缸回路提供液压源。分路方式须核对维修资料。</p></td></tr>
+<tr><td><p><strong>硬管、软管和接头</strong></p></td><td><p>静止段用管路，轮端用能随转向和跳动弯曲的软管。系统密封很关键。</p></td></tr>
+<tr><td><p><strong>液压控制单元</strong></p></td><td><p>通过阀和回油泵管理各回路压力，正常制动与电子干预共享液压边界。</p></td></tr>
+<tr><td><p><strong>固定卡钳、对置活塞与方形密封圈</strong></p></td><td><p>活塞把片压向盘，密封圈保住压力并帮助释放后微量回位。</p></td></tr>
+<tr><td><p><strong>摩擦片、背板、导向销与弹簧片</strong></p></td><td><p>摩擦材料与盘接触，背板传力，导向与弹簧部件负责定位、抑制异响。</p></td></tr>
+<tr><td><p><strong>盘帽、摩擦环与通风道</strong></p></td><td><p>盘帽连接轮毂，摩擦环吸热，通风结构促进空气带走热。</p></td></tr>
+<tr><td><p><strong>磨耗传感器及电子驻车装置</strong></p></td><td><p>磨耗传感器提示片厚达到界限附近。驻车装置用于稳住静止车辆。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual20">部件照片与拆解画面</a>　<a href="#section22">5.3 制动盘散热</a>　<a href="#section21">5.4 ABS</a>　<a href="#seriesChassis">两条控制路径</a></p>
+<p id="seriesChassis" class="reference-line"><strong>5.2　液压制动与卡钳　</strong><a href="#section20">本节原理</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>从方向盘和制动踏板到轮端</strong></h3>
+<p>驾驶者转动方向盘，转向柱把旋转送到齿条小齿轮，齿条带动横拉杆改变前轮转角。踩制动踏板时，主缸将推力变成液压，制动管把压力送到固定卡钳，活塞推动摩擦片夹紧制动盘。转向与制动都在轮胎接地处形成力。</p>
+<div class="figure-grid"><figure id="fig-190"><a class="figure-media" href="assets/media/ac78525e45ff247b.webp" data-zoom aria-label="放大图像：图 190  方向盘和转向拉杆  ·  通用原理"><img src="assets/media/ac78525e45ff247b.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 190  方向盘和转向拉杆  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 190　方向盘和转向拉杆</strong>　·　通用原理</p><p class="figure-credit">模型用红色表示转向件，结构教学车的零件位置不能直接套到 911。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2&amp;t=436" target="_blank" rel="noopener noreferrer">CARinfo3D　P02　07:16</a></p></figcaption></figure>
+<figure id="fig-191"><a class="figure-media" href="assets/media/4f816125dddf0ced.webp" data-zoom aria-label="放大图像：图 191  从制动踏板沿液压管走到四轮  ·  通用原理"><img src="assets/media/4f816125dddf0ced.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 191  从制动踏板沿液压管走到四轮  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 191　从制动踏板沿液压管走到四轮</strong>　·　通用原理</p><p class="figure-credit">从前部主缸到各轮，观察硬管和轮端制动器。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2&amp;t=446" target="_blank" rel="noopener noreferrer">CARinfo3D　P02　07:26</a></p></figcaption></figure>
+<figure id="fig-192"><a class="figure-media" href="assets/media/e0d33d5886b5a2cf.webp" data-zoom aria-label="放大图像：图 192  几类控制集中在同一辆车上  ·  通用原理"><img src="assets/media/e0d33d5886b5a2cf.webp" width="1050" height="578" loading="lazy" decoding="async" alt="图 192  几类控制集中在同一辆车上  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 192　几类控制集中在同一辆车上</strong>　·　通用原理</p><p class="figure-credit">动画同时标出转向、制动、发动机与传动控制。图中前置动力总成只用于示意各控制路径。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2" target="_blank" rel="noopener noreferrer">CARinfo3D｜随文截图</a></p></figcaption></figure></div>
+<p>Carrera S 用可变传动比的电动机械助力转向。原厂标准前后制动盘直径同为 350 mm，前卡钳六活塞，后卡钳四活塞。制动分配还与活塞面积、液压和控制有关。临近单轮抱死时，ABS 通过阀体调节该轮制动压力，给轮胎保留转向所需的侧向力。</p>
+<p class="reference-line"><strong>继续看　</strong><a href="https://newsroom.porsche.com/dam/jcr%3Ad5712d5c-b376-41d9-8201-09731162e143/2020_911_Carrera_S_and_911_Carrera_4S_US_specifications.pdf" target="_blank" rel="noopener noreferrer">标准制动和转向原厂数据</a>　<a href="#section21">轮速、ABS 与稳定控制</a></p>
+<p id="visual20" class="reference-line"><strong>5.2　液压制动与卡钳</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>卡钳、主缸与供液部件</strong></h3>
+<div class="figure-grid"><figure id="fig-193"><a class="figure-media" href="assets/media/e9b4a3fec2f81296.webp" data-zoom aria-label="放大图像：图 193  卡钳与制动盘的装配位置  ·  992 轮端剖拆实拍"><img src="assets/media/e9b4a3fec2f81296.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 193  卡钳与制动盘的装配位置  ·  992 轮端剖拆实拍"></a><figcaption><p class="figure-title"><strong>图 193　卡钳与制动盘的装配位置</strong>　·　992 轮端剖拆实拍</p><p class="figure-credit">固定卡钳跨过盘缘。轮毂带动制动盘转，摩擦片在盘的两面夹紧。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=96" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:36</a></p></figcaption></figure>
+<figure id="fig-194"><a class="figure-media" href="assets/media/bfb9a87bebc01a66.webp" data-zoom aria-label="放大图像：图 194  踏板与枢轴  ·  Black Gold · 992.1 拆车"><img src="assets/media/bfb9a87bebc01a66.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 194  踏板与枢轴  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 194　踏板与枢轴</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">踏板面至支点存在杠杆臂，推动助力及主缸侧机构。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-brake-pedal" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-195"><a class="figure-media" href="assets/media/9c8f98f3701a0c74.webp" data-zoom aria-label="放大图像：图 195  制动助力总成  ·  Black Gold · 992.1 拆车"><img src="assets/media/9c8f98f3701a0c74.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 195  制动助力总成  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 195　制动助力总成</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">观察踏板推杆方向及与主缸的安装面。拆件提供形状与位置对照。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-power-brake-booster" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-196"><a class="figure-media" href="assets/media/3131892aa49e11ea.webp" data-zoom aria-label="放大图像：图 196  主缸至 ABS 的硬管  ·  Black Gold · 992.1 拆车"><img src="assets/media/3131892aa49e11ea.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 196  主缸至 ABS 的硬管  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 196　主缸至 ABS 的硬管</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">带螺纹接头的刚性油管沿车身固定，轮端运动段还要用柔性管。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-brake-lines-master-cylinder-to-abs" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section20">回到本节原理</a></p>
+<p class="reference-line"><strong>5.2　液压制动与卡钳</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3 id="section-43"><strong>制动管、摩擦片与盘</strong></h3>
+<div class="figure-grid"><figure id="fig-197"><a class="figure-media" href="assets/media/b0ccfe95df592489.webp" data-zoom aria-label="放大图像：图 197  原车前制动盘  ·  Black Gold · 992.1 拆车"><img src="assets/media/b0ccfe95df592489.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 197  原车前制动盘  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 197　原车前制动盘</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">摩擦环外侧接刹车片，中央盘帽接轮毂。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-left-lh-front-brake-rotor-disc" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-198"><a class="figure-media" href="assets/media/ef630b3b2a941f76.webp" data-zoom aria-label="放大图像：图 198  后轮电子驻车执行件  ·  Black Gold · 992.1 拆车"><img src="assets/media/ef630b3b2a941f76.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 198  后轮电子驻车执行件  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 198　后轮电子驻车执行件</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">电执行机构专为驻车提供夹持或张开驻车机构所需的力。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-right-rh-rear-parking-brake-actuator" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-199"><a class="figure-media" href="assets/media/c2eaa61b6cd4db1e.webp" data-zoom aria-label="放大图像：图 199  成对的刹车片  ·  通用样件"><img src="assets/media/c2eaa61b6cd4db1e.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 199  成对的刹车片  ·  通用样件"></a><figcaption><p class="figure-title"><strong>图 199　成对的刹车片</strong>　·　通用样件</p><p class="figure-credit">一侧是摩擦材料，一侧由金属背板承力。对照原理图找活塞推背板的位置。</p><p class="figure-credit"><a href="https://commons.wikimedia.org/wiki/File:Performance_Disk_Brake_Pads.jpg" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section20">回到本节原理</a></p>
+<p class="reference-line"><strong>5.3　转向、制动与车辆运动控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section22"><strong>5.3　制动盘的力矩与散热</strong></h2>
+<p>制动力矩约等于摩擦力乘有效半径。半径增大时，同样的摩擦力可以形成更大的制动力矩。盘体储热，通风道和外部气流再把热带走。</p>
+<figure id="fig-200"><a class="figure-media" href="assets/media/81333d39c4191e0d.webp" data-zoom aria-label="放大图像：图 200  制动热量与尺寸的主要路径  ·  构造示意"><img src="assets/media/81333d39c4191e0d.webp" width="1280" height="250" loading="lazy" decoding="async" alt="图 200  制动热量与尺寸的主要路径  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 200　制动热量与尺寸的主要路径</strong>　·　构造示意</p></figcaption></figure>
+<p>高温还影响摩擦片和制动液。量产铁盘与选装 PCCB 的盘体材料、尺寸和配套部件不同，性能要结合整套轮端和轮胎条件比较。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>有效摩擦半径</strong></p></td><td><p>同样的切向摩擦力，作用半径变大时轮端制动扭矩增加。</p></td></tr>
+<tr><td><p><strong>盘质量与比热</strong></p></td><td><p>决定相同热输入下的平均温升趋势。实际盘会形成随时间变化的温度梯度。</p></td></tr>
+<tr><td><p><strong>通风肋与气流</strong></p></td><td><p>肋承担结构连接也增加换热面积。刹车盘附近的风路关系到连续热负荷。</p></td></tr>
+<tr><td><p><strong>摩擦片配方与温度窗口</strong></p></td><td><p>摩擦系数随温度与表面状态变化，过热会导致脚感与制动效果改变。</p></td></tr>
+<tr><td><p><strong>制动液含水与沸点</strong></p></td><td><p>高温下液体若出现汽化，气体压缩会增大踏板行程。</p></td></tr>
+<tr><td><p><strong>轮胎附着与 ABS</strong></p></td><td><p>单次制动如果已由抓地限制，放大卡钳或盘不必然缩短停车距离。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual22">部件照片与拆解画面</a></p>
+<p id="visual22" class="reference-line"><strong>5.3　制动盘的力矩与散热</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>总成与安装位置</strong></h3>
+<div class="figure-grid"><figure id="fig-201"><a class="figure-media" href="assets/media/7c091586f6fe18c9.webp" data-zoom aria-label="放大图像：图 201  前铁制动盘  ·  Black Gold · 992.1 拆车"><img src="assets/media/7c091586f6fe18c9.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 201  前铁制动盘  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 201　前铁制动盘</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">看摩擦面外沿、盘帽和间隙。标准铁盘的外观可与 PCCB 图对照。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-right-rh-front-brake-rotor-disc" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-202"><a class="figure-media" href="assets/media/f78e13d38dfc51a1.webp" data-zoom aria-label="放大图像：图 202  后制动导风件  ·  Black Gold · 992.1 拆车"><img src="assets/media/f78e13d38dfc51a1.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 202  后制动导风件  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 202　后制动导风件</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">塑料通道改变气流走向，协助把车底空气送向轮端。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-right-rh-rear-brake-air-duct" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-203"><a class="figure-media" href="assets/media/9cccf56b4021efd5.webp" data-zoom aria-label="放大图像：图 203  从盘面和盘缘看铁制动盘  ·  992 轮端展示件"><img src="assets/media/9cccf56b4021efd5.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 203  从盘面和盘缘看铁制动盘  ·  992 轮端展示件"></a><figcaption><p class="figure-title"><strong>图 203　从盘面和盘缘看铁制动盘</strong>　·　992 轮端展示件</p><p class="figure-credit">摩擦环外侧能看到盘的厚度。盘面小孔和两片摩擦面之间的通风道承担不同作用。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1ib41127mM/?t=741" target="_blank" rel="noopener noreferrer">踢车帮｜夏东评车　12:21</a></p></figcaption></figure>
+<figure id="fig-204"><a class="figure-media" href="assets/media/361ca31f94382e0a.webp" data-zoom aria-label="放大图像：图 204  碳陶瓷盘与黄色固定卡钳  ·  992.1 选装 PCCB"><img src="assets/media/361ca31f94382e0a.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 204  碳陶瓷盘与黄色固定卡钳  ·  992.1 选装 PCCB"></a><figcaption><p class="figure-title"><strong>图 204　碳陶瓷盘与黄色固定卡钳</strong>　·　992.1 选装 PCCB</p><p class="figure-credit">透过辐条辨认盘和卡钳，手册该页专讲选装 PCCB。标准铁基盘与这一版的材料及尺寸不同。</p><p class="figure-credit"><a href="https://www.auto-brochures.com/makes/Porsche/911/992/Porsche_US%20911_2020-2.pdf#page=20" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section22">回到本节原理</a></p>
+<p class="reference-line"><strong>5.4　转向、制动与车辆运动控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section21"><strong>5.4　轮速 ABS 与稳定控制</strong></h2>
+<p>每个轮端把转速信号传给控制单元。检测到接近抱死时，ABS 根据轮速变化循环增压、保压或减压，帮助轮胎保留一定的方向控制能力。</p>
+<figure id="fig-205"><a class="figure-media" href="assets/media/ef8af2a2fb89fa8b.webp" data-zoom aria-label="放大图像：图 205  典型 ABS 液压回路三种调压状态  ·  构造示意"><img src="assets/media/ef8af2a2fb89fa8b.webp" width="1280" height="342" loading="lazy" decoding="async" alt="图 205  典型 ABS 液压回路三种调压状态  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 205　典型 ABS 液压回路三种调压状态</strong>　·　构造示意</p></figcaption></figure>
+<p>在拆解泵体上看进液阀、出液阀、回流泵及电机。PSM 还结合车辆运动、转向等信息，并能干预单轮制动。Wet 模式的轮罩声学传感器用于识别溅水，是另一组输入。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>四轮轮速传感器及编码环</strong></p></td><td><p>提供每个轮端的速度变化。轮径或输入异常可能影响相互比较。</p></td></tr>
+<tr><td><p><strong>进液阀</strong></p></td><td><p>接通或隔离压力源。关闭进液、出口也关闭时，可近似保压。</p></td></tr>
+<tr><td><p><strong>出液阀与低压侧缓冲</strong></p></td><td><p>出口开启可卸掉部分轮端压力，减缓抱死趋势。</p></td></tr>
+<tr><td><p><strong>回油泵与电机</strong></p></td><td><p>把排出的液体送回适当回路，维持后续调压能力。</p></td></tr>
+<tr><td><p><strong>转角传感器</strong></p></td><td><p>给出驾驶员打方向的量，供系统推测期望的车辆运动。</p></td></tr>
+<tr><td><p><strong>横摆角速度和横向加速度传感器</strong></p></td><td><p>测到车身实际旋转有多快、横向运动怎样变化。</p></td></tr>
+<tr><td><p><strong>PSM 运算与轮端执行</strong></p></td><td><p>对照期望与实际运动，按工况选择性改变某轮制动力，并请求发动机调整扭矩。</p></td></tr>
+<tr><td><p><strong>前轮罩声学传感器</strong></p></td><td><p>992.1 的 Wet 功能用水花声识别湿路，提示驾驶员选模式，并调整有关系统的预备状态。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual21">部件照片与拆解画面</a></p>
+<p class="reference-line"><strong>资料　</strong><a href="https://newsroom.porsche.com/en_US/products/new-2020-porsche-911-carreras-4s-18363.html" target="_blank" rel="noopener noreferrer">保时捷 2020 911 技术发布</a>　<a href="https://www.bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system/" target="_blank" rel="noopener noreferrer">Bosch ABS 技术说明</a></p>
+<p id="visual21" class="reference-line"><strong>5.4　轮速 ABS 与稳定控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>湿路提醒、轮速输入与稳定控制</strong></h3>
+<div class="figure-grid"><figure id="fig-206"><a class="figure-media" href="assets/media/783a62f142165350.webp" data-zoom aria-label="放大图像：图 206  轮罩溅水信号的示意位置  ·  992 Wet 模式技术动画"><img src="assets/media/783a62f142165350.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 206  轮罩溅水信号的示意位置  ·  992 Wet 模式技术动画"></a><figcaption><p class="figure-title"><strong>图 206　轮罩溅水信号的示意位置</strong>　·　992 Wet 模式技术动画</p><p class="figure-credit">用黄色标记定位湿路声学探头。它与轮速探头提供的信号不同。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=147" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　02:27</a></p></figcaption></figure>
+<figure id="fig-207"><a class="figure-media" href="assets/media/97ce5e0aa419cdfd.webp" data-zoom aria-label="放大图像：图 207  湿路提醒显示在仪表  ·  992 仪表演示"><img src="assets/media/97ce5e0aa419cdfd.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 207  湿路提醒显示在仪表  ·  992 仪表演示"></a><figcaption><p class="figure-title"><strong>图 207　湿路提醒显示在仪表</strong>　·　992 仪表演示</p><p class="figure-credit">系统识别到明显湿滑条件后会提示。驾驶者可结合提示与路况选择 Wet 模式。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=151" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　02:31</a></p></figcaption></figure>
+<figure id="fig-208"><a class="figure-media" href="assets/media/7ece628f65ca89ba.webp" data-zoom aria-label="放大图像：图 208  原车液压调节总成  ·  Black Gold · 992.1 拆车"><img src="assets/media/7ece628f65ca89ba.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 208  原车液压调节总成  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 208　原车液压调节总成</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">铝块外部是各轮管路接口，一个方向接电插头，另一侧可见泵电机。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-brake-abs-module-pump" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-209"><a class="figure-media" href="assets/media/b306d34820c3fb54.webp" data-zoom aria-label="放大图像：图 209  前轮速探头  ·  Black Gold · 992.1 拆车"><img src="assets/media/b306d34820c3fb54.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 209  前轮速探头  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 209　前轮速探头</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">头部安装在轮端固定件上，测量对面编码结构经过的周期。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-left-lh-front-abs-speed-sensor" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section21">回到本节原理</a></p>
+<p class="reference-line"><strong>5.4　轮速 ABS 与稳定控制</strong>　<a href="#chapter5">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3 id="section-74"><strong>阀体、泵与压力执行</strong></h3>
+<div class="figure-grid"><figure id="fig-210"><a class="figure-media" href="assets/media/a4be7c124e1552ce.webp" data-zoom aria-label="放大图像：图 210  车辆运动测量件  ·  Black Gold · 992.1 拆车"><img src="assets/media/a4be7c124e1552ce.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 210  车辆运动测量件  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 210　车辆运动测量件</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">拆件用来辨认位置和电接口。PSM 的具体信号组合按车型资料确认。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-lateral-accelerometer-sensor-1" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-211"><a class="figure-media" href="assets/media/fe77b2ff29f8d16a.webp" data-zoom aria-label="放大图像：图 211  左前轮罩 Wet Mode 声学传感器  ·  Black Gold · 992.1 拆车"><img src="assets/media/fe77b2ff29f8d16a.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 211  左前轮罩 Wet Mode 声学传感器  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 211　左前轮罩 Wet Mode 声学传感器</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">处理的是轮罩内的水声信号，装在车轮附近但有独立功能。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-left-front-wet-mode-acoustic-sensor" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-212"><a class="figure-media" href="assets/media/f6aaad8a4c70295a.webp" data-zoom aria-label="放大图像：图 212  拆开的 ABS 液压单元  ·  通用四通道样件"><img src="assets/media/f6aaad8a4c70295a.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 212  拆开的 ABS 液压单元  ·  通用四通道样件"></a><figcaption><p class="figure-title"><strong>图 212　拆开的 ABS 液压单元</strong>　·　通用四通道样件</p><p class="figure-credit">沿铝块侧面的孔口找制动管接口。露出的阀件和泵电机帮助对照原理中的增压、保压和减压。</p><p class="figure-credit"><a href="https://commons.wikimedia.org/wiki/File:ABS_HCU_April_2018.jpg" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section21">回到本节原理</a></p>
+      <nav class="chapter-pagination" aria-label="前后章节"><a href="suspension.html"><small>上一章</small>悬架、车轮与轮胎</a><a href="electronics.html"><small>下一章</small>电气电子系统</a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span>熾駒 Polaris</span><span>保时捷 911 整车构造与原理图解</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

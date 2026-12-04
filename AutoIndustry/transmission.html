@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="以北美 2020 年款 911 Carrera S Coupé 为案例，图解七大系统、水平对置发动机与座舱。">
+  <meta name="author" content="熾駒 Polaris">
+  <title>传动系统 · 保时捷 911 整车构造与原理图解 · PolaZhenjing</title>
+  <link rel="stylesheet" href="assets/reader.css">
+  <script src="assets/reader.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a>
+    <a class="collection" href="index.html">汽车工业</a>
+    <a class="top-contents" href="index.html#book-catalog">全书目录</a>
+  </div>
+</div>
+<main id="main-content" class="layout">
+
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary>章节导航</summary>
+        <nav aria-label="全书章节"><ul><li><a href="index.html"><span class="chapter-no">00</span><span>整车总览</span></a></li>
+<li><a href="body.html"><span class="chapter-no">01</span><span>车身与承载结构</span></a></li>
+<li><a href="engine.html"><span class="chapter-no">02</span><span>发动机本体</span></a></li>
+<li><a href="transmission.html" aria-current="page"><span class="chapter-no">03</span><span>传动系统</span></a></li>
+<li><a href="suspension.html"><span class="chapter-no">04</span><span>悬架、车轮与轮胎</span></a></li>
+<li><a href="control.html"><span class="chapter-no">05</span><span>转向、制动与车辆运动控制</span></a></li>
+<li><a href="electronics.html"><span class="chapter-no">06</span><span>电气电子系统</span></a></li>
+<li><a href="thermal.html"><span class="chapter-no">07</span><span>发动机辅助系统与座舱暖通</span></a></li>
+<li><a href="cabin.html"><span class="chapter-no">座舱</span><span>座舱与用车体验</span></a></li>
+<li><a href="appendix.html"><span class="chapter-no">附录</span><span>附录与视频出处</span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary>本章目录</summary>
+        <nav aria-label="页内目录"><ul><li><a href="#chapter3">3 传动系统</a></li>
+<li><a href="#section12">3.1 八挡 PDK 与动力交接</a></li>
+<li><a href="#section15">3.2 PDK 润滑 液压与冷却</a></li>
+<li><a href="#section13">3.3 终传 差速器与半轴</a></li>
+<li><a href="#section14">3.4 后驱 四驱与扭矩管理</a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader" aria-label="传动系统">
+      <p class="reference-line"><strong>第 3 章　</strong><a href="index.html#contents">目录</a></p>
+<h1 id="chapter3"><strong>3　传动系统</strong></h1>
+<p>八挡 PDK 接收飞轮传来的扭矩，由双离合器选择齿轮路径。终传改变输出转速和扭矩，差速器允许两侧车轮在弯道中以不同速度转动，半轴把动力交给轮毂。</p>
+<div class="figure-grid"><figure id="fig-113"><a class="figure-media" href="assets/media/a57a92d8fc379f12.webp" data-zoom aria-label="放大图像：图 113  动力总成从车底合装  ·  911 总装实拍"><img src="assets/media/a57a92d8fc379f12.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 113  动力总成从车底合装  ·  911 总装实拍"></a><figcaption><p class="figure-title"><strong>图 113　动力总成从车底合装</strong>　·　911 总装实拍</p><p class="figure-credit">车身悬在上方，动力总成从下方对准安装界面。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1Nc1eBSEjc/?t=364" target="_blank" rel="noopener noreferrer">FRAME｜水平对置发动机制造　06:04</a></p></figcaption></figure>
+<figure id="fig-114"><a class="figure-media" href="assets/media/1662bb7c5432440f.webp" data-zoom aria-label="放大图像：图 114  从车底看后置动力总成  ·  992 技术画面"><img src="assets/media/1662bb7c5432440f.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 114  从车底看后置动力总成  ·  992 技术画面"></a><figcaption><p class="figure-title"><strong>图 114　从车底看后置动力总成</strong>　·　992 技术画面</p><p class="figure-credit">横向的后半轴从变速箱壳体两侧通往车轮，上半幅是发动机区域。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1ib41127mM/?t=1003" target="_blank" rel="noopener noreferrer">踢车帮｜夏东评车　16:43</a></p></figcaption></figure></div>
+<p>从发动机向车轮依次追飞轮、离合器、齿轮、差速器与半轴。Carrera S 的驱动终点在后轴。需要了解四驱时再沿 4S 的纵向传动轴看到前桥。</p>
+<h3 id="section-6"><strong>本章部件与路径</strong></h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>小节</strong></p></th><th scope="col"><p><strong>沿哪条路径读</strong></p></th></tr></thead><tbody><tr><td><p class="reference-line"><a href="#section12"><strong>3.1　八挡 PDK 与动力交接</strong></a></p></td><td><p>飞轮 → 双离合器 → 齿轮组</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section15"><strong>3.2　PDK 润滑 液压与冷却</strong></a></p></td><td><p>泵与阀体 → 离合器 → 回油与冷却</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section13"><strong>3.3　终传 差速器与半轴</strong></a></p></td><td><p>终传 → 差速器 → 半轴与轮毂</p></td></tr>
+<tr><td><p class="reference-line"><a href="#section14"><strong>3.4　后驱 四驱与扭矩管理</strong></a></p></td><td><p>后轮驱动与四驱前轴支路</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><strong>继续看　</strong><a href="engine.html#section4">曲轴与飞轮的连接</a>　<a href="suspension.html#section16">轮胎怎样把扭矩变为驱动力</a></p>
+<p class="reference-line"><strong>3.1　传动系统</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section12"><strong>3.1　八挡 PDK 与动力交接</strong></h2>
+<p>PDK 用两套湿式多片离合器连接两组挡位。一套正传力时，另一套可以先选好下一挡。换挡时油压按时序交接，当前离合器放开、下一套接手。</p>
+<figure id="fig-115"><a class="figure-media" href="assets/media/38d46911e41f3ac5.webp" data-zoom aria-label="放大图像：图 115  两个离合器与两组挡位的动力交接  ·  构造示意"><img src="assets/media/38d46911e41f3ac5.webp" width="1280" height="342" loading="lazy" decoding="async" alt="图 115  两个离合器与两组挡位的动力交接  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 115　两个离合器与两组挡位的动力交接</strong>　·　构造示意</p></figcaption></figure>
+<p>沿壳体大端找双离合器，再沿输入轴找齿轮。齿轮副改变速比，拨叉和接合套选择挡位，控制单元用转速、挡位和压力反馈协调交接。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>双离合器摩擦片与钢片</strong></p></td><td><p>压紧后靠摩擦传扭。处于滑差时会生热，起步和低速爬行尤为明显。</p></td></tr>
+<tr><td><p><strong>离合活塞、密封与回位件</strong></p></td><td><p>用油压控制夹紧力，卸压后给摩擦片松开留间隙。</p></td></tr>
+<tr><td><p><strong>同轴输入轴与各自齿轮路径</strong></p></td><td><p>两条输入可分工。同轴布置节约空间，长度和支撑仍要兼顾。</p></td></tr>
+<tr><td><p><strong>常啮合齿轮对</strong></p></td><td><p>不同齿数比分配输出转速和扭矩，齿面长期承受循环载荷。</p></td></tr>
+<tr><td><p><strong>同步环、接合套及拨叉</strong></p></td><td><p>同步环先接近转速，接合套把目标齿轮锁到轴上，拨叉负责移动。</p></td></tr>
+<tr><td><p><strong>阀体、电磁阀和液压泵</strong></p></td><td><p>建立、分配并调节油压，执行预选和离合器压力切换。</p></td></tr>
+<tr><td><p><strong>输入输出转速与位置传感器</strong></p></td><td><p>判断滑差、档位是否到位，并给换挡控制提供反馈。</p></td></tr>
+<tr><td><p><strong>机电控制单元</strong></p></td><td><p>接收扭矩请求、计算档位和压力变化、与发动机控制器协调。</p></td></tr>
+<tr><td><p><strong>壳体、轴承及油封</strong></p></td><td><p>保持轴间距，承受齿轮啮合力并防止油液外泄。</p></td></tr>
+<tr><td><p><strong>驻车棘爪及内部驻车机构</strong></p></td><td><p>P 挡的机械锁止原理。驻车制动是另一套制动机构。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual12">部件照片与拆解画面</a>　<a href="engine.html#section4">2.1 从曲轴到飞轮</a>　<a href="#section15">3.2 PDK 油路</a>　<a href="#seriesClutch">离合器和同步器</a></p>
+<p class="reference-line"><strong>资料　</strong><a href="https://newsroom.porsche.com/en/2019/technology/porsche-911-carrera-type-992-powertrain-boxer-engine-16978.html" target="_blank" rel="noopener noreferrer">保时捷 992.1 动力系统</a>　<a href="https://newsroom.porsche.com/dam/jcr%3Ac96d5ec7-0422-48c9-941a-216511da809c/2020_911_Carrera_S_and_911_Carrera_4S_PDK_and_manual_transmission_US_specifications.pdf" target="_blank" rel="noopener noreferrer">保时捷 2020 Carrera S 与 4S 技术规格</a></p>
+<p id="seriesClutch" class="reference-line"><strong>3.1　八挡 PDK 与动力交接　</strong><a href="#section12">本节原理</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>离合器接合和齿轮选挡</strong></h3>
+<p>普通手动挡先把飞轮和输入轴暂时断开。拨叉移动接合套，同步环以摩擦把轴和目标齿轮的转速拉近，接合套再把目标齿轮锁到轴上。最后松离合，压盘把摩擦片压向飞轮，将发动机扭矩恢复到输入轴。</p>
+<div class="figure-grid"><figure id="fig-116"><a class="figure-media" href="assets/media/5cc97c7b3c48ecfb.webp" data-zoom aria-label="放大图像：图 116  飞轮、摩擦片和压盘  ·  通用原理"><img src="assets/media/5cc97c7b3c48ecfb.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 116  飞轮、摩擦片和压盘  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 116　飞轮、摩擦片和压盘</strong>　·　通用原理</p><p class="figure-credit">离合片花键连接输入轴，飞轮连接发动机，压紧摩擦片后两端传扭。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=15&amp;t=92" target="_blank" rel="noopener noreferrer">CARinfo3D　P15　01:32</a></p></figcaption></figure>
+<figure id="fig-117"><a class="figure-media" href="assets/media/18404676e4625059.webp" data-zoom aria-label="放大图像：图 117  分离叉与膜片弹簧  ·  通用原理"><img src="assets/media/18404676e4625059.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 117  分离叉与膜片弹簧  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 117　分离叉与膜片弹簧</strong>　·　通用原理</p><p class="figure-credit">踏板和分泵推动分离叉，分离机构使压盘放开摩擦片。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=15&amp;t=390" target="_blank" rel="noopener noreferrer">CARinfo3D　P15　06:30</a></p></figcaption></figure>
+<figure id="fig-118"><a class="figure-media" href="assets/media/ad327b548715629e.webp" data-zoom aria-label="放大图像：图 118  同步环的锥面  ·  通用原理"><img src="assets/media/ad327b548715629e.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 118  同步环的锥面  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 118　同步环的锥面</strong>　·　通用原理</p><p class="figure-credit">接合套先给同步环施力，锥面摩擦帮助消除两端转速差。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=14&amp;t=394" target="_blank" rel="noopener noreferrer">Animagraffs　P14　06:34</a></p></figcaption></figure>
+<figure id="fig-119"><a class="figure-media" href="assets/media/d400b355ee6ebaec.webp" data-zoom aria-label="放大图像：图 119  接合套锁住目标齿轮  ·  通用原理"><img src="assets/media/d400b355ee6ebaec.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 119  接合套锁住目标齿轮  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 119　接合套锁住目标齿轮</strong>　·　通用原理</p><p class="figure-credit">速度接近后，接合牙能够进入，已常啮合的齿轮才和对应轴一起传扭。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=14&amp;t=423" target="_blank" rel="noopener noreferrer">Animagraffs　P14　07:03</a></p></figcaption></figure></div>
+<p>主例使用八挡 PDK。两组挡位分别由两套离合器管理，一条路径传扭时，另一条路径可预选目标挡位，换挡时控制器交接两套离合器的压力。2020 款 Carrera S 还提供七挡手动版本，单片离合器的动画用于解释手动侧的原理。</p>
+<p class="reference-line"><strong>继续看　</strong><a href="https://newsroom.porsche.com/en_US/products/manual-transmission-2020-911-carrera-s-carrera-4s-coupe-cabriolet-19154.html" target="_blank" rel="noopener noreferrer">原厂七挡手动版本说明</a>　<a href="#section15">PDK 液压和供油</a></p>
+<p id="visual12" class="reference-line"><strong>3.1　八挡 PDK 与动力交接</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>部件与连接</strong></h3>
+<div class="figure-grid"><figure id="fig-120"><a class="figure-media" href="assets/media/bab36c6be368d636.webp" data-zoom aria-label="放大图像：图 120  8 挡总成拆车外观  ·  Black Gold · 992.1 拆车"><img src="assets/media/bab36c6be368d636.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 120  8 挡总成拆车外观  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 120　8 挡总成拆车外观</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">观察大端壳体、接合面和伸出的输出端。壳体上保留检修及油液接口。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-8-speed-pdk-transmission-damaged" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-121"><a class="figure-media" href="assets/media/1e9c6264fb7fdf7f.webp" data-zoom aria-label="放大图像：图 121  发动机至变速箱连接轴  ·  Black Gold · 992.1 拆车"><img src="assets/media/1e9c6264fb7fdf7f.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 121  发动机至变速箱连接轴  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 121　发动机至变速箱连接轴</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">辨认两端配合位置。这是装车拆下的连接件，内部同轴双输入轴见原厂剖视。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-engine-to-transmission-input-shaft" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-122"><a class="figure-media" href="assets/media/8cd60ad5d7ca6097.webp" data-zoom aria-label="放大图像：图 122  双离合器和齿轮轴的位置  ·  Porsche Newsroom · 原厂剖视"><img src="assets/media/8cd60ad5d7ca6097.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 122  双离合器和齿轮轴的位置  ·  Porsche Newsroom · 原厂剖视"></a><figcaption><p class="figure-title"><strong>图 122　双离合器和齿轮轴的位置</strong>　·　Porsche Newsroom · 原厂剖视</p><p class="figure-credit">992.1 原厂剖视。先找一端的大直径双离合器，再顺轴找到成对啮合的齿轮。</p><p class="figure-credit"><a href="https://newsroom.porsche.com/en/2019/technology/porsche-911-carrera-type-992-powertrain-boxer-engine-16978.html" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-123"><a class="figure-media" href="assets/media/7f9970d9f9f1086a.webp" data-zoom aria-label="放大图像：图 123  机电液压控制组件  ·  Rennlist · 2011 Carrera 4S PDK"><img src="assets/media/7f9970d9f9f1086a.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 123  机电液压控制组件  ·  Rennlist · 2011 Carrera 4S PDK"></a><figcaption><p class="figure-title"><strong>图 123　机电液压控制组件</strong>　·　Rennlist · 2011 Carrera 4S PDK</p><p class="figure-credit">997.2 PDK 实物对照。阀体油道和电磁控制口用于分配油压。</p><p class="figure-credit"><a href="https://rennlist.com/forums/market/1347351" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section12">回到本节原理</a></p>
+<p class="reference-line"><strong>3.2　传动系统</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section15"><strong>3.2　PDK 润滑 液压与冷却</strong></h2>
+<p>变速箱齿轮需要润滑，湿式离合器需要液压控制和油液冷却。2020 款 911 的原厂保养表分别列出 PDK 变速箱油与离合器液。用齿轮路径追扭矩，用液压路径追离合器的接合压力和散热。</p>
+<figure id="fig-124"><a class="figure-media" href="assets/media/92ec334e2e8f4607.webp" data-zoom aria-label="放大图像：图 124  变速箱的油与热的主要路径  ·  构造示意"><img src="assets/media/92ec334e2e8f4607.webp" width="1280" height="250" loading="lazy" decoding="async" alt="图 124  变速箱的油与热的主要路径  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 124　变速箱的油与热的主要路径</strong>　·　构造示意</p></figcaption></figure>
+<p>部件图从外壳底部和侧面定位油底壳与冷却器，再用拆解件辨认阀体。理解换挡时，要把机械的齿轮路径和控制离合器的液压路径分别看清楚。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>离合器压力调节阀</strong></p></td><td><p>按目标滑差调整夹紧力，其反馈需要转速和压力等信息。</p></td></tr>
+<tr><td><p><strong>受控油泵与滤网</strong></p></td><td><p>给液压执行和润滑提供流量，泵消耗发动机或其他驱动能量。</p></td></tr>
+<tr><td><p><strong>油温检测与油液换热器</strong></p></td><td><p>把热管理状态返回控制器，再经换热器转移热量。</p></td></tr>
+<tr><td><p><strong>润滑通道及喷油润滑接口</strong></p></td><td><p>把油送到需要冷却或减摩的部位，形式随箱体和油路而定。</p></td></tr>
+<tr><td><p><strong>通气器、放油口及密封</strong></p></td><td><p>避免壳内压差异常，提供封闭及维护界面。</p></td></tr>
+<tr><td><p><strong>档位选择件与请求信号</strong></p></td><td><p>驾驶员选前进、后退或驻车，经电子控制和内部机构落实到档位状态。</p></td></tr>
+<tr><td><p><strong>热保护逻辑</strong></p></td><td><p>持续观察油温、转速差和负荷，需要时降低允许扭矩或提示驾驶者。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual15">部件照片与拆解画面</a></p>
+<p class="reference-line"><strong>资料　</strong><a href="https://www.boutiqueporschegrenoble.fr/pieces/911/992-T/2024/302-110/" target="_blank" rel="noopener noreferrer">八挡 PDK 壳体与冷却器图册</a>　<a href="https://static.nhtsa.gov/odi/tsbs/2019/MC-10163765-9999.pdf#page=3" target="_blank" rel="noopener noreferrer">原厂 PDK 油液分类</a></p>
+<p id="visual15" class="reference-line"><strong>3.2　PDK 润滑 液压与冷却</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>部件与连接</strong></h3>
+<div class="figure-grid"><figure id="fig-125"><a class="figure-media" href="assets/media/e2ab07afb4854831.webp" data-zoom aria-label="放大图像：图 125  8DT 变速箱滤清元件  ·  LINESOON · 8DT 系列适配件"><img src="assets/media/e2ab07afb4854831.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 125  8DT 变速箱滤清元件  ·  LINESOON · 8DT 系列适配件"></a><figcaption><p class="figure-title"><strong>图 125　8DT 变速箱滤清元件</strong>　·　LINESOON · 8DT 系列适配件</p><p class="figure-credit">8DT 适配件。实物可辨滤材或壳体、吸油路径的开口及定位位置。</p><p class="figure-credit"><a href="https://www.linesoon.com/?act=view&amp;id=3531&amp;lang=en&amp;unit=products" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-126"><a class="figure-media" href="assets/media/038a6b048b48a86c.webp" data-zoom aria-label="放大图像：图 126  8 挡 PDK 油底壳位置  ·  Porsche 技术通报 88/20 · 页 46"><img src="assets/media/038a6b048b48a86c.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 126  8 挡 PDK 油底壳位置  ·  Porsche 技术通报 88/20 · 页 46"></a><figcaption><p class="figure-title"><strong>图 126　8 挡 PDK 油底壳位置</strong>　·　Porsche 技术通报 88/20 · 页 46</p><p class="figure-credit">Porsche 维修示图。19 号为蓝色油底壳区域，沿周边找紧固与密封界面。</p><p class="figure-credit"><a href="https://static.nhtsa.gov/odi/tsbs/2026/MC-11030905-0001.pdf#page=46" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-127"><a class="figure-media" href="assets/media/1a3154eef414ae18.webp" data-zoom aria-label="放大图像：图 127  变速箱壳体左侧换热部件  ·  Porsche 技术通报 88/20 · 页 18"><img src="assets/media/1a3154eef414ae18.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 127  变速箱壳体左侧换热部件  ·  Porsche 技术通报 88/20 · 页 18"></a><figcaption><p class="figure-title"><strong>图 127　变速箱壳体左侧换热部件</strong>　·　Porsche 技术通报 88/20 · 页 18</p><p class="figure-credit">原厂维修示图。8 号为 ATF 冷却器，结合实物换热器观察布置。</p><p class="figure-credit"><a href="https://static.nhtsa.gov/odi/tsbs/2026/MC-11030905-0001.pdf#page=18" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-128"><a class="figure-media" href="assets/media/7abd911c6c4f5254.webp" data-zoom aria-label="放大图像：图 128  PDK 换热器  ·  拆车商 eBay · 991 变速箱换热器"><img src="assets/media/7abd911c6c4f5254.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 128  PDK 换热器  ·  拆车商 eBay · 991 变速箱换热器"></a><figcaption><p class="figure-title"><strong>图 128　PDK 换热器</strong>　·　拆车商 eBay · 991 变速箱换热器</p><p class="figure-credit">991 PDK 车件对照。换热片叠成两套互相隔开的流路，让油液把热交给冷却液。</p><p class="figure-credit"><a href="https://www.ebay.com/itm/285122720140" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section15">回到本节原理</a></p>
+<p class="reference-line"><strong>3.3　传动系统</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section13"><strong>3.3　终传 差速器与半轴</strong></h2>
+<p>终传进一步减速增扭，带动差速器外壳。转弯时，外侧轮要多走一段路，差速齿轮允许两边轮速围绕壳体平均转速一快一慢。扭矩经输出法兰和半轴继续传向车轮。</p>
+<figure id="fig-129"><a class="figure-media" href="assets/media/81feff27f54f36d8.webp" data-zoom aria-label="放大图像：图 129  转弯时两侧轮可绕同一平均轮速作相反变化  ·  构造示意"><img src="assets/media/81feff27f54f36d8.webp" width="1280" height="342" loading="lazy" decoding="async" alt="图 129  转弯时两侧轮可绕同一平均轮速作相反变化  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 129　转弯时两侧轮可绕同一平均轮速作相反变化</strong>　·　构造示意</p></figcaption></figure>
+<p>半轴两端的等速节在倾斜时也能传力。橡胶防尘套包住关节和润滑脂。剖切件上可以先找大齿圈，再找两侧与半轴同轴的输出齿轮。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>终传主动齿轮与从动齿圈</strong></p></td><td><p>把变速箱输出送给差速壳，并形成最后一段固定速比。</p></td></tr>
+<tr><td><p><strong>差速器壳、轴承及预载件</strong></p></td><td><p>旋转壳体容纳内部齿轮，两端轴承承担啮合载荷。</p></td></tr>
+<tr><td><p><strong>行星齿轮、十字轴与侧齿轮</strong></p></td><td><p>在内部相对转动时允许左右速度差。十字轴支撑小锥齿轮。</p></td></tr>
+<tr><td><p><strong>输出法兰及花键</strong></p></td><td><p>将侧齿轮扭矩带出壳体。花键传扭同时保留装配条件。</p></td></tr>
+<tr><td><p><strong>半轴与内外等速节</strong></p></td><td><p>悬架上下动时，半轴角度和有效长度会变化。等速节让转动连续传递。</p></td></tr>
+<tr><td><p><strong>等速节防尘套与卡箍</strong></p></td><td><p>保住润滑脂并挡住砂水。套破裂后，关节即使暂时无声也失去密封。</p></td></tr>
+<tr><td><p><strong>轮毂轴承与轮毂</strong></p></td><td><p>轴承承受地面载荷，轮毂把扭矩送给固定在它上的车轮。</p></td></tr>
+<tr><td><p><strong>锁止机构与执行器</strong></p></td><td><p>适用版本可通过离合或锁止机构限制差速。配备、控制方式以版本为准。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual13">部件照片与拆解画面</a>　<a href="#seriesDrivetrain">驱动布局对照</a></p>
+<p id="seriesDrivetrain" class="reference-line"><strong>3.3　终传 差速器与半轴　</strong><a href="#section13">本节原理</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>从变速箱到车轮的三种布置</strong></h3>
+<p>比较传动布置时，先辨发动机和变速箱在车头还是车尾，再沿差速器后的半轴找驱动轮。普通前置后驱车的纵向传动轴把动力从车头送到后轴。发动机和变速箱已经布置在后轴附近的车，可以直接经后差速器与后半轴驱动后轮。</p>
+<div class="figure-grid"><figure id="fig-130"><a class="figure-media" href="assets/media/2011c200818f082a.webp" data-zoom aria-label="放大图像：图 130  前驱总成在车头  ·  通用原理"><img src="assets/media/2011c200818f082a.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 130  前驱总成在车头  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 130　前驱总成在车头</strong>　·　通用原理</p><p class="figure-credit">画面中前轮与前置动力总成相接，后轮主要承担滚动及定位。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2&amp;t=242" target="_blank" rel="noopener noreferrer">CARinfo3D　P02　04:02</a></p></figcaption></figure>
+<figure id="fig-131"><a class="figure-media" href="assets/media/990962ede01842d8.webp" data-zoom aria-label="放大图像：图 131  前置后驱的长传动轴  ·  通用原理"><img src="assets/media/990962ede01842d8.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 131  前置后驱的长传动轴  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 131　前置后驱的长传动轴</strong>　·　通用原理</p><p class="figure-credit">动画中的轴由车头通到后差速器。横向两根半轴再分别接到后轮。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2&amp;t=289" target="_blank" rel="noopener noreferrer">CARinfo3D　P02　04:49</a></p></figcaption></figure>
+<figure id="fig-132"><a class="figure-media" href="assets/media/11a5a0b2a84cc39b.webp" data-zoom aria-label="放大图像：图 132  四轮驱动的双轴路径  ·  通用原理"><img src="assets/media/11a5a0b2a84cc39b.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 132  四轮驱动的双轴路径  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 132　四轮驱动的双轴路径</strong>　·　通用原理</p><p class="figure-credit">图中前后轴都有驱动支路，具体从哪一端取力随总成布置改变。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=2&amp;t=301" target="_blank" rel="noopener noreferrer">CARinfo3D　P02　05:01</a></p></figcaption></figure></div>
+<p>Carrera S 的力沿后置发动机、PDK、后终传和后差速器进入两根后半轴。Carrera 4S 则从后部增加一条向前的轴系。转弯时外轮走得更远，差速器允许外轮较快、内轮较慢，齿轮仍把驱动力传到两个轮端。</p>
+<p class="reference-line"><strong>继续看　</strong><a href="https://newsroom.porsche.com/dam/jcr%3Ad5712d5c-b376-41d9-8201-09731162e143/2020_911_Carrera_S_and_911_Carrera_4S_US_specifications.pdf" target="_blank" rel="noopener noreferrer">992 后驱与四驱原厂数据</a>　<a href="#section14">看 4S 前轴扭矩分配</a></p>
+<p id="visual13" class="reference-line"><strong>3.3　终传 差速器与半轴</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>部件与连接</strong></h3>
+<div class="figure-grid"><figure id="fig-133"><a class="figure-media" href="assets/media/7248ae65c167f15c.webp" data-zoom aria-label="放大图像：图 133  四驱前差速器壳体  ·  Black Gold · 992.1 拆车"><img src="assets/media/7248ae65c167f15c.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 133  四驱前差速器壳体  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 133　四驱前差速器壳体</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">2020 Carrera 四驱件，辨认固定壳体与法兰。差速器内部齿轮的位置对照原剖切图。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-front-differential" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-134"><a class="figure-media" href="assets/media/ec9490a7100cc1b4.webp" data-zoom aria-label="放大图像：图 134  后轮驱动半轴  ·  Black Gold · 992.1 拆车"><img src="assets/media/ec9490a7100cc1b4.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 134  后轮驱动半轴  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 134　后轮驱动半轴</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">两端带橡胶防尘套，套内为等速节。花键端与轮端或法兰配合。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-right-rh-rear-cv-axle-shaft" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-135"><a class="figure-media" href="assets/media/dc433a4c2cc22bdb.webp" data-zoom aria-label="放大图像：图 135  拆开后露出的球笼与钢球  ·  Type911 · 拆解对照件"><img src="assets/media/dc433a4c2cc22bdb.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 135  拆开后露出的球笼与钢球  ·  Type911 · 拆解对照件"></a><figcaption><p class="figure-title"><strong>图 135　拆开后露出的球笼与钢球</strong>　·　Type911 · 拆解对照件</p><p class="figure-credit">通用等速节实物。钢球在导槽内传力，球笼保持相对位置。</p><p class="figure-credit"><a href="https://www.type911.org/forum/forumread.php?i=934076" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-136"><a class="figure-media" href="assets/media/26fc3d0a0a3aeae6.webp" data-zoom aria-label="放大图像：图 136  齿圈与差速机构  ·  Wikimedia Commons · ZF 展示件"><img src="assets/media/26fc3d0a0a3aeae6.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 136  齿圈与差速机构  ·  Wikimedia Commons · ZF 展示件"></a><figcaption><p class="figure-title"><strong>图 136　齿圈与差速机构</strong>　·　Wikimedia Commons · ZF 展示件</p><p class="figure-credit">剖切展示件。顺大齿圈找到差速壳体及内部传力分支。</p><p class="figure-credit"><a href="https://commons.wikimedia.org/wiki/File:BAUMA_2004_ZF_Differentialgetriebe.jpg" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section13">回到本节原理</a></p>
+<p class="reference-line"><strong>3.4　传动系统</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h2 id="section14"><strong>3.4　后驱 四驱与扭矩管理</strong></h2>
+<p>后驱 Carrera S 通过后差速器驱动后轮。Carrera 4S 还用一根纵向传动轴把一部分扭矩送到前轴总成，再经前差速器、左右前半轴到前轮。</p>
+<figure id="fig-137"><a class="figure-media" href="assets/media/21e662618381b41d.webp" data-zoom aria-label="放大图像：图 137  驱动变体的主要路径  ·  构造示意"><img src="assets/media/21e662618381b41d.webp" width="1280" height="250" loading="lazy" decoding="async" alt="图 137  驱动变体的主要路径  ·  构造示意"></a><figcaption><p class="figure-title"><strong>图 137　驱动变体的主要路径</strong>　·　构造示意</p></figcaption></figure>
+<p>PTM 管理前轴的接入力度。后桥的受控差速锁及针对车轮的制动干预属于另一个层面的扭矩管理，具体配置随车型而异。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="结构与配置表格"><table><thead><tr><th scope="col"><p><strong>部件或节点</strong></p></th><th scope="col"><p><strong>位置与作用</strong></p></th></tr></thead><tbody><tr><td><p><strong>PTM 多片离合器</strong></p></td><td><p>改变通向前轴的可传扭矩，按抓地和工况控制耦合程度。</p></td></tr>
+<tr><td><p><strong>纵向传动轴与支撑</strong></p></td><td><p>把旋转从车后带到车前。后驱 Carrera S 的传动路径止于后轴。</p></td></tr>
+<tr><td><p><strong>前差速器与左右半轴</strong></p></td><td><p>把前轴输入分到两轮，同时允许转弯时出现前轮轮速差。</p></td></tr>
+<tr><td><p><strong>PTV Plus 相关制动指令</strong></p></td><td><p>可按条件对内侧后轮施加制动力，借左右纵向力差产生横摆力矩。</p></td></tr>
+<tr><td><p><strong>受控后差速锁</strong></p></td><td><p>与左右轮相对转速及牵引状态有关。公开技术资料列出的适用装备随车型及市场变化。</p></td></tr>
+<tr><td><p><strong>后轮转向执行器</strong></p></td><td><p>使后轮产生小角度转向。低速通常与前轮反相，高速通常同相。Carrera S 有此选装配置。</p></td></tr></tbody></table></div>
+
+<p class="reference-line"><a href="#visual14">部件照片与拆解画面</a>　<a href="suspension.html#section17">4.2 悬架与轮架</a>　<a href="#seriesCVT">固定挡与无级变速</a></p>
+<p class="reference-line"><strong>资料　</strong><a href="https://newsroom.porsche.com/en_US/products/new-2020-porsche-911-carreras-4s-18363.html" target="_blank" rel="noopener noreferrer">保时捷 2020 911 技术发布</a>　<a href="https://newsroom.porsche.com/dam/jcr%3Ac96d5ec7-0422-48c9-941a-216511da809c/2020_911_Carrera_S_and_911_Carrera_4S_PDK_and_manual_transmission_US_specifications.pdf" target="_blank" rel="noopener noreferrer">保时捷 2020 Carrera S 与 4S 技术规格</a></p>
+<p id="visual14" class="reference-line"><strong>3.4　后驱 四驱与扭矩管理</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>四驱前桥的传力路径</strong></h3>
+<p>先看传动轴，再放大前端的多片离合器。它管理前轴扭矩。第 3.1 节的 PDK 双离合器则用于变速箱换挡。</p>
+<div class="figure-grid"><figure id="fig-138"><a class="figure-media" href="assets/media/aaec7d76b182f824.webp" data-zoom aria-label="放大图像：图 138  四驱前端总成与纵向传力轴  ·  992 Carrera 4 系统展示件"><img src="assets/media/aaec7d76b182f824.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 138  四驱前端总成与纵向传力轴  ·  992 Carrera 4 系统展示件"></a><figcaption><p class="figure-title"><strong>图 138　四驱前端总成与纵向传力轴</strong>　·　992 Carrera 4 系统展示件</p><p class="figure-credit">左侧长管内有传力轴。向右可依次找到多片离合器和前差速器区域。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=70" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:10</a></p></figcaption></figure>
+<figure id="fig-139"><a class="figure-media" href="assets/media/acf16b0ad368cf68.webp" data-zoom aria-label="放大图像：图 139  PTM 多片离合器剖面  ·  992 Carrera 4 系统展示件"><img src="assets/media/acf16b0ad368cf68.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 139  PTM 多片离合器剖面  ·  992 Carrera 4 系统展示件"></a><figcaption><p class="figure-title"><strong>图 139　PTM 多片离合器剖面</strong>　·　992 Carrera 4 系统展示件</p><p class="figure-credit">一叠交替布置的摩擦片负责接合前轴传动。右侧可见差速器区域与半轴输出端。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=73" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　01:13</a></p></figcaption></figure>
+<figure id="fig-140"><a class="figure-media" href="assets/media/3bde3161242466d0.webp" data-zoom aria-label="放大图像：图 140  前轴扭矩路径示意  ·  992 四驱动画"><img src="assets/media/3bde3161242466d0.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 140  前轴扭矩路径示意  ·  992 四驱动画"></a><figcaption><p class="figure-title"><strong>图 140　前轴扭矩路径示意</strong>　·　992 四驱动画</p><p class="figure-credit">黄色路径从后部动力总成延伸到前轴，再分到两侧。车尾后驱主路径也在图中。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV18t411B7np/?t=182" target="_blank" rel="noopener noreferrer">DPCcars｜2020 款 992 构造剖析　03:02</a></p></figcaption></figure>
+<figure id="fig-141"><a class="figure-media" href="assets/media/1e35d0da83d0d600.webp" data-zoom aria-label="放大图像：图 141  前后方向的传动轴  ·  Black Gold · 992.1 拆车"><img src="assets/media/1e35d0da83d0d600.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 141  前后方向的传动轴  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 141　前后方向的传动轴</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">连接件沿车身纵向布置，管轴两端与法兰对应。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-drive-shaft" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section14">回到本节原理</a></p>
+<p class="reference-line"><strong>3.4　后驱 四驱与扭矩管理</strong>　<a href="#chapter3">本章总览</a>　<a href="index.html#contents">目录</a></p>
+<h3 id="section-79"><strong>差速器、传动轴与执行器</strong></h3>
+<div class="figure-grid"><figure id="fig-142"><a class="figure-media" href="assets/media/7248ae65c167f15c.webp" data-zoom aria-label="放大图像：图 142  前差速器及连接端  ·  Black Gold · 992.1 拆车"><img src="assets/media/7248ae65c167f15c.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 142  前差速器及连接端  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 142　前差速器及连接端</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">前桥总成向两侧前轮分配扭矩。与上图传动轴、下图半轴属不同方向的传动件。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-front-differential" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-143"><a class="figure-media" href="assets/media/3f4eea43a045e641.webp" data-zoom aria-label="放大图像：图 143  右前半轴  ·  Black Gold · 992.1 拆车"><img src="assets/media/3f4eea43a045e641.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 143  右前半轴  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 143　右前半轴</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">2020 Carrera 四驱拆车件。两端由等速节适应转向和悬架运动。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-right-rh-front-cv-axle-shaft" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
+<figure id="fig-144"><a class="figure-media" href="assets/media/492f54e15f9fc5c7.webp" data-zoom aria-label="放大图像：图 144  前桥总成支承  ·  Black Gold · 992.1 拆车"><img src="assets/media/492f54e15f9fc5c7.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 144  前桥总成支承  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 144　前桥总成支承</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">安装后约束总成的位置。前桥支承附近可与四驱前桥组装照相互定位。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-front-differential-housing-support" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure></div>
+<p class="reference-line"><a href="#section14">回到本节原理</a></p>
+<p id="seriesCVT" class="reference-line"><strong>3.4　后驱 四驱与扭矩管理　</strong><a href="#section14">本节原理</a>　<a href="index.html#contents">目录</a></p>
+<h3><strong>固定挡位和锥轮无级变速</strong></h3>
+<p>锥轮式 CVT 有主动、从动两对锥盘。锥盘靠近时将钢带的运行位置挤到外缘，夹持处的有效半径变大；另一侧同步向内调整。忽略滑动时，同一根钢带的线速度相同，因此输入角速度乘输入半径等于输出角速度乘输出半径。</p>
+<div class="figure-grid"><figure id="fig-145"><a class="figure-media" href="assets/media/ca9ae96271612121.webp" data-zoom aria-label="放大图像：图 145  两对锥轮与钢带  ·  通用原理"><img src="assets/media/ca9ae96271612121.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 145  两对锥轮与钢带  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 145　两对锥轮与钢带</strong>　·　通用原理</p><p class="figure-credit">一对锥轮接输入，另一对接输出，钢带在两者之间传力。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=16&amp;t=56" target="_blank" rel="noopener noreferrer">CARinfo3D　P16　00:56</a></p></figcaption></figure>
+<figure id="fig-146"><a class="figure-media" href="assets/media/34c195a3e4896c5d.webp" data-zoom aria-label="放大图像：图 146  输出侧较快的半径关系  ·  通用原理"><img src="assets/media/34c195a3e4896c5d.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 146  输出侧较快的半径关系  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 146　输出侧较快的半径关系</strong>　·　通用原理</p><p class="figure-credit">对照两端的接触圆。主动轮半径相对较大时，从动侧转得更快。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=16&amp;t=102" target="_blank" rel="noopener noreferrer">CARinfo3D　P16　01:42</a></p></figcaption></figure>
+<figure id="fig-147"><a class="figure-media" href="assets/media/35a6fd8880b556f3.webp" data-zoom aria-label="放大图像：图 147  输出侧较慢的半径关系  ·  通用原理"><img src="assets/media/35a6fd8880b556f3.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 147  输出侧较慢的半径关系  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 147　输出侧较慢的半径关系</strong>　·　通用原理</p><p class="figure-credit">主动轮运行半径减小、从动轮半径变大，输出转速随之降低。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=16&amp;t=111" target="_blank" rel="noopener noreferrer">CARinfo3D　P16　01:51</a></p></figcaption></figure></div>
+<p>Carrera S 的八挡 PDK 用齿轮副提供固定传动比。以同一车速、离合器完全接合且忽略瞬态为例，一挡的传动比为 4.89，二挡为 3.17。若换挡前发动机转速为 4,000 转/分，换挡后约为 4,000 × 3.17 ÷ 4.89 ≈ 2,590 转/分。这个比值说明升挡为何降转速。</p>
+<p class="reference-line"><strong>继续看　</strong><a href="https://newsroom.porsche.com/dam/jcr%3Ad5712d5c-b376-41d9-8201-09731162e143/2020_911_Carrera_S_and_911_Carrera_4S_US_specifications.pdf" target="_blank" rel="noopener noreferrer">一至八挡原厂齿比</a></p>
+      <nav class="chapter-pagination" aria-label="前后章节"><a href="engine.html"><small>上一章</small>发动机本体</a><a href="suspension.html"><small>下一章</small>悬架、车轮与轮胎</a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span>熾駒 Polaris</span><span>保时捷 911 整车构造与原理图解</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

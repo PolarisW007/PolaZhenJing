@@ -427,6 +427,11 @@ def create_app(test_config=None):
     def serve_assets(filename):
         return send_from_directory(assets_dir, filename)
 
+    @app.get('/AutoIndustry/', defaults={'filename': 'index.html'})
+    @app.get('/AutoIndustry/<path:filename>')
+    def auto_industry(filename):
+        return send_from_directory(os.path.join(PROJECT_ROOT, 'AutoIndustry'), filename)
+
     @app.route('/')
     @app.route('/admin/')
     def index():
