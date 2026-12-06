@@ -32,7 +32,7 @@ agent_bp = Blueprint("agent", __name__, url_prefix="/admin/api/agent")
 agent_admin_bp = Blueprint("agent_admin", __name__, url_prefix="/admin/agent")
 
 MINIMAX_API_URL = "https://api.minimax.chat/v1/chat/completions"
-MINIMAX_MODEL = os.environ.get("POLA_AGENT_MODEL", "MiniMax-M3")
+MINIMAX_MODEL = os.environ.get("POLA_AGENT_MODEL", "MiniMax-M3.1-Flash")
 
 
 SYSTEM_PROMPT = """你是「织梦空间」里的在线 Agent，名字叫「超级小王」。
@@ -88,6 +88,7 @@ def _call_model(message: str, history: list[dict], memories: list[dict]) -> str:
         "messages": messages,
         "temperature": 0.52,
         "max_tokens": 1600,
+        **({"reasoning_effort": "low"} if MINIMAX_MODEL == "MiniMax-M3.1-Flash" else {}),
     }, ensure_ascii=False).encode("utf-8")
 
     req = Request(MINIMAX_API_URL, data=payload, method="POST")

@@ -268,7 +268,7 @@ def _get_style_prompt(style: str) -> str | None:
     return STYLE_SKILL_MAP.get(style, _GENERIC_REWRITE_PROMPT)
 
 MINIMAX_API_URL = 'https://api.minimax.chat/v1/chat/completions'
-MINIMAX_MODEL = 'MiniMax-M3'
+MINIMAX_MODEL = 'MiniMax-M3.1-Flash'
 
 # ── MiniMax Text-to-Image (Ghibli-style illustrations) ──────────────
 # T2I endpoint. The API key domain must match this URL:
@@ -379,6 +379,7 @@ def _call_llm_rewrite(content: str, title: str, system_prompt: str,
         ],
         'temperature': rewrite_temperature(rewrite_rate),
         'max_tokens': 16000,
+        **({'reasoning_effort': 'low'} if MINIMAX_MODEL == 'MiniMax-M3.1-Flash' else {}),
     }, ensure_ascii=False).encode('utf-8')
 
     req = Request(MINIMAX_API_URL, data=payload, method='POST')
@@ -692,6 +693,7 @@ JSON 格式：
         ],
         'temperature': 0.45,
         'max_tokens': 5000,
+        **({'reasoning_effort': 'low'} if MINIMAX_MODEL == 'MiniMax-M3.1-Flash' else {}),
     }, ensure_ascii=False).encode('utf-8')
 
     req = Request(MINIMAX_API_URL, data=payload, method='POST')
@@ -1401,6 +1403,7 @@ def _apply_revision_instruction(content: str, title: str, revision_instruction: 
         ],
         'temperature': rewrite_temperature(rewrite_rate),
         'max_tokens': 16000,
+        **({'reasoning_effort': 'low'} if MINIMAX_MODEL == 'MiniMax-M3.1-Flash' else {}),
     }).encode('utf-8')
     req = Request(
         MINIMAX_API_URL,
