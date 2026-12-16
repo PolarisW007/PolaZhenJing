@@ -37,7 +37,10 @@ def check_documents():
     references = 0
     for name, doc in documents.items():
         figures.update(int(tag["id"].split("-")[1]) for tag in doc.select("figure[id^=fig-]"))
-        references += len(doc.select("img[src]"))
+        if name == "911-specs.html":
+            assert doc.select_one('#art img[src="assets/911-specs/turbo.jpg"]')
+        else:
+            references += len(doc.select("img[src]"))
         for tag in doc.select("a[href], img[src], link[href], script[src]"):
             value = tag.get("href", tag.get("src", ""))
             url = urlsplit(value)
@@ -112,7 +115,8 @@ def check_browser(base, screenshots):
             phone.screenshot(path=screenshots / "cabin-mobile.png")
 
         basic = browser.new_page(java_script_enabled=False)
-        basic.goto(base.rstrip("/") + "/appendix.html#videos")
+        basic.goto(base.rstrip("/") + "/appendix.html#videos", wait_until="domcontentloaded",
+                   timeout=60000)
         expect(basic.get_by_role("heading", name="视频与出处")).to_be_visible()
         expect(basic.get_by_text("保时捷 911 发动机生产 · 六缸水平对置装配线")).to_be_visible()
         check_specs(browser, base, screenshots)

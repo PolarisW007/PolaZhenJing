@@ -36,7 +36,9 @@ const jumpTo=id=>{const el=$(id);if(el)el.scrollIntoView({block:'start',behavior
 function setPhoto(n){
  slide=n;
  const [file,model,z,en,cz,ce,src]=D.photos[n];
- let pic=new Image();pic.alt='保时捷 '+model+'　Porsche Newsroom';pic.src=D.images[file];$('art').replaceChildren(pic);
+ if($('art').firstElementChild?.getAttribute('src')!==D.images[file]){
+  const pic=new Image();pic.alt='保时捷 '+model+'　Porsche Newsroom';pic.src=D.images[file];$('art').replaceChildren(pic);
+ }
  $('photo-title').innerHTML=`<small>${nn(n+1)} / 04</small>${words(model)}`;
  $('dots').innerHTML=D.photos.map((p,i)=>`<button data-slide="${i}" title="${e(p[1])}" aria-label="查看${e(p[1])}的图片与简介" aria-pressed="${i===n}"></button>`).join('');
  $('focuscard').innerHTML=`<div class="label"><strong>${words(model)}</strong><small>${z}</small><small lang="en">${words(en)}</small></div><div><p>${words(cz)}</p><p class="en" lang="en">${words(ce)} ${sayButton(ce,z,'sentence')}</p><button class="go" data-parts="${[4,3,6,14][n]}">查看相关参数 &nbsp;↗</button></div>`;
@@ -293,6 +295,9 @@ for(const demo of all('[data-audition]')){
 $('sname').innerHTML=words('Carrera S');$('tname').innerHTML=words('Turbo S');$('pdkname').innerHTML=words('PDK');
 if(['0.7','0.85','1','1.2'].includes(String(data.speed)))$('rate').value=String(data.speed);
 setPhoto(slide);renderQuick();renderChoices();renderSpecs();renderRefs();renderVocab();navMark();
+$('loading')?.remove();
+$('getfiles').disabled=false;
+if($('auditions'))$('auditions').hidden=false;
 const deeplink=location.hash.slice(1);
 if(deeplink.startsWith('item-')&&byID.has(deeplink.slice(5)))focusRow(deeplink.slice(5));
 if(/^part-(?:[1-9]|1[0-5])$/.test(deeplink))changePart(+deeplink.slice(5));

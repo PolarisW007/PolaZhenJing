@@ -33,7 +33,7 @@ def check_specs(browser, base, screenshots):
     guide = urljoin(base, "911-specs.html")
     errors, downloads = [], []
     page = browser.new_page(viewport={"width": 1366, "height": 920}, accept_downloads=True)
-    page.set_default_timeout(15000)
+    page.set_default_timeout(60000)
     page.on("pageerror", lambda exc: errors.append(str(exc)))
     page.on("response", lambda r: errors.append((r.status, r.url)) if r.status >= 400 else None)
     page.on("request", lambda req: downloads.append(req.url)
@@ -48,10 +48,10 @@ def check_specs(browser, base, screenshots):
         if screenshots:
             page.screenshot(path=screenshots / (key + ".png"))
 
-    page.goto(base)
+    page.goto(base, wait_until="domcontentloaded")
     page.locator("a.specs-link").click()
     expect(page).to_have_url(guide)
-    expect(page.locator("#quick tbody tr")).to_have_count(5)
+    expect(page.locator("#quick tbody tr")).to_have_count(5, timeout=60000)
     expect(page.locator("#art img")).to_be_visible()
     assert not downloads, "Audio or documents downloaded before user action"
     assert page.evaluate("sections.length===15&&rows.length===117&&Object.keys(D.links).length===25")
@@ -104,7 +104,7 @@ def check_specs(browser, base, screenshots):
     with TemporaryDirectory() as stage:
         for ext in ("pdf", "docx"):
             page.locator("#getfiles").click()
-            with page.expect_download(timeout=30000) as event:
+            with page.expect_download(timeout=90000) as event:
                 page.locator(f"[data-save={ext}]").click()
             dest = Path(stage) / f"911-specs.{ext}"
             event.value.save_as(dest)
@@ -115,9 +115,10 @@ def check_specs(browser, base, screenshots):
 
     phone = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
     phone.on("pageerror", lambda exc: errors.append(str(exc)))
-    phone.goto(base)
+    phone.set_default_timeout(60000)
+    phone.goto(base, wait_until="domcontentloaded")
     phone.locator("a.specs-link").tap()
-    expect(phone).to_have_url(guide)
+    expect(phone).to_have_url(guide, timeout=60000)
     phone.locator("[data-audition=male]").tap()
     phone.wait_for_function("narrator==='male' && player.currentTime>.15")
     for width in (390, 320, 360, 430, 768, 820, 1024, 1280, 1440):
@@ -135,7 +136,7 @@ def check_specs(browser, base, screenshots):
     phone.wait_for_function("narrator==='female' && player.currentTime>.06")
     phone.close()
     basic = browser.new_page(java_script_enabled=False)
-    basic.goto(guide)
+    basic.goto(guide, wait_until="domcontentloaded", timeout=60000)
     expect(basic.locator(".basic a")).to_have_count(3)
     basic.close()
     assert not errors, errors

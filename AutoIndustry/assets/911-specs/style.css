@@ -94,6 +94,8 @@ th{font-weight:600}.quick th{background:#133732;color:white;font-size:13.5px;whi
 .side-top button{font-size:12px;color:var(--teal);text-decoration:underline;text-underline-offset:3px}.now strong{line-height:1.55}.word{text-align:inherit}.speaker .i{pointer-events:none}.intro .word{color:#d9e9e0}.intro .word:hover{color:#382100}.soundbar .now{line-height:1.6} @media (max-width:380px){.intro .ctas{column-gap:10px}.primary{font-size:12px}.quick .section-head{gap:6px}.quick .section-head h2{font-size:19px}}
 
 /* The same voice picker stays available on every reading surface. */
+#loading{font-size:12px;color:#c9d7d0}
+#loading a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 .auditions{display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
 .auditions>span{display:block;height:13px;border-left:1px solid #dabe805c}
 .auditions .listen{gap:7px;font-size:14px;letter-spacing:.01em}
