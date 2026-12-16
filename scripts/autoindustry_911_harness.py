@@ -11,16 +11,21 @@ from urllib.parse import unquote, urlsplit
 from bs4 import BeautifulSoup
 from playwright.sync_api import expect, sync_playwright
 
+from autoindustry_specs_harness import check_recordings, check_specs
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "AutoIndustry"
 
 
 def check_documents():
+    check_recordings()
     documents = {
         p.name: BeautifulSoup(p.read_text(encoding="utf-8"), "html.parser")
         for p in SITE.glob("*.html")
     }
-    assert len(documents) == 10, documents.keys()
+    assert len(documents) == 11 and "911-specs.html" in documents, documents.keys()
+    assert documents["index.html"].select_one('.hero a[href="911-specs.html"]')
+    assert documents["911-specs.html"].select_one('a[href="index.html"]')
     fragments = {}
     for name, doc in documents.items():
         ids = [tag["id"] for tag in doc.select("[id]")]
@@ -110,6 +115,7 @@ def check_browser(base, screenshots):
         basic.goto(base.rstrip("/") + "/appendix.html#videos")
         expect(basic.get_by_role("heading", name="视频与出处")).to_be_visible()
         expect(basic.get_by_text("保时捷 911 发动机生产 · 六缸水平对置装配线")).to_be_visible()
+        check_specs(browser, base, screenshots)
         browser.close()
     print("Chromium desktop/mobile: cover, navigation, deep links, zoom, responsive width and no-JS reader OK")
 

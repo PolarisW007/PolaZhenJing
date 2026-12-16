@@ -311,7 +311,10 @@ def shell(filename, name, position, article, sections, cover):
       <h1>保时捷 <em>911</em><span>整车构造与原理图解</span></h1>
       <p class="hero-summary">从车身和动力总成到座舱，图解 911 的七大系统。</p>
       <p class="byline">{AUTHOR}</p>
-      <a class="start-reading" href="#contents">查看七大系统 <span aria-hidden="true">↓</span></a>
+      <div class="hero-actions">
+        <a class="start-reading" href="#contents">查看七大系统 <span aria-hidden="true">↓</span></a>
+        <a class="start-reading specs-link" href="911-specs.html">911 双语参数手册 <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
     <div class="hero-media"><img src="{cover_path}" alt="深绿色保时捷 911 的前轮、翼子板和前灯"
       width="{width}" height="{height}" fetchpriority="high"></div>
