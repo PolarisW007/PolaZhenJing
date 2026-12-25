@@ -32,6 +32,12 @@ if (viewer && typeof viewer.showModal === "function") {
     viewerImage.removeAttribute("src");
     openedFrom?.focus({ preventScroll: true });
   });
+  document.addEventListener("autoindustry:languagechange", () => {
+    if (!viewer.open) return;
+    const alt = openedFrom?.querySelector("img")?.alt || "";
+    viewerImage.alt = alt;
+    viewerCaption.textContent = alt;
+  });
 }
 
 const smallScreen = matchMedia("(max-width: 760px)");

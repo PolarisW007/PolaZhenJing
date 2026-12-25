@@ -8,7 +8,10 @@
   <meta name="author" content="熾駒 Polaris">
   <title>发动机本体 · 保时捷 911 整车构造与原理图解 · PolaZhenjing</title>
   <link rel="stylesheet" href="assets/reader.css">
-  <script src="assets/reader.js" defer></script>
+  <link rel="stylesheet" href="assets/language.css">
+  <script src="assets/i18n/engine.en.js" defer></script>
+  <script src="assets/language.js" defer></script>
+  <script src="assets/reader.js?v=2" defer></script>
 </head>
 <body class="chapter">
 <a class="skip-link" href="#main-content">跳到正文</a>
@@ -40,7 +43,9 @@
         <summary>本章目录</summary>
         <nav aria-label="页内目录"><ul><li><a href="#chapter2">2 发动机本体</a></li>
 <li><a href="#section4">2.1 气缸 活塞 连杆与曲轴</a></li>
+<li><a href="#bearing-film-cooling"><span data-ai-lang="zh" lang="zh-CN">2.1 补充：轴瓦油膜与活塞散热</span><span data-ai-lang="en" lang="en">2.1 In depth: Bearing oil films and piston cooling</span></a></li>
 <li><a href="#section5">2.2 四冲程 气门与正时</a></li>
+<li><a href="#exhaust-stroke"><span data-ai-lang="zh" lang="zh-CN">2.2 补充：排气门打开之后</span><span data-ai-lang="en" lang="en">2.2 In depth: After the exhaust valve opens</span></a></li>
 <li><a href="#section11">2.3 发动机支承与附件驱动</a></li></ul></nav>
       </details>
     </aside>
@@ -84,6 +89,12 @@
 <figure id="fig-053"><a class="figure-media" href="assets/media/68819b3b71bd45a1.webp" data-zoom aria-label="放大图像：图 053  活塞上的气环与油环  ·  通用原理"><img src="assets/media/68819b3b71bd45a1.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 053  活塞上的气环与油环  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 053　活塞上的气环与油环</strong>　·　通用原理</p><p class="figure-credit">气环帮助密封燃烧气体，油环把缸壁多余机油刮回下部。缸壁保留薄油膜。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=5&amp;t=486" target="_blank" rel="noopener noreferrer">CARinfo3D　P05　08:06</a></p></figcaption></figure></div>
 <p>911 的曲轴沿车身纵向布置，位于两列气缸之间。左右对置缸使用各自的曲柄销，两侧活塞在车身坐标中的运动方向相反。直列动画适合看活塞销、连杆大头、主轴颈三处接合，具体位置可与同节的 992.1 曲轴和活塞连杆拆车件对应。</p>
 <p class="reference-line"><strong>继续看　</strong><a href="#section5">四冲程与气门同步</a>　<a href="thermal.html#section8">曲轴油膜如何形成</a></p>
+<section class="deep-dive">
+  <h3 id="bearing-film-cooling"><span data-ai-lang="zh" lang="zh-CN">轴瓦油膜与活塞散热</span><span data-ai-lang="en" lang="en">Bearing oil films and piston cooling</span></h3>
+  <p><span data-ai-lang="zh" lang="zh-CN">沿图 049 的传力路径看，连杆大头的载荷要跨过一层油膜才传到曲柄销。轴颈旋转把机油带进逐渐收窄的间隙，形成承载的油楔；油泵负责补油，轴瓦处的承载压力主要来自轴颈转动。曲轴主轴颈与主轴瓦之间也是这个原理。</span><span data-ai-lang="en" lang="en">Follow the load path in Figure 049: the connecting rod big end transmits its load to the crankpin through a film of oil. The rotating journal draws oil into a narrowing gap, forming a wedge that supports the load. The pump replenishes the oil, but journal rotation generates most of the pressure that carries the load. The same principle applies at the crankshaft main bearings.</span></p>
+  <p><span data-ai-lang="zh" lang="zh-CN">活塞顶吸收的热，一部分经活塞环传给缸壁，再经缸体金属传到水套。设有活塞冷却喷嘴的设计，还能靠喷向活塞底面的机油带走一部分热。水套是缸体和缸盖内的冷却液通道，冷却液并不直接冲洗活塞。</span><span data-ai-lang="en" lang="en">Some heat absorbed by the piston crown passes through the rings into the cylinder wall, then through the block to the coolant jacket. Where piston-cooling jets are fitted, oil sprayed onto the underside of the piston carries away more heat. Coolant flows through passages in the block and heads without directly contacting the piston.</span></p>
+  <p class="reference-line"><a href="thermal.html#oil-circuit"><span data-ai-lang="zh" lang="zh-CN">7.4　机油怎样送到轴瓦并回收</span><span data-ai-lang="en" lang="en">7.4 How oil reaches the bearings and returns</span></a>　<a href="thermal.html#coolant-circuit"><span data-ai-lang="zh" lang="zh-CN">7.5　水套的热怎样送到散热器</span><span data-ai-lang="en" lang="en">7.5 How heat moves from the water jacket to the radiator</span></a></p>
+</section>
 <p id="seriesEngineShell" class="reference-line"><strong>2.1　气缸 活塞 连杆与曲轴　</strong><a href="#section4">本节原理</a>　<a href="index.html#contents">目录</a></p>
 <h3><strong>缸体、缸盖与飞轮的装配位置</strong></h3>
 <p>沿发动机剖面看，缸体固定气缸和曲轴的主要位置，缸盖从燃烧室上方封住气缸。曲轴一端带飞轮，起动时飞轮接收起动机的力，发动机运转后又从这一端向传动系统交出扭矩。</p>
@@ -187,6 +198,12 @@
 <figure id="fig-092"><a class="figure-media" href="assets/media/3315a13931c3289a.webp" data-zoom aria-label="放大图像：图 092  排气 活塞上行  ·  通用原理"><img src="assets/media/3315a13931c3289a.webp" width="852" height="480" loading="lazy" decoding="async" alt="图 092  排气 活塞上行  ·  通用原理"></a><figcaption><p class="figure-title"><strong>图 092　排气 活塞上行</strong>　·　通用原理</p><p class="figure-credit">排气门开启，废气进入排气歧管，接着可驱动废气涡轮。</p><p class="figure-credit"><a href="https://www.bilibili.com/video/BV1AzEfziERP/?p=4&amp;t=75" target="_blank" rel="noopener noreferrer">Animagraffs　P04　01:15</a></p></figcaption></figure></div>
 <p>曲轴两圈对应凸轮轴一圈。以 900 转/分为例，单缸每分钟完成 900 ÷ 2 = 450 次循环。六缸均匀点火时，曲轴每转一圈有三个气缸依次开始做功。动画用直列多缸展示共用曲轴，Carrera S 的六缸分居曲轴两侧。</p>
 <p class="reference-line"><strong>继续看　</strong><a href="thermal.html#section6">涡轮怎样利用排气</a>　<a href="thermal.html#section7">点火与喷油如何同步</a></p>
+<section class="deep-dive">
+  <h3 id="exhaust-stroke"><span data-ai-lang="zh" lang="zh-CN">排气门打开之后</span><span data-ai-lang="en" lang="en">After the exhaust valve opens</span></h3>
+  <p><span data-ai-lang="zh" lang="zh-CN">排气门通常在做功末段、活塞到达下止点之前开始打开。最初一股废气靠缸内外压差涌出；随后活塞上行，把更多废气推出气缸。排气结束时仍可能有残余气，留多少与气门时序和进排气压差有关。</span><span data-ai-lang="en" lang="en">The exhaust valve typically starts opening late in the power stroke, before the piston reaches bottom dead center. The pressure difference first drives a pulse of gas out of the cylinder. As the piston rises on the exhaust stroke, it pushes more gas out. Some exhaust can remain, depending on valve timing and the pressure difference between intake and exhaust.</span></p>
+  <p><span data-ai-lang="zh" lang="zh-CN"><strong>涡轮增压机的排气主路：</strong>气缸 → 排气门与排气道 → 排气歧管 → 涡轮热端 → 后处理 → 消声器 → 尾管。</span><span data-ai-lang="en" lang="en"><strong>Main exhaust path in a turbocharged engine:</strong> cylinder → exhaust valve and port → exhaust manifold → turbine → aftertreatment → muffler → tailpipe.</span></p>
+  <p class="reference-line"><a href="thermal.html#exhaust-emissions"><span data-ai-lang="zh" lang="zh-CN">7.3　从涡轮出口继续看尾气净化</span><span data-ai-lang="en" lang="en">7.3 Follow the exhaust from the turbine to aftertreatment</span></a></p>
+</section>
 <p id="seriesValve" class="reference-line"><strong>2.2　四冲程 气门与正时　</strong><a href="#section5">本节原理</a>　<a href="index.html#contents">目录</a></p>
 <h3><strong>气门间隙、开启时间和开启高度</strong></h3>
 <p>凸轮基圆转到挺杆一侧时，气门保持关闭。液压间隙补偿元件在卸载时借机油补充柱塞腔并消除间隙；凸轮压下时，单向阀关住，腔内的油短时支承载荷，作用力继续传给气门。微量泄漏与再次补油使元件能适应热胀和磨损。</p>

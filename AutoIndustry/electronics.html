@@ -8,7 +8,10 @@
   <meta name="author" content="熾駒 Polaris">
   <title>电气电子系统 · 保时捷 911 整车构造与原理图解 · PolaZhenjing</title>
   <link rel="stylesheet" href="assets/reader.css">
-  <script src="assets/reader.js" defer></script>
+  <link rel="stylesheet" href="assets/language.css">
+  <script src="assets/i18n/electronics.en.js" defer></script>
+  <script src="assets/language.js" defer></script>
+  <script src="assets/reader.js?v=2" defer></script>
 </head>
 <body class="chapter">
 <a class="skip-link" href="#main-content">跳到正文</a>
@@ -42,7 +45,8 @@
 <li><a href="#section23">6.1 低压供电 起动与配电</a></li>
 <li><a href="#section24">6.2 控制器 传感器和车内网络</a></li>
 <li><a href="#section25">6.3 驾驶辅助 仪表与车机</a></li>
-<li><a href="#section27">6.4 车窗 雨刮与车身电机</a></li></ul></nav>
+<li><a href="#section27">6.4 车窗 雨刮与车身电机</a></li>
+<li><a href="#windowRegulator"><span data-ai-lang="zh" lang="zh-CN">车窗驱动与防夹</span><span data-ai-lang="en" lang="en">Window drive and anti-pinch</span></a></li></ul></nav>
       </details>
     </aside>
     <article class="reader" aria-label="电气电子系统">
@@ -189,6 +193,24 @@
 <tr><td><p><strong>行李舱灯、照明开关和低压附件</strong></p></td><td><p>利用车身模块的上锁、亮度、时限条件进行控制。</p></td></tr></tbody></table></div>
 
 <p class="reference-line"><a href="#visual27">部件照片与拆解画面</a>　<a href="body.html#section29">1.2 车门内板与锁止</a></p>
+<section class="deep-dive">
+  <h3 id="windowRegulator"><strong><span data-ai-lang="zh" lang="zh-CN">电动车窗：从开关到玻璃</span><span data-ai-lang="en" lang="en">Power windows: from switch to glass</span></strong></h3>
+  <p><span data-ai-lang="zh" lang="zh-CN">按键发出的是升降请求。以常见的钢索式升降器为例，门控或电机内置控制器接收请求、读取反馈，再由功率驱动级给电机供电并控制方向。</span><span data-ai-lang="en" lang="en">The switch requests movement. In a typical cable-operated regulator, a door module or a controller built into the motor reads the request and feedback. Its power stage energizes the motor and selects its direction.</span></p>
+  <div class="table-scroll" tabindex="0" role="region" aria-labelledby="windowRegulator">
+    <table>
+      <thead><tr><th scope="col"><p><span data-ai-lang="zh" lang="zh-CN">沿哪条路径看</span><span data-ai-lang="en" lang="en">Path to follow</span></p></th><th scope="col"><p><span data-ai-lang="zh" lang="zh-CN">信号或动作如何传递</span><span data-ai-lang="en" lang="en">How the signal or motion travels</span></p></th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><p><span data-ai-lang="zh" lang="zh-CN">开关 → 门控</span><span data-ai-lang="en" lang="en">Switch → door control</span></p></th><td><p><span data-ai-lang="zh" lang="zh-CN">开关给出方向与操作模式；控制器按电源状态等条件决定是否执行。带无框门短降功能的系统还会处理门把手或锁体的状态信号。</span><span data-ai-lang="en" lang="en">The switch indicates direction and operating mode. The controller checks conditions such as power status before acting. Systems with frameless-window indexing also process handle or latch status.</span></p></td></tr>
+        <tr><th scope="row"><p><span data-ai-lang="zh" lang="zh-CN">电机 → 减速机构 → 卷筒 → 钢索与滑块</span><span data-ai-lang="en" lang="en">Motor → reduction gear → drum → cables and sliders</span></p></th><td><p><span data-ai-lang="zh" lang="zh-CN">减速机构提高输出扭矩，带槽卷筒收一侧钢索、放另一侧。钢索经导轮牵引滑块，滑块夹持玻璃沿导轨移动；电机反转时，牵引方向随之改变。</span><span data-ai-lang="en" lang="en">The reduction gear increases output torque. A grooved drum takes up cable on one side and pays it out on the other. Guided by pulleys, the cable pulls the sliders, which carry the glass along the rails. Reversing the motor reverses travel.</span></p></td></tr>
+        <tr><th scope="row"><p><span data-ai-lang="zh" lang="zh-CN">电机反馈 → 控制器</span><span data-ai-lang="en" lang="en">Motor feedback → controller</span></p></th><td><p><span data-ai-lang="zh" lang="zh-CN">有的系统用霍尔传感器或其他编码器的脉冲计数，从参考位置估算行程，用脉冲间隔估算速度；也有系统用电机电流估计负载，或结合多种信号。</span><span data-ai-lang="en" lang="en">Some systems count pulses from Hall-effect sensors or another type of encoder to estimate travel from a reference position, and use pulse timing to estimate speed. Others infer load from motor current or combine several signals.</span></p></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><span data-ai-lang="zh" lang="zh-CN">正常上升到顶时，玻璃进入密封条，速度和负载也会变化；有位置学习的系统可在预期的上端位置停止。若在受保护的上升行程内提前出现异常增载或减速，控制器可能判为夹阻，停止或反向退让。仅凭电流升高或速度下降，不能区分正常到顶与中途遇阻。</span><span data-ai-lang="en" lang="en">During normal closing, speed and load change as the glass enters the seal. A system that learns window position can stop at the expected upper limit. If load rises or speed drops unexpectedly earlier in the protected closing range, the controller can detect a possible obstruction and stop or reverse. A current rise or speed drop alone cannot tell normal closure from an obstruction.</span></p>
+  <p><span data-ai-lang="zh" lang="zh-CN">各车型的感测方式、保护区间与回退策略可能不同；这里是通用原理，不是 992.1 的原厂算法。防夹不能代替观察，务必让手和物品远离升降路径，不要用它们测试防夹。</span><span data-ai-lang="en" lang="en">Sensing methods, protection ranges, and reversal strategies vary by vehicle. This is a general explanation, not the factory algorithm for the 992.1. Watch the window as it moves and keep hands and objects clear. Never use them to test anti-pinch.</span></p>
+  <p class="reference-line"><strong><span data-ai-lang="zh" lang="zh-CN">延伸观看（通用主题，非原厂资料）</span><span data-ai-lang="en" lang="en">Further viewing (general topic, not factory documentation)</span></strong>　<a href="https://www.bilibili.com/video/BV11F411t7kZ/" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">按键如何控制车窗升降</span><span data-ai-lang="en" lang="en">How a switch raises and lowers the window</span></a></p>
+  <p class="reference-line"><strong><span data-ai-lang="zh" lang="zh-CN">继续看</span><span data-ai-lang="en" lang="en">Read next</span></strong>　<a href="body.html#framelessWindow"><span data-ai-lang="zh" lang="zh-CN">无框门的导向与短降</span><span data-ai-lang="en" lang="en">Frameless window guides and indexing</span></a>　<a href="cabin.html#cabinWindowUse"><span data-ai-lang="zh" lang="zh-CN">车窗操作与异常现象</span><span data-ai-lang="en" lang="en">Window operation and warning signs</span></a></p>
+</section>
 <p id="visual27" class="reference-line"><strong>6.4　车窗 雨刮与车身电机</strong>　<a href="#chapter6">本章总览</a>　<a href="index.html#contents">目录</a></p>
 <h3><strong>雨刮传动与车窗升降</strong></h3>
 <div class="figure-grid"><figure id="fig-253"><a class="figure-media" href="assets/media/3af0074fa3fc7ac6.webp" data-zoom aria-label="放大图像：图 253  雨刮电机  ·  Black Gold · 992.1 拆车"><img src="assets/media/3af0074fa3fc7ac6.webp" width="816" height="465" loading="lazy" decoding="async" alt="图 253  雨刮电机  ·  Black Gold · 992.1 拆车"></a><figcaption><p class="figure-title"><strong>图 253　雨刮电机</strong>　·　Black Gold · 992.1 拆车</p><p class="figure-credit">电驱壳体与输出转轴相连，后者驱动曲柄。</p><p class="figure-credit"><a href="https://www.blackgoldparts.com/products/2020-porsche-911-carrera-992-windshield-wiper-regulator-motor" target="_blank" rel="noopener noreferrer">图片来源及车型资料</a></p></figcaption></figure>
