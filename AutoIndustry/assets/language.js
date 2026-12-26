@@ -156,12 +156,18 @@
     }
   }
 
-  const picker = document.createElement('select');
+  const picker = document.createElement('div');
   picker.className = 'ai-language-picker';
-  for (const [value, label, lang] of [['zh', '中文', 'zh-CN'], ['en', 'English', 'en'], ['bilingual', '中英对照 / Both', 'zh-CN']]) {
-    const option = new Option(label, value);
-    option.lang = lang;
-    picker.add(option);
+  picker.setAttribute('role', 'group');
+  const buttons = [];
+  for (const [value, label, lang] of [['zh', '中文', 'zh-CN'], ['en', 'English', 'en'], ['bilingual', '中英对照', 'zh-CN']]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.aiLanguage = value;
+    button.lang = lang;
+    button.textContent = label;
+    picker.append(button);
+    buttons.push(button);
   }
   const header = document.querySelector('.topbar-inner, .top .nav');
   header.append(picker);
@@ -176,8 +182,15 @@
     mode = next;
     root.dataset.aiMode = mode;
     root.lang = mode === 'en' ? 'en' : 'zh-CN';
-    picker.value = mode;
     picker.setAttribute('aria-label', mode === 'en' ? 'Reading language' : mode === 'bilingual' ? '阅读语言 / Reading language' : '阅读语言');
+    for (const button of buttons) {
+      const value = button.dataset.aiLanguage;
+      button.setAttribute('aria-pressed', String(value === mode));
+      if (value === 'bilingual') {
+        button.lang = mode === 'en' ? 'en' : 'zh-CN';
+        button.textContent = mode === 'en' ? 'Bilingual' : '中英对照';
+      }
+    }
     for (const { node, zh, en, left, right, companion } of textItems) {
       if (mode === 'en') node.data = left + en + right;
       else if (mode === 'bilingual' && !companion) node.data = `${zh} / ${en}`;
@@ -194,9 +207,11 @@
   }
 
   setMode(readPreference());
-  picker.addEventListener('change', () => {
-    try { localStorage.setItem(storageKey, picker.value); } catch { shareMode = true; }
-    setMode(picker.value);
+  picker.addEventListener('click', (event) => {
+    const next = event.target.dataset.aiLanguage;
+    if (!next || next === mode) return;
+    try { localStorage.setItem(storageKey, next); } catch { shareMode = true; }
+    setMode(next);
     if (currentUrl.protocol !== 'file:' && shareMode) {
       const url = new URL(location.href);
       url.searchParams.set('lang', mode);
