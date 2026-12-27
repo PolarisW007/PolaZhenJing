@@ -1,0 +1,41 @@
+{
+  "mode": "dry-run",
+  "inventory_sha256": "92493162f5a49dd2901df219516608ae2d7bbb0573cf42723efb7c9ed54cebe5",
+  "profile_id": "9153b569014f93cd818aa5de8944092d28b0d32ed2582ed736293270022551df",
+  "profile": {
+    "model": "speech-2.8-turbo",
+    "stream": false,
+    "language_boost": "English",
+    "output_format": "hex",
+    "text_normalization_mode": "quality",
+    "pronunciation_dict": {
+      "tone": [
+        "PDK/P D K",
+        "PASM/P A S M",
+        "PSM/P S M",
+        "ABS/A B S",
+        "DME/D M E",
+        "PCCB/P C C B",
+        "OBD/O B D"
+      ]
+    },
+    "audio_setting": {
+      "sample_rate": 32000,
+      "bitrate": 128000,
+      "format": "mp3",
+      "channel": 1
+    },
+    "voices": {
+      "female": "English_Graceful_Lady",
+      "male": "English_Trustworth_Man"
+    }
+  },
+  "requests": 12856,
+  "input_characters": 519220,
+  "estimated_usd": "31.1532",
+  "conservative_reservation_usd": "39.26244",
+  "network_requests": 0,
+  "limits": "Local reservations cannot enforce a provider-side hard spending cap. Unknown outcomes are never automatically retried.",
+  "pricing_source": "https://platform.minimax.io/docs/pricing/overview",
+  "api_source": "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+}

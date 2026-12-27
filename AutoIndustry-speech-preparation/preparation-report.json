@@ -1,0 +1,40 @@
+{
+  "status": "preparation_complete_delivery_blocked",
+  "inventory": "inventory.json",
+  "inventory_sha256": "92493162f5a49dd2901df219516608ae2d7bbb0573cf42723efb7c9ed54cebe5",
+  "scope": "10 illustrated pages; existing 911 manual retained",
+  "browser_collection_runs": 2,
+  "inventory_reproducibility": "identical bytes",
+  "english_blocks": 2833,
+  "unique_sentences": 3504,
+  "unique_words": 3604,
+  "unique_clips": 7071,
+  "reusable_content_entries": 643,
+  "unique_existing_audio_files_decoded": 1250,
+  "existing_audio_decode_failures": 0,
+  "new_audio_files_required": 12856,
+  "new_input_characters_dual_voice": 519220,
+  "model_estimates_usd": {
+    "speech-2.8-hd": { "estimate": "51.922", "conservative_reservation": "65.4374" },
+    "speech-2.8-turbo": { "estimate": "31.1532", "conservative_reservation": "39.26244" }
+  },
+  "generator_tests": { "passed": 18, "failed": 0, "evidence": "test-results.json" },
+  "browser_console_errors": 0,
+  "site_source_unchanged": true,
+  "real_minimax_requests": 0,
+  "new_audio_generated": 0,
+  "ui_integration": "not_started_pending_complete_recordings",
+  "production_writes": 0,
+  "github_writes": 0,
+  "blockers": [
+    "No usable MINIMAX_API_KEY configuration has been provided",
+    "No concrete cost or budget authorization has been received",
+    "Account region and applicable account pricing remain unverified"
+  ],
+  "billing_limits": "Estimates use official international USD prices. Local reservation checks are not a provider-side hard spending cap. Unknown request outcomes are not retried automatically.",
+  "sources": [
+    "https://platform.minimax.io/docs/pricing/overview",
+    "https://platform.minimax.io/docs/api-reference/speech-t2a-http",
+    "https://platform.minimax.io/docs/guides/speech-voice-management"
+  ]
+}
