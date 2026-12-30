@@ -6,6 +6,8 @@ import numpy as np, struct, json,sys,io
 from pathlib import Path as P
 import hashlib,math,os,subprocess,tempfile,collections
 from PIL import Image
+from factory_hood import restore
+from startup import build as build_startup
 if len(sys.argv)!=3: raise SystemExit('Usage: python3 prepare_shell.py SOURCE.glb OUTPUT_DIRECTORY')
 dest=P(sys.argv[2]).resolve()
 dest.mkdir(exist_ok=True,parents=True)
@@ -334,3 +336,5 @@ def export(rows,filename,lite):
 rows=prepare()
 export(rows,'m5.glb',False)
 with tempfile.TemporaryDirectory() as tmp:export(optimize(rows,tmp),'m5-lite.glb',True)
+restore(dest)
+build_startup(dest)

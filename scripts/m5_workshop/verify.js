@@ -59,6 +59,47 @@ async () => {
     }
   }
   result.inventory={kinds:cls.length,positions:units.length,meshes:meshes.length,totals}
+  // The painted panel has one perimeter and no interior holes. Check the
+  // topology and the actual triangles in both former inlet regions.
+  const hood=by.hood.units[0].parts.find(m=>m.name.startsWith('hood__'))
+  check(hood&&hood.userData.mat.color.getHexString()==='91908b','C28 finish')
+  const geo=hood.geometry,idx=geo.index.array,pos=geo.attributes.position
+  const edges=new Map(),border=new Map()
+  for(let i=0;i<idx.length;i+=3){
+    for(let j=0;j<3;j++){
+      const a=idx[i+j],b=idx[i+(j+1)%3],key=Math.min(a,b)*pos.count+Math.max(a,b)
+      edges.set(key,(edges.get(key)||0)+1)
+    }
+  }
+  for(const [key,n] of edges){
+    if(n===2)continue
+    check(n===1,'nonmanifold bonnet')
+    const a=Math.floor(key/pos.count),b=key%pos.count
+    for(const [i,j] of [[a,b],[b,a]]){
+      if(!border.has(i))border.set(i,[])
+      border.get(i).push(j)
+    }
+  }
+  const seen=new Set(),todo=[border.keys().next().value]
+  while(todo.length){
+    const k=todo.pop()
+    if(seen.has(k))continue
+    seen.add(k)
+    check(border.get(k)?.length===2,'bonnet boundary')
+    todo.push(...border.get(k))
+  }
+  check(seen.size===border.size,'interior bonnet opening')
+  const {Raycaster}=await import('three')
+  const ray=new Raycaster()
+  let samples=0
+  for(let i=0;i<15;i++)for(let j=-12;j<=12;j++){
+    const x=-1.97+i*.025,z=j*.026
+    ray.set(V(x,1.5,z),V(0,-1,0))
+    const hits=ray.intersectObject(hood,false)
+    check(hits.length&&hits[0].point.y>.816,'missing bonnet at '+x+','+z)
+    samples++
+  }
+  result.bonnet={boundaries:1,samples,paint:'C28'}
   const fixedCounts={bore:8,piston:8,rod:8,pin:8,cam:4,camLobe:32,crankpin:4,intakeValve:16,exhaustValve:16,
     sparkPlug:8,injector:8,turbo:2,turbine:2,impeller:2,intercooler:2,door:4,rim:4,tire:4,
     rotor:4,caliper:4,brakePiston:14,pad:8,guidePin:4,parkingMotor:2,transfer:1,transferChain:1,axle:4}

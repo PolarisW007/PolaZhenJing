@@ -53,6 +53,7 @@ def build(tool, output):
         assert source in html
         html = html.replace(source,'<style>\n'+(LAB/sheet).read_text(encoding='utf-8')+'\n</style>')
     html = re.sub(r'<script type="importmap">.*?</script>','',html)
+    html = html.replace('./start.webp','data:image/webp;base64,'+encoded(LAB/'start.webp'))
     html = html.replace('./mark.svg','data:image/svg+xml;base64,'+encoded(LAB/'mark.svg'))
     code = code.replace('./cutaway.webp','data:image/webp;base64,'+encoded(LAB/'cutaway.webp'))
     code = re.sub(r'</script',r'<\\/script',code,flags=re.I)

@@ -1,7 +1,8 @@
 import * as T from 'three'
 import {GLTFLoader} from './vendor/GLTFLoader.js'
 import {book,V,pi,clip,tools,gears,phaseRad,firing} from './mechanics.js'
-import {exterior} from './shell.js'
+import {exterior,refineShell} from './shell.js'
+import {loadShell} from './delivery.js'
 import {engine} from './engine.js'
 import {driveline} from './drive.js'
 import {runningGear} from './chassis.js'
@@ -25,7 +26,7 @@ function offset(u){
  if(sys==='drive')return V(c.x*.35+.16*Math.sin(a),-.55+.28*Math.cos(a),c.z*1.12+.49*Math.sin(a))
  return V(c.x*.574+.312*Math.sin(a),(c.y-.3)*.93+.38*Math.cos(a),c.z*1.36+.19*Math.sin(a))
 }
-export async function createCar(detail=1){
+export async function createCar(detail=1,automatic=false){
  const root=new T.Group(),by=Object.create(null),units=[],ticks=[],meshes=[],paints=[],bulbs=[]
  const tick=f=>ticks.push(f)
  function node(id,place,base=[0,0,0],opt={}){
@@ -37,11 +38,8 @@ export async function createCar(detail=1){
   return g
  }
  const api={node,tick,detail,paints,bulbs,...tools(detail)}
- const file=detail?'m5.glb':'m5-lite.glb',loader=new GLTFLoader()
- const bar=document.querySelector('#load progress')
- const model=globalThis.m5Offline ? await loader.parseAsync(globalThis.m5Offline.model(file),'') :
-  await loader.loadAsync('./'+file,e=>{if(bar&&e.lengthComputable)bar.value=100*e.loaded/e.total})
- exterior(api,model)
+ const {scene,upgrade}=await loadShell(new GLTFLoader(),detail,automatic)
+ const shell=exterior(api,scene)
  engine(api);driveline(api);runningGear(api);equipment(api);amenities(api)
  for(const p of Object.values(by)){
   if(p.parent&&!by[p.parent])throw Error('上级零件缺失 '+p.id+' / '+p.parent)
@@ -78,7 +76,22 @@ export async function createCar(detail=1){
    mat.emissiveIntensity=on
   }
  }
- return {root,units,by,meshes,members,animate,paints,bulbs}
+ const refine=upgrade&&async function(){
+  const full=await upgrade()
+  refineShell(shell,full)
+  // Use rest-space dimensions even if the driver is currently moving a part.
+  for(const u of new Set(shell.map(m=>m.userData.unit))){
+   u.box.makeEmpty()
+   for(const m of u.parts){
+    if(!m.geometry.boundingBox)m.geometry.computeBoundingBox()
+    u.box.union(m.geometry.boundingBox.clone().applyMatrix4(m.userData.rest))
+   }
+   u.box.getCenter(u.c);u.box.getSize(u.size)
+   if(u.id!=='lip')u.anchor.copy(u.c).sub(u.base)
+   u.delta=offset(u)
+  }
+ }
+ return {root,units,by,meshes,members,animate,paints,bulbs,refine}
 }
 export function state(scene,t=0,u={}){
  const road=u.road,k=scene,n=scenes[k]?.steps.length||3,step=Math.min(n-1,Math.floor(n*t))

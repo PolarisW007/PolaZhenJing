@@ -1,13 +1,17 @@
 import * as T from 'three'
 import {define,pi,V,wheel,sideName,wheelName,clip} from './mechanics.js'
+// Preserve paint numbers embedded in shared links to the original seven finishes.
+export const palette=['#0e5899','#e2e6ec','#9e1127','#323b49','#b6b9b4','#102f2a','#151820','#91908b']
+export const paintNames=['滨海蓝','冰川白','酒红','石墨灰','钛银','松林绿','曜石黑','多宁顿灰 · C28']
+export const defaultPaint=7
 define('engine','open','engine',`
 powerTrim|发动机上部饰罩|Engine top trim|覆盖夹角内高温区域的一部分。移除饰罩就能看到两台增压器和跨缸列歧管。
 towerTrim|发动机舱侧盖|Engine bay side cover|盖住前轮拱内侧的附件和支点，隔开线束与机舱上方的活动件。
 `)
 define('body','open','',`
-hood|发动机盖|Engine bonnet|两侧铰链在靠近风挡的一端。抬起前缘，可见纵置 V8 和两侧的冷却与进气附件。
+hood|发动机盖|Engine bonnet|F90 的铝制机盖表面封闭，两侧折线向风挡延伸。抬起前缘，可见纵置 V8 和两侧的冷却与进气附件。
 hoodLiner|机盖内衬|Bonnet insulation|位于盖板背面，遮蔽加强肋，并衰减发动机的高频噪声。|hood
-hoodInset|机盖内饰盖|Bonnet insert|教学车模的机盖局部造型，随整块机盖抬起。|hood
+hoodInset|机盖加强筋|Bonnet reinforcement|机盖内侧的冲压筋能提高薄板的抗弯刚度。打开机盖，从下方可以看到这段横向加强结构。|hood
 noseBadge|车头圆徽|Bonnet roundel|装在机盖前缘，可用它确认机盖的运动方向。|hood
 fender|前翼子板|Front wing|围在前轮上方，给转向和悬架跳动留出轮罩空间。
 fenderTrim|翼子板饰边|Wing trim|沿轮拱与侧面装饰件布置，遮住板件交界。|fender
@@ -136,7 +140,7 @@ const trunkParts=new Set('deck deckTrim deckLiner bootBadge tailClusterInner tai
 const handParts=new Set(['steeringWheel','paddle','wheelSwitch','hornKey'])
 export function exterior(api,glb){
  const {node,tick,paints,bulbs}=api,groups=new Map(),matCache=new Map()
- const paint=new T.MeshPhysicalMaterial({name:'paint',color:0x0e5899,metalness:.61,roughness:.22,clearcoat:1,clearcoatRoughness:.105,side:T.DoubleSide})
+ const paint=new T.MeshPhysicalMaterial({name:'paint',color:palette[defaultPaint],metalness:.61,roughness:.22,clearcoat:1,clearcoatRoughness:.105,side:T.DoubleSide})
  paints.push(paint)
  const handAxis=V(.963,.269,0).normalize()
  function group(id,code){
@@ -201,4 +205,25 @@ export function exterior(api,glb){
   m.material=mat
   inner.add(m)
  }
+ return elems
+}
+
+// The fast shell and both final models are exported with identical names and
+// pivots. Retain all interactive nodes, lamp states and the user's paint.
+export function refineShell(elems,glb){
+ const parts=new Map(),retired=new Set()
+ glb.scene.traverse(m=>{if(m.isMesh)parts.set(m.name,m)})
+ if(parts.size!==elems.length||elems.some(m=>!parts.has(m.name)))throw Error('车身版本不一致')
+ for(const m of elems){
+  const next=parts.get(m.name),mat=m.userData.mat
+  m.geometry.dispose()
+  m.geometry=next.geometry
+  if(mat.map&&next.material.map&&mat.map!==next.material.map){
+   const old=mat.map
+   if(mat.emissiveMap===old)mat.emissiveMap=next.material.map
+   mat.map=next.material.map
+   retired.add(old)
+  }
+ }
+ for(const texture of retired)texture.dispose()
 }

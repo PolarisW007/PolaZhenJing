@@ -96,6 +96,7 @@ def desktop(browser, url, evidence):
     start(page, url)
     c, go, slide, snap = interact(page, evidence)
     text = page.inner_text
+    page.wait_for_selector('canvas[data-model=fine]',timeout=29000)
     page.wait_for_timeout(480)
     snap('01-home')
     cv = page.locator('#webgl canvas')
@@ -117,10 +118,14 @@ def desktop(browser, url, evidence):
     page.wait_for_selector('.partTitle')
     c('back')
     c('colors')
-    for n in (1, 2, 3, 4, 5, 6, 0):
+    assert page.locator('[data-act="color:7"] svg').count()==1
+    assert '多宁顿灰' in page.locator('[data-act="color:7"]').get_attribute('title')
+    for n in (1, 2, 3, 4, 5, 6, 0, 7):
         c('color:' + str(n))
-        if n:
+        if n!=7:
             assert f'paint={n}' in page.url
+        else:
+            assert 'paint=' not in page.url
     c('collapse')
     c('parts')
     for name in ('hood','door','rearDoor','trunk','window','flap','park','lights'):
@@ -371,9 +376,76 @@ def portable(browser, url, evidence, phone=False, name='portable'):
     return {'offline':True,'phone':phone,'externalRequests':0,'consoleErrors':0}
 
 
+def progressive(browser, evidence):
+    """Cut the first response short, then hold the refinement until the user interacts."""
+    from threading import Event
+    from urllib.parse import urlsplit
+    allow=Event()
+    requested=[]
+    start=(LAB/'m5-start.bin').read_bytes()
+    class Interrupted(Quiet):
+        def do_GET(self):
+            file=Path(urlsplit(self.path).path).name
+            if file in ('m5-start.bin','m5.glb'):
+                requested.append((file,self.headers.get('Range')))
+            if file=='m5.glb':
+                allow.wait(timeout=45)
+            if file!='m5-start.bin':
+                return super().do_GET()
+            offset=int((self.headers.get('Range') or 'bytes=0-')[6:-1])
+            self.send_response(206 if offset else 200)
+            self.send_header('Content-Type','application/octet-stream')
+            self.send_header('Content-Length',str(len(start)-offset))
+            if offset:
+                self.send_header('Content-Range',f'bytes {offset}-{len(start)-1}/{len(start)}')
+            self.end_headers()
+            self.wfile.write(start[offset:] if offset else start[:196608])
+            self.close_connection=True
+    with ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Interrupted,directory=str(LAB))) as web:
+        Thread(target=web.serve_forever,daemon=True).start()
+        site=f'http://127.0.0.1:{web.server_port}/'
+        p,errors,external=page_for(browser,site)
+        try:
+            p.goto(site,wait_until='domcontentloaded')
+            p.wait_for_function("document.querySelector('#load progress').value>0")
+            c,go,slide,snap=interact(p,evidence)
+            snap('startup',40)
+            ready(p)
+            p.wait_for_selector('canvas[data-model=start]')
+            assert requested[1][0]=='m5-start.bin' and requested[1][1].startswith('bytes=')
+            offset=int(requested[1][1][6:-1])
+            assert 0<offset<=196608,requested
+            snap('fast')
+            c('colors')
+            c('color:0')
+            c('collapse')
+            c('parts')
+            c('toggle:hood')
+            c('collapse')
+            assert 'paint=0' in p.url and 'open=hood' in p.url
+            snap('fast-hood')
+            allow.set()
+            p.wait_for_selector('canvas[data-model=fine]',timeout=25000)
+            assert 'paint=0' in p.url and 'open=hood' in p.url
+            snap('refined-hood')
+            assert len(requested)==3,requested
+            p.wait_for_function("""async()=>!!(await (await caches.open('pola-m5-shell')).keys())
+                                .find(key=>key.url.includes('/m5.glb?'))""")
+            p.reload(wait_until='domcontentloaded')
+            ready(p)
+            p.wait_for_selector('canvas[data-model=fine]')
+            assert len(requested)==3,requested
+            assert 'open=hood' in p.url and 'paint=0' in p.url
+            return {'resumedFrom':offset,'startupBytes':len(start),'preservedView':True,'cachedReload':True}
+        finally:
+            allow.set()
+            web.shutdown()
+            finish(p,[e for e in errors if 'ERR_CONTENT_LENGTH_MISMATCH' not in e],external)
+
+
 def failure_and_recovery(browser,site):
     p=browser.new_page(viewport={'width':1000,'height':780})
-    p.route('**/m5.glb',lambda r:r.abort())
+    p.route('**/m5.glb*',lambda r:r.abort())
     p.goto(site+'#quality=fine&scene=v8&at=5000')
     p.wait_for_selector('#load .retry')
     p.locator('#load .retry').click()
@@ -388,7 +460,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--offline',type=Path,help='single self-contained HTML file')
     parser.add_argument('--evidence',type=Path,help='output folder for screenshots and check.json')
-    parser.add_argument('--only',choices=['fine','lite','desktop','phone','file','portable','recovery'])
+    parser.add_argument('--only',choices=['fine','lite','desktop','phone','file','portable','recovery','progressive'])
     args=parser.parse_args()
     if args.evidence:
         args.evidence.mkdir(parents=True,exist_ok=True)
@@ -405,6 +477,7 @@ def main():
               'lite':lambda:audit(browser,url,'lite'),
               'desktop':lambda:desktop(browser,url,args.evidence),
               'recovery':lambda:failure_and_recovery(browser,url),
+              'progressive':lambda:progressive(browser,args.evidence),
               'file':lambda:portable(browser,(LAB/'index.html').as_uri(),None,name='file'),
             }
             if args.offline:

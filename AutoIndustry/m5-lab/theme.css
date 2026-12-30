@@ -17,9 +17,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#1680dd}
 .first strong{z-index:1;text-shadow:0 1px 6px #0c2e4b}
 .first img{width:84%;height:auto;opacity:.91;right:-12%;bottom:-24%;pointer-events:none;filter:drop-shadow(0 7px 12px #092435)}
 .first:before{content:"";position:absolute;inset:0;opacity:.13;pointer-events:none;background:repeating-linear-gradient(-55deg,#fff0 0 18px,#f1fdff 18px 19px)}
-#load{background:#f5f8fc;color:#203b64}
-#load progress{accent-color:#0b5cac}
-.loadNote{color:#687990;font-size:11px;letter-spacing:.05em}
+#load{background:radial-gradient(ellipse at 48% 39%,#fff 1%,#f5f8fc 54%,#e3e9f1);color:#203b64;gap:10px}
+#load img{display:block;width:min(720px,96%);height:auto;object-fit:contain;max-height:58%;margin:-2% 0 0}
+#load span{font-weight:550;letter-spacing:.02em}
+#load progress{accent-color:#0b5cac;width:min(224px,66%);height:9px}
+.loadNote{color:#58708b;font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.05em}
 .retry{background:#084c9a;color:white;padding:10px 19px;border-radius:9px}
 .labCtrl{margin:14px 0 16px}
 .labCtrl .twins{margin-bottom:12px}
@@ -39,8 +41,8 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#1680dd}
 .specList dt{color:#5b6e86}
 .specList dd{color:#143361;font-weight:540}
 #readout{color:#16385f;max-width:100%;text-align:center;white-space:normal}
-#extra .paints{gap:7px}
-#extra .paints button{width:clamp(24px,6.4vw,31px);height:clamp(24px,6.4vw,31px)}
+#extra .paints{gap:6px}
+#extra .paints button{width:clamp(21px,6.4vw,28px);height:clamp(21px,6.4vw,28px);flex-shrink:0}
 @media(max-width:600px){
  .brand .logo{width:35px;height:23px}
  .labCtrl{margin:7px 0 10px}

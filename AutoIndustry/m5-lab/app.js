@@ -1,11 +1,12 @@
 import {comparison,videos,origin,launch,specs,press,museum,brakes,gearbox} from './reference.js'
 import {firing,gears,pistonTravel} from './mechanics.js'
+import {paintNames,defaultPaint} from './shell.js'
 import {studio} from './studio.js'
 import {systems,scenes,views,rearLessons} from './lessons.js'
 import {ic,logo} from './icons.js'
 function showLoadFailure(el){
  el.hidden=false
- el.innerHTML='<strong>三维模型未能载入</strong><p>请使用已开启硬件加速、支持 WebGL 2 的浏览器。</p><button type="button" class="retry">换轻量模型重试</button>'
+ el.innerHTML='<strong>三维模型未能载入</strong><p>请检查网络连接，并确认浏览器支持 WebGL 2。</p><button type="button" class="retry">换轻量模型重试</button>'
  el.querySelector('button').addEventListener('click',()=>{const h=new URLSearchParams(location.hash.slice(1));h.set('quality','lite');location.hash=h.toString();location.reload()})
 }
 
@@ -18,7 +19,7 @@ const initial=new URLSearchParams(location.hash.slice(1))
 const chosenQuality=['lite','fine'].includes(initial.get('quality'))?initial.get('quality'):'auto'
 const base={env:'studio',testBrake:false,bumpHeight:.08,high:false,course:.082,minimal:false,skeleton:false,id:null,sys:null,slot:0,scene:null,road:null,mode:'whole',view:'front',kit:false,group:false,solo:false,locate:false,auto:false,cut:false,gap:.68,loose:false,progress:0,rate:1,play:true,steer:null,gear:null,door:false,trunk:false,hood:false,flap:false,rearDoor:false,drive:null,singleCyl:false,oneTurbo:false,rearWheel:false,inputRpm:3000,rotors:false,window:false,lights:false,park:false}
 const ui={...base,quality:chosenQuality,detail:chosenQuality==='lite'||chosenQuality==='auto'&&autoSmall?0:1,pins:true,removed:new Set(),reduced:matchMedia('(prefers-reduced-motion: reduce)').matches}
-let stage,by={},parts=[],menu='',color=0,historyStack=[],prevStep=-1,busy=false,timer,library='',saved=[],learned=[],question='',result=-1,mode=''
+let stage,by={},parts=[],menu='',color=defaultPaint,historyStack=[],prevStep=-1,busy=false,timer,library='',saved=[],learned=[],question='',result=-1,mode=''
 try{({saved=[],learned=[]}=JSON.parse(localStorage.getItem('bmw-m5-f90-v1')||'{}'))}catch{}
 function save(){
  try{localStorage.setItem('bmw-m5-f90-v1',JSON.stringify({saved,learned}))}catch{}
@@ -81,7 +82,7 @@ function hideExtra(){menu='';extra.hidden=true}
 function extraMenu(k){
  if(menu===k)return hideExtra()
  menu=k;extra.hidden=false
- extra.innerHTML='<div class="smallTitle">'+(k==='colors'?'车漆颜色':'车身操控')+tool('collapse','x','收起')+'</div>'+(k==='colors'?'<div class="paints">'+stage.palette.map((c,i)=>'<button aria-label="'+['滨海蓝','冰川白','酒红','石墨灰','钛银','松林绿','曜石黑'][i]+'" title="'+['滨海蓝','冰川白','酒红','石墨灰','钛银','松林绿','曜石黑'][i]+'" data-act="color:'+i+'" style="--paint:'+c+'">'+(i===color?ic('check',17):'')+'</button>').join('')+'</div>':'<div class="switches">'+entries(trigger).map(([j,[ico,txt]])=>btn('toggle:'+j,ico,txt,on(ui[j]))).join('')+btn('reset','rotate-ccw','全复位')+'</div>')
+ extra.innerHTML='<div class="smallTitle">'+(k==='colors'?'车漆颜色':'车身操控')+tool('collapse','x','收起')+'</div>'+(k==='colors'?'<div class="paints">'+stage.palette.map((c,i)=>'<button aria-label="'+paintNames[i]+'" title="'+paintNames[i]+'" data-act="color:'+i+'" style="--paint:'+c+'">'+(i===color?ic('check',17):'')+'</button>').join('')+'</div>':'<div class="switches">'+entries(trigger).map(([j,[ico,txt]])=>btn('toggle:'+j,ico,txt,on(ui[j]))).join('')+btn('reset','rotate-ccw','全复位')+'</div>')
 }
 function chips(arr){
  return '<div class="chips">'+[...new Set(arr)].filter(id=>by[id]).map(id=>btn('part:'+id,null,by[id].name,on(id===ui.id))).join('')+'</div>'
@@ -271,12 +272,12 @@ function answer(i){
  $('#feedback').innerHTML='<strong>'+(ok?(learned.length===ids.length?'全部答对，'+ids.length+' 课已掌握！':'答对了！'):'再看一遍这个动作')+'</strong><p>'+s.why+'</p>'
 }
 function qualityMenu(){
- openDialog('info','画质与性能','当前使用'+(ui.detail?'精细模型':'轻量模型'),'<div class="guide"><div id="qualityMeter">'+stage.measures()+'</div><p>选择画质后会重新加载当前视图。手机优先选轻量，停下转动后会恢复清晰度。场景全景图只在切换时加载。</p><div class="twins">'+entries({auto:'自动',lite:'轻量',fine:'精细'}).map(([id,t])=>btn('resolution:'+id,null,t,on(id===ui.quality))).join('')+'</div></div>')
+ openDialog('info','画质与性能',stage.qualityText(),'<div class="guide"><div id="qualityMeter">'+stage.measures()+'</div><p>选择画质后会重新加载当前视图。手机优先选轻量，停下转动后会恢复清晰度。场景全景图只在切换时加载。</p><div class="twins">'+entries({auto:'自动',lite:'轻量',fine:'精细'}).map(([id,t])=>btn('resolution:'+id,null,t,on(id===ui.quality))).join('')+'</div></div>')
 }
 function info(){
  const link=(href,title)=>'<a target="_blank" rel="noopener noreferrer" href="'+href+'">'+title+' ↗</a>'
  const specsList=[['车型','2018 BMW M5 Sedan · F90'],['发动机','4,395 cm³ · 90° V8 双涡轮'],['缸径 × 冲程','89.0 × 88.3 mm'],['最大功率','441 kW（600 PS）'],['峰值扭矩','750 N·m'],['变速箱','8 速 M Steptronic'],['驱动系统','M xDrive · 主动式 M 后桥差速器'],['0–100 km/h','3.4 秒'],['尺寸','4,965 × 1,903 × 1,473 mm'],['轴距','2,982 mm'],['标准轮胎','前 275/40 ZR19 · 后 285/40 ZR19']]
- openDialog('info','拆开 M5','BMW M5 · F90 首发标准版 · 熾駒 Polaris','<div class="guide"><h3>从整车到零件</h3><p>拖动旋转，滚轮或双指缩放。点击车身或标注选取零件，切到「定位」「单件」「分解」查看。整车拆解时可选择「按总成」或「逐件」，拖动间距滑块就能比较装回前后的位置。拆下零件后，可以继续选择下层零件，或撤销移除。</p><p>按 / 搜索中英文名称。空格暂停或继续演示，Esc 返回。收藏和答题进度保存在当前浏览器。</p><h3>试一试</h3><p>试车时切换透视，观察传动轴和车轮。夜景可以对比远近光，颠簸路可以改变减速带高度。在做功课单看 1 号缸，或按点火顺序逐缸定位。在增压课放大同轴叶轮，在换挡课调节输入转速，在制动与悬架课切换前后轮。</p><div class="twins">'+btn('scene:v8','engine','看八缸做功')+btn('scene:drive','gears','看四驱分流')+'</div><h3>原厂参数</h3><dl class="specList">'+specsList.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><h3>模型与范围</h3><p>本工坊按八个系统组织 '+parts.length+' 类部件、'+(stage?.units.length||0)+' 个可选位置。一个位置可以代表一个总成或一组同类零件。数量只统计当前三维模型。</p><p>外形和座舱使用 Res1n 的 BMW M5 F90 模型，拆分了车身、车门、座舱、灯具和车轮，校准轴距和轮距，重建材质并生成轻量版。轮辐、机盖开口与部分运动饰件保留车模造型。</p><p>机件按 F90 架构重新建模。用原厂规格计算冲程、排量和传动比。内部尺寸、齿轮组约束、气门时序、管线和驾驶响应为原理示意。演示放慢了运动并放大局部间隙，不能用作维修装配图或零件订购清单。</p><h3>宝马技术资料与实车视频</h3><div class="refList">'+[link(launch,'BMW Group · F90 首发资料'),link(specs,'M5 原厂规格表'),link(press,'整车技术说明'),link(brakes,'BMW USA · 制动器尺寸'),link(gearbox,'ZF · 八速自动变速箱'),link(museum,'BMW M · M5 F90'),link(videos[11][1],'M xDrive 英文动画'),link(videos[5][1],'座舱实拍'),link(videos[6][1],'车身外观实拍')].join('')+'</div><h3>制作与署名</h3><p>'+link(origin,'Res1n · BMW M5 F90')+'　'+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'<br>车身与座舱模型经分组、缩放、简化和材质调整。三维交互沿用 PolaZhenJing 汽车工坊框架。</p><p>'+link('https://threejs.org/','Three.js')+'　'+link('https://lucide.dev/license','Lucide')+'　'+link('https://polyhaven.com/','Poly Haven')+'<br>环境与路面使用 Shanghai Bund、Victoria Sunset、Sunny Country Road、Asphalt 02（CC0）。</p></div>')
+ openDialog('info','拆开 M5','BMW M5 · F90 首发标准版 · 熾駒 Polaris','<div class="guide"><h3>从整车到零件</h3><p>拖动旋转，滚轮或双指缩放。点击车身或标注选取零件，切到「定位」「单件」「分解」查看。整车拆解时可选择「按总成」或「逐件」，拖动间距滑块就能比较装回前后的位置。拆下零件后，可以继续选择下层零件，或撤销移除。</p><p>按 / 搜索中英文名称。空格暂停或继续演示，Esc 返回。收藏和答题进度保存在当前浏览器。</p><h3>试一试</h3><p>试车时切换透视，观察传动轴和车轮。夜景可以对比远近光，颠簸路可以改变减速带高度。在做功课单看 1 号缸，或按点火顺序逐缸定位。在增压课放大同轴叶轮，在换挡课调节输入转速，在制动与悬架课切换前后轮。</p><div class="twins">'+btn('scene:v8','engine','看八缸做功')+btn('scene:drive','gears','看四驱分流')+'</div><h3>原厂参数</h3><dl class="specList">'+specsList.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><h3>模型与范围</h3><p>本工坊按八个系统组织 '+parts.length+' 类部件、'+(stage?.units.length||0)+' 个可选位置。一个位置可以代表一个总成或一组同类零件。数量只统计当前三维模型。</p><p>外形和座舱使用 Res1n 的 BMW M5 F90 模型，拆分了车身、车门、座舱、灯具和车轮，校准轴距和轮距，重建材质并生成轻量版。机盖按 F90 的封闭式外形重建。默认车漆模拟多宁顿灰金属漆（C28），轮辐和部分饰件保留车模造型。</p><p>机件按 F90 架构重新建模。用原厂规格计算冲程、排量和传动比。内部尺寸、齿轮组约束、气门时序、管线和驾驶响应为原理示意。演示放慢了运动并放大局部间隙，不能用作维修装配图或零件订购清单。</p><h3>宝马技术资料与实车视频</h3><div class="refList">'+[link(launch,'BMW Group · F90 首发资料'),link(specs,'M5 原厂规格表'),link(press,'整车技术说明'),link(brakes,'BMW USA · 制动器尺寸'),link(gearbox,'ZF · 八速自动变速箱'),link(museum,'BMW M · M5 F90'),link('https://www.press.bmwgroup.com/canada/article/attachment/T0276857EN/399021#page=4','BMW · 原厂漆色与色号'),link(videos[11][1],'M xDrive 英文动画'),link(videos[5][1],'座舱实拍'),link(videos[6][1],'车身外观实拍')].join('')+'</div><h3>制作与署名</h3><p>'+link(origin,'Res1n · BMW M5 F90')+'　'+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'<br>车身与座舱模型经分组、缩放、简化和材质调整。三维交互沿用 PolaZhenJing 汽车工坊框架。</p><p>'+link('https://threejs.org/','Three.js')+'　'+link('https://lucide.dev/license','Lucide')+'　'+link('https://polyhaven.com/','Poly Haven')+'<br>环境与路面使用 Shanghai Bund、Victoria Sunset、Sunny Country Road、Asphalt 02（CC0）。</p></div>')
 
 }
 function snapshot(){return Object.fromEntries(Object.keys(base).map(k=>[k,ui[k]]))}
@@ -309,7 +310,7 @@ function url(){
  }
  if(ui.quality!=='auto')h.set('quality',ui.quality)
  if(!ui.scene&&ui.env!=='studio')h.set('env',ui.env)
- if(ui.road)h.set('drive','1');if(color)h.set('paint',color)
+ if(ui.road)h.set('drive','1');if(color!==defaultPaint)h.set('paint',color)
  try{history.replaceState(null,'',location.pathname+location.search+(h.size?'#'+h:''))}catch{}
 
 }
@@ -335,7 +336,7 @@ function home(){ui.removed.clear();historyStack=[];change({},false)}
 function back(){const prior=historyStack.pop();if(prior){if(prior.id)ui.removed.delete(by[prior.id].units[prior.slot].no);change(prior,false)}else home()}
 function route(){
  const h=new URLSearchParams(location.hash.slice(1)),env=Object.hasOwn(worlds,h.get('env'))?h.get('env'):'studio',id=h.get('part'),k=h.get('scene'),sys=h.get('system')
- color=(stage.palette[+h.get('paint')]?+h.get('paint'):0);stage.paint(color)
+ color=/^[0-9]+$/.test(h.get('paint'))&&stage.palette[+h.get('paint')]?+h.get('paint'):defaultPaint;stage.paint(color)
  if(h.get('drive')==='1'&&!ui.road){beginDrive();ui.env=env;ui.mode=h.get('mode')==='xray'?'xray':'whole';ui.view=Object.hasOwn(views,h.get('view'))?h.get('view'):'side';apply()}
  else if(Object.hasOwn(by,id))goPart(id,+h.get('slot')||0,h.get('detail'))
   else if(Object.hasOwn(scenes,k)){
@@ -551,7 +552,7 @@ window.addEventListener('hashchange',()=>{if(stage)route()})
 try{
  busy=true;header();stage=await studio($('#webgl'),ui,pick,frame);by=stage.by;parts=els(by)
  saved=saved.filter(id=>by[id]);learned=learned.filter(k=>scenes[k])
- route();busy=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{load.hidden=true}))
+ route();busy=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{load.hidden=true;void stage.refine()}))
 }catch(e){
  console.error(e)
  showLoadFailure(load)

@@ -99,9 +99,9 @@ def main():
                 continue
             if relative.parts[0]=='dist' and relative.as_posix()!='dist/workshop.js':
                 continue
-            if path.suffix in {'.js','.html','.glb','.svg','.webp','.jpg','.css','.txt'}:
+            if path.suffix in {'.js','.html','.glb','.bin','.svg','.webp','.jpg','.css','.txt'}:
                 archive.write(path,path.relative_to(ROOT).as_posix())
-        for name in ('build.py','check.py','prepare_shell.py','simplify.cjs','README.md','verify.js','package_site.py'):
+        for name in ('build.py','check.py','prepare_shell.py','factory_hood.py','startup.py','simplify.cjs','README.md','verify.js','package_site.py'):
             archive.write(HERE/name,(HERE/name).relative_to(ROOT).as_posix())
     with zipfile.ZipFile(out/ARCHIVE) as archive:
         assert archive.testzip() is None
