@@ -93,8 +93,9 @@ def main():
         archive.writestr('M5-guide.html',doc.replace(SINGLE,'BMWM5/m5-lab/index.html'))
         archive.write(qa/'check.json','M5-check.json')
         archive.write(HERE/'README.md','README.md')
-        bridge='AutoIndustry/assets/workshop-frame.js'
-        archive.write(ROOT/bridge,bridge)
+        for asset in ('workshop-frame.js','model-stream.js'):
+            shared='AutoIndustry/assets/'+asset
+            archive.write(ROOT/shared,shared)
         for path in sorted(LAB.rglob('*')):
             relative=path.relative_to(LAB)
             if not path.is_file() or any(p.startswith('.') for p in relative.parts):

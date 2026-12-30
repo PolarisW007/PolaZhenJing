@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {GLTFLoader} from './vendor/GLTFLoader.js'
+import {loadShell} from './delivery.js'
 import {front} from './front.js'
 import {chassis} from './chassis.js'
 import {power} from './power.js'
@@ -26,7 +27,7 @@ const aliases={}
 
 for(let [k,v] of Object.entries(family))for(let id of v.split(' '))aliases[id]=k
 export const airColors=[0xe97027,0x1c99d8]
-export async function createCar(detail=1){
+export async function createCar(detail=1,automatic=true){
  const root=new T.Group(),units=[],by={},ticks=[],meshes=[],bulbs=[],paints=[],index=new Map()
  function part(id,sys,name,what,page,pos,delta,opt={}){
   if(!by[id])by[id]={id,sys,name,what,page,units:[],en:opt.en||'',parent:opt.parent||aliases[id]}
@@ -34,14 +35,11 @@ export async function createCar(detail=1){
   g.position.copy(u.base);root.add(g);by[id].units.push(u);units.push(u);index.set(g,u);return g
  }
  const tick=f=>ticks.push(f),api={part,tick,detail}
- const progress = document.querySelector('#load progress')
- const file = detail ? '911.glb' : '911-lite.glb'
- const loader = new GLTFLoader()
- const offline = globalThis.pola911Offline
- const model = offline ? loader.parseAsync(offline.model(file), '') : loader.loadAsync('./' + file, event=>{
-  if(progress && event.lengthComputable)progress.value=100*event.loaded/event.total
- })
- const [glb,info]=await Promise.all([model,offline?.info || fetch('./911.json').then(r=>r.json())])
+ const [{scene:glb,upgrade},info]=await Promise.all([
+  loadShell(new GLTFLoader(),detail,automatic),
+  globalThis.pola911Offline?.info || fetch('./911.json').then(r=>r.json())
+ ])
+ const shell=new Map()
  const groups={}
  glb.scene.updateMatrixWorld(true)
  glb.scene.traverse(m=>{
@@ -82,6 +80,7 @@ export async function createCar(detail=1){
    mat=mat.clone();bulbs.push({mat,kind,id,side})
   }
   const child=new T.Mesh(m.geometry,mat)
+  if(upgrade)shell.set(m.name,child)
   child.applyMatrix4(m.matrixWorld);child.position.sub(group.position);group.children[0].add(child)
  })
  front(api);power(api);chassis(api)
@@ -98,7 +97,9 @@ export async function createCar(detail=1){
   u.parts=[]
   g.traverse(o=>{
    if(!o.isMesh)return
-   o.userData={unit:u,mat:o.material};meshes.push(o);u.parts.push(o)
+   o.userData={unit:u,mat:o.material}
+   if(u.outer&&upgrade)o.userData.rest=o.matrixWorld.clone()
+   meshes.push(o);u.parts.push(o)
   })
   if(id==='woofer'){
    const hinge=V(-.65384,.681134,.8078*side)
@@ -129,7 +130,41 @@ export async function createCar(detail=1){
    mat.emissive.setHex(sig?0xff6504:tail?0xf00203:0xe1f2ff);mat.emissiveIntensity=on
   }
  }
- return {root,units,by,meshes,members,animate,paints,bulbs}
+ // Preserve every live Object3D, its rest transform and its current selection.
+ // Only geometry and texture resolution change when the original GLB arrives.
+ const refine=upgrade&&async function(){
+  const full=await upgrade(),source=new Map()
+  full.scene.traverse(m=>{if(m.isMesh)source.set(m.name,m)})
+  if(source.size!==shell.size||[...shell.keys()].some(name=>!source.has(name)))
+   throw Error('车身细节与当前车型不匹配')
+  const oldGeometry=new Set(),oldMaps=new Set(),updated=new Set()
+  for(const [name,mesh] of shell){
+   const fresh=source.get(name),mat=mesh.userData.mat
+   oldGeometry.add(mesh.geometry)
+   mesh.geometry=fresh.geometry
+   if(mat.map&&fresh.material.map&&!updated.has(mat)){
+    const previous=mat.map
+    mat.map=fresh.material.map
+    if(mat.emissiveMap===previous)mat.emissiveMap=mat.map
+    mat.needsUpdate=true
+    oldMaps.add(previous);updated.add(mat)
+   }
+  }
+  for(const g of oldGeometry)g.dispose()
+  for(const map of oldMaps)map.dispose()
+  // A door, wheel or panel may be in motion during refinement.
+  for(const u of units)if(u.outer){
+   u.box.makeEmpty()
+   for(const m of u.parts){
+    if(!m.geometry.boundingBox)m.geometry.computeBoundingBox()
+    u.box.union(m.geometry.boundingBox.clone().applyMatrix4(m.userData.rest))
+    delete m.userData.rest
+   }
+   u.box.getCenter(u.c);u.box.getSize(u.size)
+  }
+  shell.clear()
+ }
+ return {root,units,by,meshes,members,animate,paints,bulbs,refine}
 }
 export function state(scene,t=0,u={}){
  const road=u.road,k=scene,sc=scenes[k],n=sc?.steps.length||3,step=Math.min(n-1,Math.floor(t*n)),time=t*(k==='boxer'?8:12),wave=Math.sin(t*PI),pulse=z=>Math.exp(-(((t-z)/.106)**2))

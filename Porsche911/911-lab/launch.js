@@ -11,5 +11,15 @@
       '<a class="loading-help" href="https://porsche-911-lab.mesird.chatgpt.site/" target="_blank" rel="noopener noreferrer">打开工坊原站 ↗</a>' +
       '<a class="loading-help" href="../index.html#book-catalog" target="_top">先看章节目录</a>'
   }
+  if (!file) {
+    // Fetch the renderer and the selected shell concurrently.
+    for (const name of ['three.core.min.js','three.module.min.js','GLTFLoader.js']) {
+      const link = document.createElement('link')
+      link.rel = 'modulepreload'
+      link.href = './vendor/' + name
+      document.head.append(link)
+    }
+    import('./delivery.js').then(module => module.prime()).catch(() => {})
+  }
   document.body.append(script)
 })()

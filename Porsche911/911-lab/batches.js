@@ -22,17 +22,30 @@ export function assembled(model,small){
  for(let {parent,mat,items} of groups.values()){
   if(items.length<3)continue
   const inv=parent.matrixWorld.clone().invert()
-  const temp=items.map(m=>m.geometry.clone().applyMatrix4(inv.clone().multiply(m.matrixWorld)))
-  const g=mergeGeometries(temp,false);temp.forEach(f=>f.dispose())
+  // Retain the assembly transforms, even if refinement finishes mid-explosion.
+  const rest=items.map(m=>inv.clone().multiply(m.matrixWorld))
+  function merge(){
+   const temp=items.map((m,i)=>m.geometry.clone().applyMatrix4(rest[i]))
+   const g=mergeGeometries(temp,false);temp.forEach(f=>f.dispose())
+   return g
+  }
+  const g=merge()
   if(!g)continue
   const combined=new T.Mesh(g,mat);combined.receiveShadow=true;combined.castShadow=items[0].castShadow
   combined.visible=false
-  parent.add(combined);batches.push({combined,items})
+  parent.add(combined);batches.push({combined,items,merge})
  }
- return enabled=>{
+ const toggle=enabled=>{
   for(const {items,combined} of batches){
    const show=enabled&&items.every(m=>m.userData.unit.g.visible&&m.material===m.userData.mat)
    combined.visible=show;for(const m of items)m.visible=!show
   }
  }
+ toggle.rebuild=()=>{
+  for(const {combined,merge} of batches){
+   const g=merge()
+   if(g){combined.geometry.dispose();combined.geometry=g}
+  }
+ }
+ return toggle
 }

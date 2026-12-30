@@ -16,8 +16,12 @@ LAB = SITE / "911-lab"
 
 def check_models():
     keys = set(json.loads((LAB / "911.json").read_text()))
-    for name in ("911.glb", "911-lite.glb"):
+    import gzip
+    for name in ("911.glb", "911-lite.glb", "911-start.bin"):
         model = (LAB / name).read_bytes()
+        if name.endswith(".bin"):
+            assert len(model) < 2_000_000
+            model = gzip.decompress(model)
         magic, version, size, length, kind = struct.unpack("<4sIII4s", model[:20])
         assert (magic, version, size, kind) == (b"glTF", 2, len(model), b"JSON")
         data = json.loads(model[20:20 + length])
@@ -76,7 +80,11 @@ def check_lab(browser, base, mobile, output):
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
     if not base.startswith("file:"):
         expected = "911-lite.glb" if mobile else "911.glb"
-        assert [u.split("/")[-1] for u in requests if u.endswith(".glb")] == [expected]
+        level = "lite" if mobile else "fine"
+        expect(frame.locator("#webgl canvas")).to_have_attribute("data-model", level, timeout=150000)
+        models = [u.split("?")[0].split("/")[-1] for u in requests]
+        assert models.count("911-start.bin") == 1
+        assert [n for n in models if n.endswith(".glb")] == [expected]
     print("Loaded", width, base.split(":")[0])
 
     def snap(name):

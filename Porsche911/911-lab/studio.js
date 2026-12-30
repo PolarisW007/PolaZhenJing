@@ -61,7 +61,7 @@ export async function studio(container,ui,pick,frame){
  const controls=new OrbitControls(cam,cv);controls.enableDamping=true;controls.dampingFactor=.115;controls.screenSpacePanning=true;controls.minDistance=.042;controls.maxDistance=36
  cam.position.set(-5,2,7);controls.target.set(0,.61,0)
  room(r,sc)
- const ground=shadows(sc),model=await createCar(ui.detail),{root,units,meshes,by,members}=model;sc.add(root)
+ const ground=shadows(sc),model=await createCar(ui.detail,ui.quality==='auto'),{root,units,meshes,by,members}=model;sc.add(root)
  const main=container.parentNode,pins=main.querySelector('.labels'),tip=main.querySelector('.hover')
  let width,height,target,dirty=4,last=performance.now(),gap=0,active=[],dots=[],lastPhase=-1,paused=false,pulse=null
  const env=world(r,sc,ui,model,cam,()=>dirty=5,small),batch=assembled(model,small)
@@ -461,6 +461,26 @@ export async function studio(container,ui,pick,frame){
   const a=document.createElement('a');a.download='911-'+(ui.id||ui.sys||ui.scene||ui.view)+'.png';a.href=out.toDataURL('image/png');a.click()
  }
  function paint(i){for(let m of model.paints)m.color.set(palette[i]);dirty=3;cache.clear()}
+ const quality=small?'lite':'fine'
+ cv.dataset.model=model.refine?'start':quality
+ async function refine(){
+  if(!model.refine)return
+  try{
+   await model.refine()
+   batch.rebuild()
+   cache.clear();dirty=5
+   cv.dataset.model=quality
+  }catch{
+   // The interactive shell remains usable even on a disrupted connection.
+   cv.dataset.model='fallback'
+  }
+ }
+ function qualityText(){
+  const state=cv.dataset.model
+  if(state==='fallback')return '当前使用快速模型，网络恢复后可重新选择画质'
+  if(state==='start')return '正在后台加载'+(small?'轻量模型':'精细模型')
+  return '当前使用'+(small?'轻量模型':'精细模型')
+ }
  resize();update();focus(true);requestAnimationFrame(draw)
- return {measures:()=> (statFPS?'约 '+statFPS+' fps · ':'')+Math.round(r.info.render.triangles/1000)+'k 三角面 · '+r.info.render.calls+' 次绘制',focus,resize,update,by,cur,units,groupFor,zoom,thumb,picture,paint,palette,invalidate(){dirty=3},pause(x){paused=x;dirty=4}}
+ return {measures:()=> (statFPS?'约 '+statFPS+' fps · ':'')+Math.round(r.info.render.triangles/1000)+'k 三角面 · '+r.info.render.calls+' 次绘制',focus,resize,update,by,cur,units,groupFor,zoom,thumb,picture,paint,palette,refine,qualityText,invalidate(){dirty=3},pause(x){paused=x;dirty=4}}
 }

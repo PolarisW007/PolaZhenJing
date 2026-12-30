@@ -53,7 +53,10 @@ def a(file, label, cls=''):
 def art(name, alt='', eager=False, prefix=ASSETS):
     w, h = {'m-cut':(1800,1040),'m-expanded':(1640,1060),'m-front':(1440,810),
             'p-front':(1440,810)}.get(name, (1000,636))
-    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    # Small, initially hidden views should decode before the first tab change.
+    load = 'fetchpriority="high"' if eager else (
+        'loading="eager" fetchpriority="low"' if prefix == 'assets' and name in ('m-cut','m-front','p-front')
+        else 'loading="lazy"')
     return f'<img src="{prefix}/atlas/{name}.webp" width="{w}" height="{h}" alt="{escape(alt)}" {load} decoding="async">'
 
 
