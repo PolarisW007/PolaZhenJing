@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import expect, sync_playwright
 
 
-SITE = Path(__file__).resolve().parents[1] / "AutoIndustry"
+SITE = Path(__file__).resolve().parents[1] / "Porsche911"
 LAB = SITE / "911-lab"
 
 

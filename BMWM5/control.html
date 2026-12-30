@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="随速助力影响转向手感。前六活塞固定钳、后单活塞浮动钳与 DSC 一起控制减速和方向。">
+  <title>BMW M5 F90 · 转向、制动与车辆运动控制 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Steering, brakes and stability · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html" aria-current="page"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#steer"><span data-ai-lang="zh" lang="zh-CN">方向盘如何带动两个前轮</span><span data-ai-lang="en" lang="en">From the steering wheel to the front tires</span></a></li><li><a href="#hydraulics"><span data-ai-lang="zh" lang="zh-CN">踏板力怎样变成夹紧力</span><span data-ai-lang="en" lang="en">Converting pedal force to clamp force</span></a></li><li><a href="#discs"><span data-ai-lang="zh" lang="zh-CN">标准复合制动盘与选装碳陶瓷盘</span><span data-ai-lang="en" lang="en">Standard compound versus optional carbon-ceramic discs</span></a></li><li><a href="#dsc"><span data-ai-lang="zh" lang="zh-CN">ABS、DSC 与四驱如何分工</span><span data-ai-lang="en" lang="en">ABS, DSC and all-wheel drive</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 05</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">转向和制动怎样共同控制行驶方向？</span><span data-ai-lang="en" lang="en">How do steering and braking work together?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">手脚输入 → 转向与液压机构 → 轮胎力 → 车身运动 → 传感器反馈</span><span data-ai-lang="en" lang="en">Driver input → steering and hydraulics → tire forces → vehicle motion → feedback</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">整车转向比</span><span data-ai-lang="en" lang="en">Overall steering ratio</span></dt><dd>14.3 ∶ 1</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">标准前盘直径 × 厚度</span><span data-ai-lang="en" lang="en">Front disc diameter × thickness</span></dt><dd>395 × 36 mm</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">标准后盘直径 × 厚度</span><span data-ai-lang="en" lang="en">Rear disc diameter × thickness</span></dt><dd>380 × 28 mm</dd></div></dl>
+        <a class="text-cta" href="index.html?system=control#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="steer"><span class="sec-no">05.01</span> <span data-ai-lang="zh" lang="zh-CN">方向盘如何带动两个前轮</span><span data-ai-lang="en" lang="en">From the steering wheel to the front tires</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">方向盘带动转向柱和小齿轮，齿条把旋转变为横向位移。拉杆推拉左右转向节，弯道内侧前轮通常要转过更大的角度。M Servotronic 根据车速调节电动助力。可变传动比还会改变转动方向盘与改变车轮指向之间的关系。</span><span data-ai-lang="en" lang="en">The steering column turns a pinion that moves the rack sideways. Tie rods pivot the uprights. The inside front wheel generally steers farther. M Servotronic changes electric assistance with road speed, while the variable steering ratio alters the relationship between wheel and steering angles.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-steer.webp" data-zoom>
+        <img src="media/m-lesson-steer.webp" width="1010" height="652" alt="从方向盘沿转向柱到齿条，再向两侧追到拉杆端。" data-alt-en="Trace the column to the rack, then follow each tie rod outward." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">从方向盘沿转向柱到齿条，再向两侧追到拉杆端。</span><span data-ai-lang="en" lang="en">Trace the column to the rack, then follow each tie rod outward.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="hydraulics"><span class="sec-no">05.02</span> <span data-ai-lang="zh" lang="zh-CN">踏板力怎样变成夹紧力</span><span data-ai-lang="en" lang="en">Converting pedal force to clamp force</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">助力装置放大踏板输入，主缸把推力转为制动液压力。前轮固定式卡钳的活塞从两侧推动制动片。后轮浮动钳的一只活塞先推内侧制动片，钳体沿导向销滑动，把外侧制动片也拉向制动盘。后钳还集成驻车制动功能。</span><span data-ai-lang="en" lang="en">The booster assists pedal effort and the master cylinder builds fluid pressure. Opposed pistons in each fixed front caliper press both pads. The single rear piston pushes the inner pad. The floating housing slides on guides to pull the outer pad against the disc. The rear caliper also serves the parking brake.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-brake.webp" data-zoom>
+        <img src="media/m-lesson-brake.webp" width="1010" height="652" alt="标准前制动器示意。旋转的是制动盘，蓝色固定钳连接在轮架上。" data-alt-en="Standard front brake illustration. The disc rotates past the blue fixed caliper on the upright." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">标准前制动器示意。旋转的是制动盘，蓝色固定钳连接在轮架上。</span><span data-ai-lang="en" lang="en">Standard front brake illustration. The disc rotates past the blue fixed caliper on the upright.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="discs"><span class="sec-no">05.03</span> <span data-ai-lang="zh" lang="zh-CN">标准复合制动盘与选装碳陶瓷盘</span><span data-ai-lang="en" lang="en">Standard compound versus optional carbon-ceramic discs</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">制动片与盘面摩擦，把车辆动能转为热。盘内通风道帮助散热。首发标准复合制动器采用蓝色卡钳，前六活塞、后单活塞。发布图里的金色卡钳对应选装 M 碳陶瓷制动器。页首盘径和厚度采用北美首发复合制动器资料。</span><span data-ai-lang="en" lang="en">Pad friction converts vehicle kinetic energy into heat and internal disc passages aid cooling. Standard launch compound brakes have blue calipers with six pistons in front and one at the rear. Gold calipers in the photo identify optional M carbon ceramics. The dimensions above come from North American launch data for the compound brakes.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287007.jpg" data-zoom>
+        <img src="media/P90287007.jpg" width="800" height="533" alt="透过轮辐可以看见金色卡钳。这是选装制动配置。" data-alt-en="A gold caliper is visible between the spokes of this optionally equipped car." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">透过轮辐可以看见金色卡钳。这是选装制动配置。</span><span data-ai-lang="en" lang="en">A gold caliper is visible between the spokes of this optionally equipped car.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/9080a55d-10cb-451f-828e-58207bd7aa28/P90287007_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287007 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="dsc"><span class="sec-no">05.04</span> <span data-ai-lang="zh" lang="zh-CN">ABS、DSC 与四驱如何分工</span><span data-ai-lang="en" lang="en">ABS, DSC and all-wheel drive</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">ABS 根据轮速变化调节制动压力，避免车轮在制动中持续抱死。DSC 比较驾驶者期望的方向与车辆实际旋转趋势，必要时请求降低发动机扭矩或对单个车轮制动。M xDrive 和主动式 M 差速器则改变驱动力的分配。三个动作都会影响轮胎能留给转弯的附着力。</span><span data-ai-lang="en" lang="en">ABS modulates pressure to prevent sustained wheel lock. DSC compares intended and actual motion, requesting less engine torque or individual wheel braking when needed. M xDrive and the Active M Differential redistribute drive. Each action affects how much tire grip remains for cornering.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287020.jpg" data-zoom>
+        <img src="media/P90287020.jpg" width="800" height="533" alt="中控台的动态设定按键。稳定控制、悬架和转向各有自己的调节对象。" data-alt-en="Console controls for stability, damping and steering affect different aspects of vehicle behavior." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">中控台的动态设定按键。稳定控制、悬架和转向各有自己的调节对象。</span><span data-ai-lang="en" lang="en">Console controls for stability, damping and steering affect different aspects of vehicle behavior.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/cb0093c8-7adf-43f3-9eba-59b26bafae93/P90287020_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287020 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=8" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 8 页</span><span data-ai-lang="en" lang="en">Press kit · p. 8</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/americas/the-all-new-2018-bmw-m5-the-quintessential-high-performance-sedan" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">北美制动规格</span><span data-ai-lang="en" lang="en">US brake specifications</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="suspension.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></a><a class="" href="electronics.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

@@ -1,16 +1,16 @@
 {
   "version": 1,
   "sourceFiles": {
-    "index.html": "b6c12533714b916dbd7f448ec3803e24645c1c8b03e3e77dd525866fdd2a3f13",
-    "body.html": "2ecdd602ecf67f0034c5474661b5729efaf37126ce2d5eff579e8756bdb10f45",
-    "engine.html": "48c855dec75e8af834ac8b93e484af87958a8e488bdeb8649d705a41ee117908",
-    "transmission.html": "0166d69c5f4bbf85c9c273a1443c05f8428ab343e6f510984668fcbb35ce97d1",
-    "suspension.html": "175bfa013c2a0706c233b2ecd5930c5e7352cd48868fdbf9739e2af3c4ec94b8",
-    "control.html": "bd77ff9fa97243626d25cbafe985058de08cdd7373ccacb67f71b49b81256afc",
-    "electronics.html": "67d8ed43db8dab20f4162877afd6445ef8c9020e33ce137a4275291cc7467872",
-    "thermal.html": "0eeef3d6b3cc361e3f3eb3a88abedf895bd03da2292f746b5e30fa1092cb85d4",
-    "cabin.html": "335ad9a5dd2b93854f478c8dc659ecdad52ceb6d928d71759e5b2947ce7c4f92",
-    "appendix.html": "e04289c41445a3e36fda1728c4b5cd2c58849049b1f84c1b42f86f4e1bcbdf2f",
+    "Porsche911/index.html": "91cd5d324fc49e259adee6fb33af9a1e286e99f94a30bfad6c675bd2bca2bfac",
+    "Porsche911/body.html": "63043b1dad21f3e8dd31c65f1f26d57a0b181a76f813c586052d5c9df32413ac",
+    "Porsche911/engine.html": "275dfe5a096cb48ecc1011b3379ef7a646fc434864d7419cf3db77d50bb184dd",
+    "Porsche911/transmission.html": "8499a1e28e9e79712c5c39cf1b2e1b5b5bb4dd1a03a8c6a5debc97fc9e9ba246",
+    "Porsche911/suspension.html": "b1f32ab661a72731ac759714ec4755d10d19b0acb8bc4504b235388f14e5a3c4",
+    "Porsche911/control.html": "812d30990729996a729943ee895bf7d91da2f2c5694e6902fb292f6c2a13952a",
+    "Porsche911/electronics.html": "f8aff26ed3a9d2f8ce407f22b7a929cc1a3679f25043d458bd5f371b4324928d",
+    "Porsche911/thermal.html": "b0231999234bbf4c944db26e100c0bc2e80c81e34e05e9e62328fbd0647ea1a8",
+    "Porsche911/cabin.html": "d73e3639bc2c0cf95a9be65d981393458b8584c334120f566a44a4d647776358",
+    "Porsche911/appendix.html": "9dfc3a2e6f518c10cdb86f267e7c292ab11002acec27f9f0cb7038bfbb1a3d7e",
     "assets/i18n/index.en.js": "5522439e68eb1ea584cb8f1e882cdcc0fccd87c67aef3ae29aa59874a77a63eb",
     "assets/i18n/body.en.js": "ad73b973409829cce31ca36ecfc7c44fa6ad4d986ba87cc9ceb5da489fc85dcd",
     "assets/i18n/engine.en.js": "4b8b800f12e4b8c3cd492648834f5067b456d56f1d8a7ffc5083f048e9165929",
@@ -21,7 +21,7 @@
     "assets/i18n/thermal.en.js": "75576ec06743ade297df2efffa00b978d3418aa86d0a94c6d0d2d51b59264743",
     "assets/i18n/cabin.en.js": "0bec2055e0d5451a663551c7bf625701b3208a274c9fb892dd5d15a12b34b3a0",
     "assets/i18n/appendix.en.js": "d4f84a2468f31ac552ee43bbf8628b2472176e38f82dc6dd76d56218242f2ab2",
-    "assets/language.js": "467000033863deffbc03d02e831e771dc579e7c87ab6ed2b63fc258729234b6f",
+    "assets/language.js": "423bf1705f42c9bda4746121b24987a2b23135f99ce45aa83dc0fe1122bb7dde",
     "assets/reader.js": "c2e00a5a3f5e15e5b3dc9b08dae293846b9c31a1c3a5393e2b54841f058bcefd",
     "assets/reader.css": "21b6915f81c536081e0f32da637b7972e442e49a3f49f16b178c8f6c9d0e387d",
     "assets/language.css": "1ee436ceadf0a40ddbb1c7c8726a2ea588706f9bbc25803a6cbc92af98b8f030",
@@ -35,104 +35,248 @@
   "pages": {
     "index.html": [
       {
-        "text": "2020 Carrera S Coupé · 992.1",
-        "anchor": "main-content",
-        "tag": "p",
-        "sentenceIds": [
-          "00f5bd563e0e0b44a4d080dd4c43954bdd8b6ba371cf4dab2e3fdc2f87dc5795"
-        ],
-        "wordIds": [
-          "9e334420f8c18aa18343c5178448e91b302147a4bcfae6e8178f1e15e4bc481f",
-          "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
-          "e1f355838b9382ae0446b97a48cdc4e5599faca720d98e9f35a63a0fd7335eb5"
-        ]
-      },
-      {
-        "text": "Porsche 911An Illustrated Guide to Vehicle Structure and Operation",
+        "text": "Porsche 911",
         "anchor": "main-content",
         "tag": "h1",
         "sentenceIds": [
-          "2f3f0e5e291a8d3dc70979f41e254ccfe6737a43c854296319c726e55137d4f8"
+          "8a6853af29fddd76460ae2322a43fe161bbc12cb07a738a4a43a09b46b760e4f"
         ],
         "wordIds": [
-          "9c15e816069946fbd20bed0935dd9d8e34d64034d657a2b852f8b66ad91af5b6",
-          "ea325d761f98c6b73320e442b67f2a3574d9924716d788ddc0dbbdcaca853fe7",
-          "f5afc7a74d8e7755105334da463a2bcb007e0e36e79183a6ee0d426f7b681d19",
-          "83ca68be6227af2feb15f227485ed18aff8ecae99416a4bd6df3be1b5e8059b4",
-          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
-          "b404ed3c370c8c264e53b1867929db93e94012bb618bb263f514e32fd9e5bc29",
-          "520cdb563bf80b193aab6aad62781a9647c75dbf76748117299c7dac0ae63a87",
-          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "9bf5a24e4aa779981ac41f1a0f8713ec758e12df95fa51866869849c06e51175"
+          "9c15e816069946fbd20bed0935dd9d8e34d64034d657a2b852f8b66ad91af5b6"
         ]
       },
       {
-        "text": "An illustrated look at the 911's seven systems, from body and powertrain to cockpit.",
-        "anchor": "main-content",
+        "text": "992.1 / SYSTEM GUIDE",
+        "anchor": "book-catalog",
         "tag": "p",
         "sentenceIds": [
-          "90ad1da2ff81ba3ae41c96acaae82bdcb01f68f39a7902974ff61af722795b66"
+          "5cfd987da6e30ac07560239d481d730b490b9af156a921cfe07d524856ae377b"
         ],
         "wordIds": [
-          "ea325d761f98c6b73320e442b67f2a3574d9924716d788ddc0dbbdcaca853fe7",
-          "f5afc7a74d8e7755105334da463a2bcb007e0e36e79183a6ee0d426f7b681d19",
-          "3c01eba119e00d79c82b6f65d70bc5f1044d568618bf41377e6d1432023fc2b8",
-          "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee",
-          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
-          "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
-          "3ba8d02b16fd2a01c1a8ba1a1f036d7ce386ed953696fa57331c2ac48a80b255",
-          "f338f4c08c4eb9a62331c60091e0f301da3a8fe4b1466c2ee8b8461c82d6e0dc",
-          "75857a45899985be4c4d941e90b6b396d6c92a4c7437aaf0bf102089fe21379d",
-          "230d8358dc8e8890b4c58deeb62912ee2f20357ae92a5cc861b98e68fe31acb5",
-          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "51e53f45f1692f00a190efd60a638f914fc055a7edf8129cc29fdd93696a4030",
-          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
-          "1f4f4954cb64b1723252fd0090cc461eaf0162bbea0bb541402961e68104c5b7"
+          "d621c1a7169f2ca51bc8674da52e9572178a66a1dde88da24da78fe4951703f9",
+          "865e00469ca53ed369ee10f7763c4868c9def359d2b9fd1315a9c57d78c0b086"
         ]
       },
       {
-        "text": "Polaris",
-        "anchor": "main-content",
-        "tag": "p",
-        "sentenceIds": [
-          "1435fda78c8087d7253fa83156a1138dc48332792134e661f68fd37fc6a28cb2"
-        ],
-        "wordIds": [
-          "6c296fde55b852788be0818c74fc20be7554d5fede6bbd3d421965755dd3d0c1"
-        ]
-      },
-      {
-        "text": "Chapter Contents",
+        "text": "Seven systems and the 911 cabin",
         "anchor": "book-catalog",
         "tag": "h2",
         "sentenceIds": [
-          "34fbbeb1c2c3d5d8aa488fed150c6a97857f05289ea11fb009e578066b382cc7"
+          "52e5417ab0ca41254dfd56754b66d0296c7a231e3d9dd3a946382fbcb6d71a40"
         ],
         "wordIds": [
-          "667b9327cc0b3ab64f0bea63ff617f1a7e3d085854965f76f502a02ebc62f075",
-          "d1b2a59fbea7e20077af9f91b27e95e865061b270be03ff539ab3b73587882e8"
+          "3ba8d02b16fd2a01c1a8ba1a1f036d7ce386ed953696fa57331c2ac48a80b255",
+          "f338f4c08c4eb9a62331c60091e0f301da3a8fe4b1466c2ee8b8461c82d6e0dc",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "2764182d02bee1c55fc0e2f5625a0fd6ace4657666920e3049ce31e6bbf7ff9b"
         ]
       },
       {
-        "text": "01Body and load-bearing structure",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "The front lid opens over luggage space. The twin-turbo flat-six sits behind the rear axle and the PDK extends forward. Drive goes to the rear wheels.",
+        "anchor": "book-catalog",
+        "tag": "p",
         "sentenceIds": [
-          "a4de4e41a65c3e53dff4fa5b303fb16a9dfe19161d2529263c26295760a1218a"
+          "e870792ffbfe9c73666e92bac9647517d93e4d60b01f40488df67c1785125660",
+          "47bb6994da873469a89e3e5acfb78e94692e9dfd01eb7fef50fca5183e74cbd2",
+          "c22b833686e2842f67276a4234f7f344b2fe933de1b31478a69391e72f864a90"
+        ],
+        "wordIds": [
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "2d8d693177ac44895fc02c009ec3f6af32e51eb00783c17000d7051d1662b93a",
+          "98fbb7ef60124ed0c3bb88f8cdf6cdaafb901fea5d9ae82ac5e000228c31e1e4",
+          "3359963d8a8deb76071a37183cd82f598291f8bf39144961bfbc9176c963849d",
+          "5fb6a47e368e12e5d8b19280796e6a3d146fe391ed2e967d5f95c55bfb0f9c2f",
+          "f59e7a4ed324acd6be7a63946a097473b2cc3112c78f986934688077de077fe5",
+          "3f49dbbfe051cb20cc038923424fedf8d18307cc805e1520e4168e9360e2eb38",
+          "92abe526014d1e42267ce13367a7f71c8a0a65995da1ce4ab0e0bf2f6c3d905e",
+          "0b43a09851fa8999981d84313fffe80ded37fb1242ed5a9740ceebc2c9f1f413",
+          "f4b79d59e374772ac36c83dad51bdd6511c50d0bfc2f4b29ee8a49ac335808e3",
+          "b1b886ce5f5750a00ae3dd003702a16e4916e6830987e03094cbbf699cb0fae1",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "cd18f524fe635af58eeae64c957341d04a8e5085686839996fc3f3a5b61209f9",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "9196bdc6e2cf45f69510ebb81430f64ae484c6a93728b1e16b74ffd0e5d3bfe8",
+          "8e7ce76b88cc45a23b2a47ebddaa86dc6901359a3a2c7280d216ecc550f7c061",
+          "9dc08e4033827c93f48cabc2f61e3f9817b51a7f1bcfa513a7537dcbc5d162e7",
+          "7062520c5a0ea9deac825278c9f4f0cbad48864b2c7d0c7f1ebccdb752afb058",
+          "f1537d8de0bbe107268e2b4263ae6753d2de8a56cb6463b92d7df109079aad51",
+          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
+          "864a2a8463c9d595dd4dff4304e1e3be1bb44951fe55df19eddc70c451fb3ea2"
+        ]
+      },
+      {
+        "text": "Peak power",
+        "anchor": "main-content",
+        "tag": "dt",
+        "sentenceIds": [
+          "909f76e932414b327ed257f4fb58b9654762021b9be7737870a1cc0a28327a14"
+        ],
+        "wordIds": [
+          "9ee9e606474e322872c8766aca7f48b49fd42911f2fa121c82b43b4dcbac8980",
+          "07d715edb696fb5f628f7298e5d7217ed4d2bdfc5347a1c55fee30832267f21d"
+        ]
+      },
+      {
+        "text": "443 hp",
+        "anchor": "main-content",
+        "tag": "dd",
+        "sentenceIds": [
+          "0d7ddd7d89a6cdd21237bdd6c0d481e3a7ec7e9b6ad1d96d6b9428893d71b277"
+        ],
+        "wordIds": [
+          "93969d193161ae6fbd17b30055a9ed9789cb4bd80a7df0c6df15d3dd98fd7591"
+        ]
+      },
+      {
+        "text": "Peak torque",
+        "anchor": "main-content",
+        "tag": "dt",
+        "sentenceIds": [
+          "6462535891cb6a5f883aee685481664dbd6e4964f6d645c0612cb560d7dcdd9a"
+        ],
+        "wordIds": [
+          "9ee9e606474e322872c8766aca7f48b49fd42911f2fa121c82b43b4dcbac8980",
+          "77c1f0ad5be9d1388324a5c46aa14923f6baa71d48b1a1a629808a13f2028ce6"
+        ]
+      },
+      {
+        "text": "390 lb·ft",
+        "anchor": "main-content",
+        "tag": "dd",
+        "sentenceIds": [
+          "25a291fd208698ebf2e89bdb3a0547cabf04f2e09e32459640636a7f6e3df73e"
+        ],
+        "wordIds": [
+          "fd26db45a8b53034aa38939294bb619aebfc5739f35d25be34583fca6480a2d7",
+          "9adf009b9ea42792e73e5dc86e9c9024489d74ad894c0a3acbc03095158eaabc"
+        ]
+      },
+      {
+        "text": "Wheelbase",
+        "anchor": "main-content",
+        "tag": "dt",
+        "sentenceIds": [
+          "f5c9cd8ac68f45b2199d54846044d426caafd3c9d0ec6f80211aec40b414656b"
+        ],
+        "wordIds": [
+          "e8e4bae9a81aa1d3a4cc9ed4ef63d03bb926a24c7e0440ddb0f1e2ac5ce44e06"
+        ]
+      },
+      {
+        "text": "2,450 mm",
+        "anchor": "main-content",
+        "tag": "dd",
+        "sentenceIds": [
+          "865899f549da1f2c87d5dff5199c3dde099f78e8fad7b6842d6cdb06915c3de0"
+        ],
+        "wordIds": [
+          "8fa1dddd53606ceb933c5c6a12e714ed41e11d37a2b7bc48e91d15b54171d033"
+        ]
+      },
+      {
+        "text": "The illustrated case is the US rear-drive Carrera S with eight-speed PDK. The workshop illustrates location and motion. Options and other variants are identified separately.",
+        "anchor": "main-content",
+        "tag": "p",
+        "sentenceIds": [
+          "673a6114a0d3a0519bdb2f9b0391d6e5ef9e97ee154697b7755c00956c9ca865",
+          "f5766f6304e637ba978ab6df463634f49075725adce3d2175f94fff3e28f1882",
+          "9fc3bcccc9a3a2b2f1827fbae97a4c059c6c9a7a992d4dfd2179fe340cede339"
+        ],
+        "wordIds": [
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "f5afc7a74d8e7755105334da463a2bcb007e0e36e79183a6ee0d426f7b681d19",
+          "bbfcd4160a1e8674dac62292ae48be4785262ad7078f9ec11b74a254ce70fa06",
+          "fa51fd49abf67705d6a35d18218c115ff5633aec1f9ebfdc9d5d4956416f57f6",
+          "9b202ecbc6d45c6d8901d989a918878397a3eb9d00e8f48022fc051b19d21a1d",
+          "ecd4fc763e9e276926fb65e70aed687877d807a439117215fc0ed033480ff080",
+          "9e334420f8c18aa18343c5178448e91b302147a4bcfae6e8178f1e15e4bc481f",
+          "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+          "0695b563acde461fc2f8d9aebccf35c7596ac458b8d8e067c602fb7b4e5f1578",
+          "bed42a37282ffc7dd129d23852beb073fb14758ae023d4fefeba7db2fedb1381",
+          "9196bdc6e2cf45f69510ebb81430f64ae484c6a93728b1e16b74ffd0e5d3bfe8",
+          "ee510d1a07ac7e6491ea191cd1918ea553ed2a358c8a0a04c1b90bd89222c314",
+          "ade44ff75df1aa007a00e9564975513e868df2a1a08b4f6010b0223ceda6a814",
+          "e6eaea18e885e1078829b56df34896be5ab51439e8f0ba00cb1624b2c572c10e",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "305238273bb0fac2a73b43256e38d1515fdf61ec1d30ef161446c3588b93a97b",
+          "a793ab8fcc2afce5e42b3044090719ddaff19741697d93b3b7f36838dd5e825c",
+          "d9298a10d1b0735837dc4bd85dac641b0f3cef27a47e5d53a54f2f3f5b2fcffa",
+          "dad569e101ad432ce58336b4e4387da5c7441c8e72bbd51d87ff87cd76bbaaf9",
+          "ba78973ddcf98d4e5369f5e722d681d94f5106895e5d6cf6fa3ca8240fabdc14",
+          "a486fbc90cd5a32fe44275f5948b20666aa416f5f084e4e3db7cbdeacfbe76a0",
+          "dcb1661cdedc0df5f9c7be9a6c047f36d437ed7fdac442e7f058d6eafb848c08"
+        ]
+      },
+      {
+        "text": "01 / BODY",
+        "anchor": "read-body",
+        "tag": "p",
+        "sentenceIds": [
+          "e1608e7ee66f95be1518c61feee14e780bf2097f0ef0e1d9bf549eccda33365e"
+        ],
+        "wordIds": [
+          "30e7e41efab31a8beaa512ea48aa4d99070496095423d4d653137a7f511eb877"
+        ]
+      },
+      {
+        "text": "Body structure",
+        "anchor": "read-body",
+        "tag": "h3",
+        "sentenceIds": [
+          "04b37eda93156cd42c79d64a5d8491f42c6d9b5acbf02e52f0b9c4eac7062d30"
         ],
         "wordIds": [
           "230d8358dc8e8890b4c58deeb62912ee2f20357ae92a5cc861b98e68fe31acb5",
-          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "ae53fbb31ca36bdcab70bec9d53c1c796bda1acd53fcc519c240b7c096610aec",
           "520cdb563bf80b193aab6aad62781a9647c75dbf76748117299c7dac0ae63a87"
         ]
       },
       {
-        "text": "02Engine internals",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "A mixed-material unibody carries luggage and heat exchangers up front and the powertrain at the rear. The active spoiler manages airflow.",
+        "anchor": "read-body",
+        "tag": "p",
         "sentenceIds": [
-          "cc59a792a1927ea9dc57752ccd1e9f9709e67e1d883c4525aa786aa9db1f0d48"
+          "cf6304aa10cf09f8f729ca2dedd3503b07f5e67e54560d4c8cbf30b67d75b23d",
+          "973f0d8234b7f5b5336aab428e2ba38178b93a71b3768dedb8cb932e07902592"
+        ],
+        "wordIds": [
+          "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+          "77e432d81cad02be1c743df7f8d9304e02406b196d638467fa5f823ff43d6f3a",
+          "d3c4d231431497f879c5a960d08995b9139405875ba3693daf5f69597a846a73",
+          "47e8d6fafa7e2200e2d628e37d37ab45f231de202be9bc5e3b386cb248c6d96b",
+          "f59e7a4ed324acd6be7a63946a097473b2cc3112c78f986934688077de077fe5",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "5a2a0ed9aa3ab7d82b53e8209b13bf598377870fd38f8e1063bfbe0c4d7d7f96",
+          "a8a340398dbe2921736f8a7ec30ccb7173046a9a62771d989295eba72ae192a8",
+          "75a288c0d6898c5f7b054590845978a82a3ad79fcce3d43ff68a7501e5a91ee9",
+          "2d8d693177ac44895fc02c009ec3f6af32e51eb00783c17000d7051d1662b93a",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "51e53f45f1692f00a190efd60a638f914fc055a7edf8129cc29fdd93696a4030",
+          "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "96879611650f80a81392a52e0db9b0237669087c4518e1c130e541a505e0eeef",
+          "9b4c79d5e4d69ab58024904cec7788c5b2eca8dffd79d19008cad64a1cc26e11",
+          "545438cd9bc009762ee7ea5f9d2855a504e9bac93bbff772ca8074b2d3b27567",
+          "16df48936f837b402448fbbff41aaba51279da9c9b66d4b39412ab9d8237eedd"
+        ]
+      },
+      {
+        "text": "02 / ENGINE",
+        "anchor": "read-engine",
+        "tag": "p",
+        "sentenceIds": [
+          "caa531b8a2f0e1d12edbfd7e4a725d4b23782028af116428b6a088fa33c0f746"
+        ],
+        "wordIds": [
+          "8215b59ccb28808a61c93b60793f7777e5ffcf38a84f43a7386a0c74f5d4280f"
+        ]
+      },
+      {
+        "text": "Engine internals",
+        "anchor": "read-engine",
+        "tag": "h3",
+        "sentenceIds": [
+          "776501c33014845c45ce6f6fa11dc3d44be148651a79b88b1de69f38c589a64b"
         ],
         "wordIds": [
           "ed9f6f25068608efd412958da4dfc19328ca3511251fa6d5f9c42baf230e32f8",
@@ -140,51 +284,205 @@
         ]
       },
       {
-        "text": "03Drivetrain",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "Three cylinders on each side act through rods on the central crankshaft. Camshafts time intake and exhaust.",
+        "anchor": "read-engine",
+        "tag": "p",
         "sentenceIds": [
-          "7f0e95b341ac75f885ae98fd481eb8dcb817c65744a80d2f0ce2ce6c2881ebb0"
+          "0b53448eeae4ecafbfb0d28a392a232e48ee8433f05aea6b2d13b03ea6407b17",
+          "b982366040d809e5f1381873469c40448fd1b5457e44bfc11ef312fbde938c22"
+        ],
+        "wordIds": [
+          "8b5b9db0c13db24256c829aa364aa90c6d2eba318b9232a4ab9313b954d3555f",
+          "c65cc624c23fef7aaed80ef869b497f42034db575a947f3bb502589353cc9e80",
+          "b8d31e852725afb1e26d53bab6095b2bff1749c9275be13ed1c05a56ed31ec09",
+          "bec1687971e36be51a298f172aa898ab48a465012ae40e6292825c432d7d82b8",
+          "ea7bf4bb723041e7d63fe6c74dc46c048c617eb49a454a1cd6edbf34d05a418e",
+          "f83f07be16e270186d35b876916c461995ebc3af5b1798f898c33285a1847dbc",
+          "9c6725dc269a48ce4b5bc78b580ccab2efbe6f3ccae64b1d44839f0cebd92fbe",
+          "74fbba759a9c896a47f361e837b84d6ccf413fa27219451492bf82ed09696756",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "8cb6279a8e1b12a9677497cc5c71e90337f2dfad637b35a9d1be0b0668a85f06",
+          "bc143b5e573fcbf3de32a411dda00f1b5e846b0b866a628630fcd4e56d27f13c",
+          "5d7e87c92370e8c39f489d0ff3d61dd4b7be1d21f111c94f638282de98b18778",
+          "336074805fc853987abe6f7fe3ad97a6a6f3077a16391fec744f671a015fbd7e",
+          "4736bc313525a831796b50cd96372e4144ff3f53466f535349e476230e730c17",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "3592f48abb9339b4558c3ad40003ec35885ab5a472f0a347ae963e0e90132cc2"
+        ]
+      },
+      {
+        "text": "03 / DRIVE",
+        "anchor": "read-drive",
+        "tag": "p",
+        "sentenceIds": [
+          "8d0a5424abf2c57861cce6be3c06aa6327c0cadff67fa8e2fd99b7400ca0c6aa"
+        ],
+        "wordIds": [
+          "42c4342ed5fdb35c19683450ce6694a66998c5532d3c9e3a867811e4b6fcfb76"
+        ]
+      },
+      {
+        "text": "Drivetrain",
+        "anchor": "read-drive",
+        "tag": "h3",
+        "sentenceIds": [
+          "203e8861580a78fca3132c8cf1058351d242f7e93518c2e77c9442f909bd057b"
         ],
         "wordIds": [
           "49c02101cf728b94effdd5470d6afea64f863750927ec94941ad0826d4ecb11b"
         ]
       },
       {
-        "text": "04Suspension, wheels and tires",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "Two PDK clutches pass torque between gearsets. The final drive, rear differential and half-shafts feed the rear wheels.",
+        "anchor": "read-drive",
+        "tag": "p",
         "sentenceIds": [
-          "014fba4f6363d9d7a81b1b4b7d8849eb1656969446bd61b4c890706f469d565b"
+          "3e5aa83c945cadd1a22481a63a6711c1ab8b4e252c3860450f674177db0e6d7e",
+          "fbf1a6d71235f57fc95d67ff3e110d81a8828ab471620d1b2b228d842552f42d"
+        ],
+        "wordIds": [
+          "3fc4ccfe745870e2c0d99f71f30ff0656c8dedd41cc1d7d3d376b0dbe685e2f3",
+          "9196bdc6e2cf45f69510ebb81430f64ae484c6a93728b1e16b74ffd0e5d3bfe8",
+          "0cc2d6edf0c88d030bd82fa51fc2c7eafe9d93bf1e328ef8c49e852e50229edf",
+          "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+          "77c1f0ad5be9d1388324a5c46aa14923f6baa71d48b1a1a629808a13f2028ce6",
+          "fbb27fbdc4f4dd04e21693a3b56c311cd37f743174c1bad4fc27467605426c28",
+          "e152527219e686a1487c3a3f098223a661be2f455fea07fd6935f652913a3a35",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "2443630b4620165c8b173e7265e17526fe2787ae594364dd6d839ad58f2fc007",
+          "7062520c5a0ea9deac825278c9f4f0cbad48864b2c7d0c7f1ebccdb752afb058",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "2c61ce10527af51cd9f83f9e859c64c0e9123767be22ea0211099dceedc6eb44",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "e973917b6c7b78d1860c3bce9b42ed84cd00acb54762422c860a6b6a05080f76",
+          "c8bc2586cdd87cd6f970fc4262c4bbc49165811788825fbc1ba3366bfde45413",
+          "864a2a8463c9d595dd4dff4304e1e3be1bb44951fe55df19eddc70c451fb3ea2"
+        ]
+      },
+      {
+        "text": "04 / CHASSIS",
+        "anchor": "read-chassis",
+        "tag": "p",
+        "sentenceIds": [
+          "af8021eaebe14f5bf12bc73ba7bf8e7a521985e5c31f113ae08a92d6897b0733"
+        ],
+        "wordIds": [
+          "0a80a68b8cd021b39b8158858e65562adc75e73e4b5b36c9aed5fcfed3fa8575"
+        ]
+      },
+      {
+        "text": "Suspension and tires",
+        "anchor": "read-chassis",
+        "tag": "h3",
+        "sentenceIds": [
+          "7bf17e6cd6c53fe5a287a0164f36e50b0e3cada307eda8bc7acc2c470eab5594"
         ],
         "wordIds": [
           "f06e8488f1a61914d012e56e4efdf052feb9254ce4669297d22fe9f3f2a8358a",
-          "864a2a8463c9d595dd4dff4304e1e3be1bb44951fe55df19eddc70c451fb3ea2",
           "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
           "04ade51f12e0b5473c9e839fef07a1119c7bbb32c30139c4de381eef35ac6476"
         ]
       },
       {
-        "text": "05Steering, braking and vehicle dynamics",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "MacPherson struts lead and a multi-link axle follows. The 20-inch front and 21-inch rear wheels carry different tire widths.",
+        "anchor": "read-chassis",
+        "tag": "p",
         "sentenceIds": [
-          "087f70daa817492299820f792707f8d2c707f3c1f78e5b3ad960be6f5d5f8193"
+          "9dbd5389182adeaa6b55a0c7007c4ee1230b1e1194a5146cc24511f2e7927f56",
+          "e8a857d844cc9d221cbd4897c530a363ae89498f7f7407b57026b4c036555062"
         ],
         "wordIds": [
-          "01f542f9e3cd2bc379a9a58c254e10dc04d627da379a4d80482e4c328f674bfc",
-          "5d11e31dc307128bfd149cbc413a0c210931bc306d2c45cd2ffab16351b28316",
+          "cf2efd7edc82f95b73a7ffa796d3d96674ba6101fd8bc3b4027fcba42d14044d",
+          "5651bcc392cab2e8f14458c74a017a829c9cf5ab2bdc1f8cd7c3ec39122f6719",
+          "e3456bc1f4d270f4a97933758645fdc21e39642b31ca343c1818f7972ac27906",
           "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "b404ed3c370c8c264e53b1867929db93e94012bb618bb263f514e32fd9e5bc29",
-          "c6e10c13cff88f2e4f4dd0ac96d6cd1673276528b4372de1470fbb1942d68c09"
+          "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+          "bbe207588d9e9873841b3e34a5227c101127ab2c8c71df1ebcba6c78722e3315",
+          "cd18f524fe635af58eeae64c957341d04a8e5085686839996fc3f3a5b61209f9",
+          "12681deafadfa535f0ad1002fd515acd9b0af8d211938179497700283aa2c83c",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "1cf6e72a3b6db4bc509c5fa97df8865b935311c6b49938df385f19e86156dc78",
+          "2d8d693177ac44895fc02c009ec3f6af32e51eb00783c17000d7051d1662b93a",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "864a2a8463c9d595dd4dff4304e1e3be1bb44951fe55df19eddc70c451fb3ea2",
+          "6ef49cacb4c39f8fe29c3573df5bf9b82e8bc61270396824a830717c038583ec",
+          "9d6f965ac832e40a5df6c06afe983e3b449c07b843ff51ce76204de05c690d11",
+          "c91e5b2418a7d74124e340c1ddf7323e1e8b1326f29daf71fd11ce8a94b365f2",
+          "ebfef39b8ce6cf69fd99902ef042b06137938fb7684923031e0afc6ce4445efb"
         ]
       },
       {
-        "text": "06Electrical and electronic systems",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "05 / CONTROL",
+        "anchor": "read-control",
+        "tag": "p",
         "sentenceIds": [
-          "62a23b21942fca807044594f088f853071655bd84c0c1ae7a2297bde150e0549"
+          "b4fc6cd67283970cfe9a467adabaa6cfbc1ca13e92f1c22faf47d33c8b311a4b"
+        ],
+        "wordIds": [
+          "6fecf9081bd58fa5a91e8a1d8093dc89d0e2d87992138ca05ec4270060e69c2c"
+        ]
+      },
+      {
+        "text": "Steering, brakes and stability",
+        "anchor": "read-control",
+        "tag": "h3",
+        "sentenceIds": [
+          "271f615a4ac458191f193af5f5d2c420660acd007aae38c045ae4d42d6f8c1bf"
+        ],
+        "wordIds": [
+          "01f542f9e3cd2bc379a9a58c254e10dc04d627da379a4d80482e4c328f674bfc",
+          "67c565f1912de6ef87a3a109d5645fbb602bf64ab5f0cb2c261f8687a278a946",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "b1e79532d5b97c775ed657e6aea1de1cb3728443c6b35ad80fa7c3c4ed0f4d1e"
+        ]
+      },
+      {
+        "text": "Follow the rack to the front wheels, then see how six-piston front and four-piston rear fixed calipers work with Porsche Stability Management.",
+        "anchor": "read-control",
+        "tag": "p",
+        "sentenceIds": [
+          "2ccbcd8bb673c5487e45c3554a25d2f7dec474546ad8d34340bfae49959ead9a"
+        ],
+        "wordIds": [
+          "a3ce0b6106cdb3982d7b2bd5c7be5e1e74d973c4a3018b03beb01fc5dc3ec6f5",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "8e9d1a8d5b1863f1e99ed1bd8a1b7bd1ea8e19f704f5859adbcf5cdce5ca7cd9",
+          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
+          "2d8d693177ac44895fc02c009ec3f6af32e51eb00783c17000d7051d1662b93a",
+          "864a2a8463c9d595dd4dff4304e1e3be1bb44951fe55df19eddc70c451fb3ea2",
+          "21af6f1260f927f5b9b3ff5ca4a5d19493a1a47a5977240d8dca31bc47a63527",
+          "aa9e9b5c907d50feb410f2a84e81ab72c5ae6724d57ccc53650f9361d33dc734",
+          "8044aae1f86875d993f20d7fe3815306b640d6e039c4512cd7a2f8453207b4cd",
+          "40c650c865dfbed5880a0f1a16a818baa5b7d6e91bba7bbbc6a36d8ae99c81c2",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "ece2393c09397f8a7b26f014db1a68efe0163fccc2ba8cc3adfd11b5e363d4f9",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "992a93455c71fedd36ac9bbc439952c041cf61445958472af479269b8d873513",
+          "cab0f6eddb18f7b566b9eec87c063777b324303dde81a040f4de844b618e0501",
+          "00e13ed7af55b27622f1d6eab5bec0147e68efe28dc2b12461117afa1a5ed40e",
+          "0695b563acde461fc2f8d9aebccf35c7596ac458b8d8e067c602fb7b4e5f1578",
+          "9c15e816069946fbd20bed0935dd9d8e34d64034d657a2b852f8b66ad91af5b6",
+          "b1e79532d5b97c775ed657e6aea1de1cb3728443c6b35ad80fa7c3c4ed0f4d1e",
+          "288965a1f2c883c71bff8a4b3a1b76cc77d11e65f70910d5feff411a4e5fe1b3"
+        ]
+      },
+      {
+        "text": "06 / ELECTRIC",
+        "anchor": "read-electric",
+        "tag": "p",
+        "sentenceIds": [
+          "5d8b963a5abddfafc33bfb36871b31ed1aecdbf99055aad92cfe9e47c5817fa0"
+        ],
+        "wordIds": [
+          "e600e41b8316e191c440a039db78b5ef03fd65eb4ffb39788ee1a22f21c362f9"
+        ]
+      },
+      {
+        "text": "Electrical and electronic systems",
+        "anchor": "read-electric",
+        "tag": "h3",
+        "sentenceIds": [
+          "a49e560b9a9a87943039d952509d8db5304a8fd7b9d4044b89286e0ca5b41105"
         ],
         "wordIds": [
           "ed157486b875d92c25c90df1c09bafd0c9455035a3f800abc513545af7d48e3d",
@@ -194,47 +492,134 @@
         ]
       },
       {
-        "text": "07Engine support systems and cabin HVAC",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "Trace low-voltage power to the starter, then follow the harness to sensors, the engine controller and lighting modules.",
+        "anchor": "read-electric",
+        "tag": "p",
         "sentenceIds": [
-          "e95a7aa169dd3f5d69ddad57ba1a07a8dde10ffd73eb38f0a9650096bf0cbc23"
+          "d1d4eeb6c50b5fdb8ff5879a0507244006210e9964021adbe3ecfb575e7de157"
+        ],
+        "wordIds": [
+          "eafe895eb8119e6e5d06463590b2ef81b3651c157d5c8e18f1889186c7fd0ac0",
+          "f6ad45f93496320b8821ee727920eb2ac49d5466c94c002130c8e6d5f94ee090",
+          "07d715edb696fb5f628f7298e5d7217ed4d2bdfc5347a1c55fee30832267f21d",
+          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "4ff9961269bf7630d32e15276569c94470174a5da79fa567c0f62251aa9a36b9",
+          "21af6f1260f927f5b9b3ff5ca4a5d19493a1a47a5977240d8dca31bc47a63527",
+          "a3ce0b6106cdb3982d7b2bd5c7be5e1e74d973c4a3018b03beb01fc5dc3ec6f5",
+          "49f756463ad9dcfb9b6ade54d7d6f15476e7214f46a65b4b0c55d46845b12f70",
+          "e22dfb01a00b99a15693cb5783bd1f19ae92b6dbf5e2afca5622167472756393",
+          "ed9f6f25068608efd412958da4dfc19328ca3511251fa6d5f9c42baf230e32f8",
+          "c1472135b14c77c8bef98e73f70208325fa0dcf1e6bd668ae9b31a9cea295fe7",
+          "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
+          "72059e4ae63a5e1fd696c8817d6ec88d89f9c9bb05ba8cc90a99a35654516986",
+          "fbc6c1d4c3b6db8fb54278582eb1d965ed644e97509e130346ae130da5406cb3"
+        ]
+      },
+      {
+        "text": "07 / AUX",
+        "anchor": "read-aux",
+        "tag": "p",
+        "sentenceIds": [
+          "fd8de527800c153459404668cc51793738fa9da3cfb778ab46e22a87e7bf21b8"
+        ],
+        "wordIds": [
+          "1898ed910d4be0a02f08022f1668b361190f927eafbe8f449c745df7098d4763"
+        ]
+      },
+      {
+        "text": "Engine support and climate",
+        "anchor": "read-aux",
+        "tag": "h3",
+        "sentenceIds": [
+          "614fae1e934d35de4a5db6e8e00adeb5660f1daf67633d4a55a469ae915ab868"
         ],
         "wordIds": [
           "ed9f6f25068608efd412958da4dfc19328ca3511251fa6d5f9c42baf230e32f8",
           "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
-          "f338f4c08c4eb9a62331c60091e0f301da3a8fe4b1466c2ee8b8461c82d6e0dc",
           "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "2764182d02bee1c55fc0e2f5625a0fd6ace4657666920e3049ce31e6bbf7ff9b",
-          "33771195c7c10f374ae30ef16845fa44ba91c1aedfb1e63c725d8775aca4c42e"
+          "10db699812d02cc570ad3bdef91138092088ff2718c1ef1d4ee308a89defe62a"
         ]
       },
       {
-        "text": "CabinCabin and everyday use",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "Each turbine drives a compressor at the rear. Find the intercoolers above the engine, then follow the coolant pipes to the front radiators.",
+        "anchor": "read-aux",
+        "tag": "p",
         "sentenceIds": [
-          "bdc8bbbcfd755921e442d6e5f15f6d20916d9192800d0be2f8fc0752c7c5fdb0"
+          "fbb9848b18ae3d3018379442b5b05a560c5c3304eb7086dfd30db1ed227a8f6f",
+          "96308737519954b459008b9279f27f7351e76139e710c1f93e9c84a911cd1f41"
         ],
         "wordIds": [
-          "e23ec248b5e669603977fda12581b46070e0e029004ec88f4474d430a1990e04",
+          "bec1687971e36be51a298f172aa898ab48a465012ae40e6292825c432d7d82b8",
+          "93acacd17d94a4d524148b177a481b12510dc32e6945fcec2e5fad2b56bb95ff",
+          "d56a6928b3ed98a44f4ec9e8d50d19038e6a4f88437c2e03ab5e09eaa1e51f3d",
+          "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+          "bcadfeac4c0e3ac2105bf38dfd6b367ab4cb1b9ab684831afe2007259b02e24f",
+          "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "e6640de835ad09fb0a7367ee2e0ba99d0142c139db0272146e35538bd07479fc",
+          "2a2b635c7c76e3cbe17b429de5fae1ef6ebf43c0557477d0527781ff33c5fe57",
+          "88c7f08d0be5407e361c165b1b84fdf5ae2f8cb7f76195c8d309330bd7b61527",
+          "ed9f6f25068608efd412958da4dfc19328ca3511251fa6d5f9c42baf230e32f8",
+          "21af6f1260f927f5b9b3ff5ca4a5d19493a1a47a5977240d8dca31bc47a63527",
+          "a3ce0b6106cdb3982d7b2bd5c7be5e1e74d973c4a3018b03beb01fc5dc3ec6f5",
+          "5af2744538a2895330ec818a7c48c14f67b4ae890fb1346ea7434af945e4c7ec",
+          "e1d2f6b3a44f7b712d44f9b339e4ac3ab33fa539fec07447c2d0a5601e89cc07",
+          "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39",
+          "2d8d693177ac44895fc02c009ec3f6af32e51eb00783c17000d7051d1662b93a",
+          "4da1805ff8b373eb54841f56b5346f6cf7c8ee35eccfb950ffd1c20410af1d34"
+        ]
+      },
+      {
+        "text": "08 / CABIN",
+        "anchor": "read-cabin",
+        "tag": "p",
+        "sentenceIds": [
+          "e0e27164814bc168a78fa204b2d1d6ac5470646af42a3912e04399cc00589998"
+        ],
+        "wordIds": [
+          "bbfa4ceafe24028c5fd995a6b589c0336f636acf384eb4b33ee23e233bd49412"
+        ]
+      },
+      {
+        "text": "Cabin and everyday use",
+        "anchor": "read-cabin",
+        "tag": "h3",
+        "sentenceIds": [
+          "8597f49fc84b63162349c98420cf1a1b7fc1b5dc9aee5f42e34d0eb0a386bacf"
+        ],
+        "wordIds": [
+          "2764182d02bee1c55fc0e2f5625a0fd6ace4657666920e3049ce31e6bbf7ff9b",
           "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
           "2001981d63292fd531230f3f02c7c41acc6ca1a4e1f2bbc815efc6b1b8ab5006",
           "a3b142af6e97cfc3bb23e409ab83467af7d16ded7dc0632be6a6a9023e49ce8b"
         ]
       },
       {
-        "text": "AppendixAppendix and video sources",
-        "anchor": "main-content",
-        "tag": "li",
+        "text": "Explore the central tachometer, side displays and PCM, then inspect the paddles, seats, rear accommodation and luggage space.",
+        "anchor": "read-cabin",
+        "tag": "p",
         "sentenceIds": [
-          "17977f7ebd86598b556df6791a87429403d299f2a51513877fdce9e960347437"
+          "d6982e43309e31aff1f3acbacf67d7b69c88e02ca7f9944e05663f8d2a205d53"
         ],
         "wordIds": [
-          "2332bd8ff38c5979fb8beade1d78499ee5be16d6c3ad183341e53b1cd29885e6",
+          "6f281157ab246f0e1f35db82165d3448ee1e39077ab0d720fca7dddf014249d6",
+          "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+          "8cb6279a8e1b12a9677497cc5c71e90337f2dfad637b35a9d1be0b0668a85f06",
+          "fa0afd652673f9b8e877df31e0f0a5d1a4044f117894335522c3bc801a6aff52",
+          "ea7bf4bb723041e7d63fe6c74dc46c048c617eb49a454a1cd6edbf34d05a418e",
+          "6996ee3cf81e326bab299ccdcaaa515b29d3b1247b6e9ab51a976c821b3904c6",
           "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0",
-          "0cab1c9617404faf2b24e221e189ca5945813e14d3f766345b09ca13bbe28ffc",
-          "878a52fc5ff6a57d50b7b870aa51637a3dfd38fc22352a39f95a3c292eb976d5"
+          "71ecab24a6108429c8aee7f9cc85a6555bc221b78b32a47b8377e420bda96c42",
+          "21af6f1260f927f5b9b3ff5ca4a5d19493a1a47a5977240d8dca31bc47a63527",
+          "14a60637758cb026afd2fe447f3648a07965072eeefaa9ee57734959bce8ae2b",
+          "7529488b66d27aced546ab0cdd3af874e7d1ab2f868cb2b93e6fcb891e4ba94d",
+          "2530aa222c31f46dda5c7f589aeb063ad0e7c3be5fb0dd8e23bb38f620366c90",
+          "32b36ae43a5ea4895ec88864321da8b5f4b8d6efb60c6c10183bb6def8cbf1ad",
+          "a05744e1bf9b659d8b0cc85d468e0f318f96926495d73cb73f65ee79e86522ee",
+          "f59e7a4ed324acd6be7a63946a097473b2cc3112c78f986934688077de077fe5",
+          "3f49dbbfe051cb20cc038923424fedf8d18307cc805e1520e4168e9360e2eb38"
         ]
       },
       {
@@ -63210,6 +63595,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "suspension",
@@ -63285,18 +63671,6 @@
         "appendix"
       ],
       "characters": 10,
-      "reused": null
-    },
-    {
-      "id": "00f5bd563e0e0b44a4d080dd4c43954bdd8b6ba371cf4dab2e3fdc2f87dc5795",
-      "text": "2020 Carrera S Coupé · 992.1",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 28,
       "reused": null
     },
     {
@@ -63421,18 +63795,6 @@
         "control"
       ],
       "characters": 9,
-      "reused": null
-    },
-    {
-      "id": "014fba4f6363d9d7a81b1b4b7d8849eb1656969446bd61b4c890706f469d565b",
-      "text": "04Suspension, wheels and tires",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 30,
       "reused": null
     },
     {
@@ -64709,6 +65071,18 @@
           "bytes": 8400
         }
       }
+    },
+    {
+      "id": "04b37eda93156cd42c79d64a5d8491f42c6d9b5acbf02e52f0b9c4eac7062d30",
+      "text": "Body structure",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 14,
+      "reused": null
     },
     {
       "id": "04ce686a8565da3cfb36389923ed457c2229d6674f41d7d7c2bbd4c26855a0f3",
@@ -66024,18 +66398,6 @@
       "reused": null
     },
     {
-      "id": "087f70daa817492299820f792707f8d2c707f3c1f78e5b3ad960be6f5d5f8193",
-      "text": "05Steering, braking and vehicle dynamics",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 40,
-      "reused": null
-    },
-    {
       "id": "0886b051075687c18a9ae5075383feb8400fbe4328c6e4bd45b77b30f1e73b54",
       "text": "passage",
       "kinds": [
@@ -66706,6 +67068,18 @@
       "reused": null
     },
     {
+      "id": "0a80a68b8cd021b39b8158858e65562adc75e73e4b5b36c9aed5fcfed3fa8575",
+      "text": "CHASSIS",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 7,
+      "reused": null
+    },
+    {
       "id": "0a86f5d9c9d987a06af7452813e187f84661560b127a914a797d6fed49e1c078",
       "text": "Spray pattern and blade condition determine cleaning performance.",
       "kinds": [
@@ -67008,6 +67382,18 @@
         "appendix"
       ],
       "characters": 8,
+      "reused": null
+    },
+    {
+      "id": "0b53448eeae4ecafbfb0d28a392a232e48ee8433f05aea6b2d13b03ea6407b17",
+      "text": "Three cylinders on each side act through rods on the central crankshaft.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 72,
       "reused": null
     },
     {
@@ -67419,7 +67805,6 @@
         "word"
       ],
       "pages": [
-        "index",
         "engine",
         "transmission",
         "cabin",
@@ -67462,6 +67847,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "appendix"
       ],
@@ -67746,6 +68132,18 @@
           "bytes": 7680
         }
       }
+    },
+    {
+      "id": "0d7ddd7d89a6cdd21237bdd6c0d481e3a7ec7e9b6ad1d96d6b9428893d71b277",
+      "text": "443 hp",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 6,
+      "reused": null
     },
     {
       "id": "0d9b4ee8fc77963ce2cd0fa5628b3416ca4d9f681014f157901a132646a07f70",
@@ -68882,6 +69280,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "thermal",
         "cabin"
       ],
@@ -69574,6 +69973,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "suspension",
@@ -70073,18 +70473,6 @@
       "reused": null
     },
     {
-      "id": "1435fda78c8087d7253fa83156a1138dc48332792134e661f68fd37fc6a28cb2",
-      "text": "Polaris",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 7,
-      "reused": null
-    },
-    {
       "id": "1436e0e46d5c40c15915863782518af47cd6889859ba221f125635a3957f3657",
       "text": "Tires and final-drive ratio",
       "kinds": [
@@ -70258,6 +70646,18 @@
         "suspension"
       ],
       "characters": 24,
+      "reused": null
+    },
+    {
+      "id": "14a60637758cb026afd2fe447f3648a07965072eeefaa9ee57734959bce8ae2b",
+      "text": "inspect",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 7,
       "reused": null
     },
     {
@@ -71402,18 +71802,6 @@
       "reused": null
     },
     {
-      "id": "17977f7ebd86598b556df6791a87429403d299f2a51513877fdce9e960347437",
-      "text": "AppendixAppendix and video sources",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 34,
-      "reused": null
-    },
-    {
       "id": "17a3245d76a2ec0e4f7305c5fb59f0937863d22684cee0c59db2ac7b06e0a6cf",
       "text": "When the crankshaft slows, inertia keeps the alternator rotor turning.",
       "kinds": [
@@ -71865,6 +72253,18 @@
         "body"
       ],
       "characters": 89,
+      "reused": null
+    },
+    {
+      "id": "1898ed910d4be0a02f08022f1668b361190f927eafbe8f449c745df7098d4763",
+      "text": "AUX",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 3,
       "reused": null
     },
     {
@@ -73594,6 +73994,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "cabin"
       ],
       "characters": 4,
@@ -74504,7 +74905,6 @@
         "word"
       ],
       "pages": [
-        "index",
         "appendix"
       ],
       "characters": 7,
@@ -74790,6 +75190,29 @@
       ],
       "characters": 7,
       "reused": null
+    },
+    {
+      "id": "203e8861580a78fca3132c8cf1058351d242f7e93518c2e77c9442f909bd057b",
+      "text": "Drivetrain",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 10,
+      "reused": {
+        "female": {
+          "path": "assets/911-specs/female/e29001ff4913a42be062.mp3",
+          "sha256": "e29001ff4913a42be062928565a10d62c38388f3e2b1911120728540bfeb745d",
+          "bytes": 10080
+        },
+        "male": {
+          "path": "assets/911-specs/male/187d01808d1426497637.mp3",
+          "sha256": "187d01808d1426497637fd2c386697d524199fbdcbe430d1a2d3c55e5f4d479d",
+          "bytes": 10800
+        }
+      }
     },
     {
       "id": "20475dfea3a2deb72bb4bfaa4f1bf1b77ed26925db5a7e8568f54433063ed3e8",
@@ -76040,18 +76463,6 @@
       "reused": null
     },
     {
-      "id": "2332bd8ff38c5979fb8beade1d78499ee5be16d6c3ad183341e53b1cd29885e6",
-      "text": "appendixappendix",
-      "kinds": [
-        "word"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 16,
-      "reused": null
-    },
-    {
       "id": "23387ce2af33e46b0d88ca8cb3b6ac71b7da3a6ee2748d46cffd588b8e1ddf87",
       "text": "Manifolds, seals, and noise control",
       "kinds": [
@@ -76831,6 +77242,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "suspension",
@@ -77143,6 +77555,18 @@
       "pages": [
         "engine",
         "thermal"
+      ],
+      "characters": 9,
+      "reused": null
+    },
+    {
+      "id": "25a291fd208698ebf2e89bdb3a0547cabf04f2e09e32459640636a7f6e3df73e",
+      "text": "390 lb·ft",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
       ],
       "characters": 9,
       "reused": null
@@ -77747,6 +78171,18 @@
       "reused": null
     },
     {
+      "id": "271f615a4ac458191f193af5f5d2c420660acd007aae38c045ae4d42d6f8c1bf",
+      "text": "Steering, brakes and stability",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 30,
+      "reused": null
+    },
+    {
       "id": "2740e59ffb8c5eff0e0f8f3f4f5e6522fda77d9882c878346a751b9b60129cfd",
       "text": "several",
       "kinds": [
@@ -78330,6 +78766,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "electronics",
         "thermal",
@@ -78900,6 +79337,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "thermal"
       ],
       "characters": 12,
@@ -80169,6 +80607,18 @@
       "reused": null
     },
     {
+      "id": "2ccbcd8bb673c5487e45c3554a25d2f7dec474546ad8d34340bfae49959ead9a",
+      "text": "Follow the rack to the front wheels, then see how six-piston front and four-piston rear fixed calipers work with Porsche Stability Management.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 142,
+      "reused": null
+    },
+    {
       "id": "2cd2a4459326d6a145385754887e52595b182ee2022baca9b3d987edd717a9d7",
       "text": "It reports exhaust oxygen content to the engine controller to help correct the air-fuel ratio.",
       "kinds": [
@@ -81139,18 +81589,6 @@
       }
     },
     {
-      "id": "2f3f0e5e291a8d3dc70979f41e254ccfe6737a43c854296319c726e55137d4f8",
-      "text": "Porsche 911An Illustrated Guide to Vehicle Structure and Operation",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 66,
-      "reused": null
-    },
-    {
       "id": "2f47e627c6b9894b2c6bde9a7aed5abf65ecdb80efa8536cc3ae9f4c9a5e0591",
       "text": "excessive",
       "kinds": [
@@ -81538,6 +81976,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -81659,6 +82098,18 @@
         "cabin"
       ],
       "characters": 111,
+      "reused": null
+    },
+    {
+      "id": "30e7e41efab31a8beaa512ea48aa4d99070496095423d4d653137a7f511eb877",
+      "text": "BODY",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 4,
       "reused": null
     },
     {
@@ -82560,6 +83011,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "thermal",
@@ -82623,6 +83075,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "control",
@@ -83186,18 +83639,6 @@
           "bytes": 7680
         }
       }
-    },
-    {
-      "id": "34fbbeb1c2c3d5d8aa488fed150c6a97857f05289ea11fb009e578066b382cc7",
-      "text": "Chapter Contents",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 16,
-      "reused": null
     },
     {
       "id": "3509fd899235fb8b76046da8694049fd16b0e5539a64dce3ae64691cdcf33f4c",
@@ -86560,6 +87001,18 @@
       "reused": null
     },
     {
+      "id": "3e5aa83c945cadd1a22481a63a6711c1ab8b4e252c3860450f674177db0e6d7e",
+      "text": "Two PDK clutches pass torque between gearsets.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 46,
+      "reused": null
+    },
+    {
       "id": "3e64cc41cf8e07b43936d7bc4eaf8bdb8e2abcec1f44c7b915ac0a0c27ebc41a",
       "text": "step",
       "kinds": [
@@ -87640,6 +88093,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "control"
       ],
       "characters": 10,
@@ -88423,6 +88877,18 @@
         "thermal"
       ],
       "characters": 10,
+      "reused": null
+    },
+    {
+      "id": "42c4342ed5fdb35c19683450ce6694a66998c5532d3c9e3a867811e4b6fcfb76",
+      "text": "DRIVE",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 5,
       "reused": null
     },
     {
@@ -90399,6 +90865,18 @@
       "reused": null
     },
     {
+      "id": "47bb6994da873469a89e3e5acfb78e94692e9dfd01eb7fef50fca5183e74cbd2",
+      "text": "The twin-turbo flat-six sits behind the rear axle and the PDK extends forward.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 78,
+      "reused": null
+    },
+    {
       "id": "47bbf3fcf7feeb076b375b559316f694498d83a47272816da5de9e4965c16228",
       "text": "untreated",
       "kinds": [
@@ -90528,6 +91006,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -91230,6 +91709,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "suspension",
         "electronics",
@@ -92682,6 +93162,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "thermal",
         "appendix"
       ],
@@ -93422,6 +93903,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "electronics",
         "appendix"
@@ -94419,6 +94901,18 @@
       "reused": null
     },
     {
+      "id": "52e5417ab0ca41254dfd56754b66d0296c7a231e3d9dd3a946382fbcb6d71a40",
+      "text": "Seven systems and the 911 cabin",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 31,
+      "reused": null
+    },
+    {
       "id": "52ebe25eea377281b2ba178327327b92042f376e50d3b47f628a11deb6557068",
       "text": "freely",
       "kinds": [
@@ -94874,6 +95368,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "thermal",
         "cabin",
@@ -98124,6 +98619,18 @@
       "reused": null
     },
     {
+      "id": "5cfd987da6e30ac07560239d481d730b490b9af156a921cfe07d524856ae377b",
+      "text": "992.1 / SYSTEM GUIDE",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 20,
+      "reused": null
+    },
+    {
       "id": "5d0672eb7b92873798d158985fb261659a3e80ef627b48e82b9467a9bdbbf07b",
       "text": "ABS and PSM intervene based on conditions at the wheels.",
       "kinds": [
@@ -98386,6 +98893,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "thermal",
         "appendix"
@@ -98415,6 +98923,18 @@
         "thermal"
       ],
       "characters": 68,
+      "reused": null
+    },
+    {
+      "id": "5d8b963a5abddfafc33bfb36871b31ed1aecdbf99055aad92cfe9e47c5817fa0",
+      "text": "06 / ELECTRIC",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 13,
       "reused": null
     },
     {
@@ -99218,6 +99738,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -99746,6 +100267,18 @@
       "reused": null
     },
     {
+      "id": "614fae1e934d35de4a5db6e8e00adeb5660f1daf67633d4a55a469ae915ab868",
+      "text": "Engine support and climate",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 26,
+      "reused": null
+    },
+    {
       "id": "616e8cc2cc762815bce92ba8e817da87e92c98b3e3e5c42697caaa76e18c6129",
       "text": "HC",
       "kinds": [
@@ -100223,18 +100756,6 @@
         "body"
       ],
       "characters": 75,
-      "reused": null
-    },
-    {
-      "id": "62a23b21942fca807044594f088f853071655bd84c0c1ae7a2297bde150e0549",
-      "text": "06Electrical and electronic systems",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 35,
       "reused": null
     },
     {
@@ -100762,6 +101283,29 @@
       ],
       "characters": 5,
       "reused": null
+    },
+    {
+      "id": "6462535891cb6a5f883aee685481664dbd6e4964f6d645c0612cb560d7dcdd9a",
+      "text": "Peak torque",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 11,
+      "reused": {
+        "female": {
+          "path": "assets/911-specs/female/56e5798b87da2e0fa422.mp3",
+          "sha256": "56e5798b87da2e0fa422fe8bbcf6e0b4e44f4903a86a2a55ae7f115397f0d3f7",
+          "bytes": 9600
+        },
+        "male": {
+          "path": "assets/911-specs/male/ac060e00b7f0fc55bb4f.mp3",
+          "sha256": "ac060e00b7f0fc55bb4f93508ef8d713423c5f7c4ad78297db7af663a38a3fb3",
+          "bytes": 10320
+        }
+      }
     },
     {
       "id": "64678aec19e72d6b7c2228e6f54e8effbc831f1d1e7b87a0d0347b38f87050a5",
@@ -101922,6 +102466,18 @@
       "reused": null
     },
     {
+      "id": "673a6114a0d3a0519bdb2f9b0391d6e5ef9e97ee154697b7755c00956c9ca865",
+      "text": "The illustrated case is the US rear-drive Carrera S with eight-speed PDK.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 73,
+      "reused": null
+    },
+    {
       "id": "67416231c95036758b122f3a25720c6c81a08768c6d05f0e84884904f0d7b2bf",
       "text": "Starting torque passes through the flywheel to the crankshaft.",
       "kinds": [
@@ -102743,6 +103299,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "electronics",
         "cabin"
       ],
@@ -103638,18 +104195,6 @@
         "thermal"
       ],
       "characters": 5,
-      "reused": null
-    },
-    {
-      "id": "6c296fde55b852788be0818c74fc20be7554d5fede6bbd3d421965755dd3d0c1",
-      "text": "polaris",
-      "kinds": [
-        "word"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 7,
       "reused": null
     },
     {
@@ -104939,6 +105484,18 @@
       "reused": null
     },
     {
+      "id": "6f281157ab246f0e1f35db82165d3448ee1e39077ab0d720fca7dddf014249d6",
+      "text": "explore",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 7,
+      "reused": null
+    },
+    {
       "id": "6f37c08a655722b72c3f05c3ff3cba6cd143705cfe591bb0442430052e1303ed",
       "text": "Observe everyday light-load starts, cruising and deceleration at legal speeds.",
       "kinds": [
@@ -105183,6 +105740,18 @@
         "cabin"
       ],
       "characters": 6,
+      "reused": null
+    },
+    {
+      "id": "6fecf9081bd58fa5a91e8a1d8093dc89d0e2d87992138ca05ec4270060e69c2c",
+      "text": "CONTROL",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 7,
       "reused": null
     },
     {
@@ -105850,6 +106419,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "electronics",
         "cabin"
@@ -105937,6 +106507,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "electronics",
         "cabin"
       ],
@@ -107079,6 +107650,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "control",
         "thermal",
@@ -107153,6 +107725,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "cabin"
       ],
       "characters": 7,
@@ -107343,6 +107916,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -108099,6 +108673,18 @@
       "reused": null
     },
     {
+      "id": "776501c33014845c45ce6f6fa11dc3d44be148651a79b88b1de69f38c589a64b",
+      "text": "Engine internals",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 16,
+      "reused": null
+    },
+    {
       "id": "77656727d4f203a06dd31e44469dc96f3a219aa825f13554a077be8d405de33a",
       "text": "rotating",
       "kinds": [
@@ -108340,6 +108926,18 @@
         "thermal"
       ],
       "characters": 11,
+      "reused": null
+    },
+    {
+      "id": "77e432d81cad02be1c743df7f8d9304e02406b196d638467fa5f823ff43d6f3a",
+      "text": "mixed-material",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 14,
       "reused": null
     },
     {
@@ -109643,6 +110241,18 @@
       "reused": null
     },
     {
+      "id": "7bf17e6cd6c53fe5a287a0164f36e50b0e3cada307eda8bc7acc2c470eab5594",
+      "text": "Suspension and tires",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 20,
+      "reused": null
+    },
+    {
       "id": "7c0ea37f8baaead4a586fb30f525d425904e6ddc07f082141f7b20908a9350a4",
       "text": "alter",
       "kinds": [
@@ -110636,18 +111246,6 @@
         "engine"
       ],
       "characters": 122,
-      "reused": null
-    },
-    {
-      "id": "7f0e95b341ac75f885ae98fd481eb8dcb817c65744a80d2f0ce2ce6c2881ebb0",
-      "text": "03Drivetrain",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 12,
       "reused": null
     },
     {
@@ -111782,6 +112380,18 @@
         "transmission"
       ],
       "characters": 78,
+      "reused": null
+    },
+    {
+      "id": "8215b59ccb28808a61c93b60793f7777e5ffcf38a84f43a7386a0c74f5d4280f",
+      "text": "ENGINE",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 6,
       "reused": null
     },
     {
@@ -113170,6 +113780,7 @@
         "sentence"
       ],
       "pages": [
+        "index",
         "cabin"
       ],
       "characters": 22,
@@ -113438,6 +114049,18 @@
       "reused": null
     },
     {
+      "id": "865899f549da1f2c87d5dff5199c3dde099f78e8fad7b6842d6cdb06915c3de0",
+      "text": "2,450 mm",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 8,
+      "reused": null
+    },
+    {
       "id": "865bbcf9cc7c758b64ba450e408ceaff2f030572d129b9c92521527a259205ca",
       "text": "phases",
       "kinds": [
@@ -113447,6 +114070,18 @@
         "appendix"
       ],
       "characters": 6,
+      "reused": null
+    },
+    {
+      "id": "865e00469ca53ed369ee10f7763c4868c9def359d2b9fd1315a9c57d78c0b086",
+      "text": "GUIDE",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 5,
       "reused": null
     },
     {
@@ -114207,6 +114842,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -114826,6 +115462,18 @@
       }
     },
     {
+      "id": "8a6853af29fddd76460ae2322a43fe161bbc12cb07a738a4a43a09b46b760e4f",
+      "text": "Porsche 911",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 11,
+      "reused": null
+    },
+    {
       "id": "8a78e7097e057a54a93f8eaca6f0ea30b745f22c3619d777bed84853192a0a05",
       "text": "CARinfo3D P02 04:49",
       "kinds": [
@@ -115146,6 +115794,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "suspension",
@@ -115864,6 +116513,18 @@
       "reused": null
     },
     {
+      "id": "8d0a5424abf2c57861cce6be3c06aa6327c0cadff67fa8e2fd99b7400ca0c6aa",
+      "text": "03 / DRIVE",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 10,
+      "reused": null
+    },
+    {
       "id": "8d0c7ac992af2f4913b47d425af0fe08dca35d157cbf27e40c203589b983d1fd",
       "text": "fork",
       "kinds": [
@@ -116237,6 +116898,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "electronics"
       ],
@@ -116318,6 +116980,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "control",
         "appendix"
       ],
@@ -117076,6 +117739,29 @@
       "reused": null
     },
     {
+      "id": "909f76e932414b327ed257f4fb58b9654762021b9be7737870a1cc0a28327a14",
+      "text": "Peak power",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 10,
+      "reused": {
+        "female": {
+          "path": "assets/911-specs/female/986899305c991df7fc53.mp3",
+          "sha256": "986899305c991df7fc53ab0d0f0de6dae4b74bcca57c08b97685da7f57a41a31",
+          "bytes": 9600
+        },
+        "male": {
+          "path": "assets/911-specs/male/7558dc819e441c8ad523.mp3",
+          "sha256": "7558dc819e441c8ad523daf345eda9bc26005a3f97a858077b40ed0a0f286ca6",
+          "bytes": 10560
+        }
+      }
+    },
+    {
       "id": "909fdbd6c258d574979c99b073d0edf0b8da5e2da40e52c4eda75e324ecf2a55",
       "text": "Sensing methods, protection ranges, and reversal strategies vary by vehicle.",
       "kinds": [
@@ -117097,18 +117783,6 @@
         "transmission"
       ],
       "characters": 78,
-      "reused": null
-    },
-    {
-      "id": "90ad1da2ff81ba3ae41c96acaae82bdcb01f68f39a7902974ff61af722795b66",
-      "text": "An illustrated look at the 911's seven systems, from body and powertrain to cockpit.",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 84,
       "reused": null
     },
     {
@@ -118501,6 +119175,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "thermal",
@@ -119642,6 +120317,18 @@
       "reused": null
     },
     {
+      "id": "96308737519954b459008b9279f27f7351e76139e710c1f93e9c84a911cd1f41",
+      "text": "Find the intercoolers above the engine, then follow the coolant pipes to the front radiators.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 93,
+      "reused": null
+    },
+    {
       "id": "963a76dc3ea273393f719cead9f33aa64f584f6a75f3dea2820228fa0a8f7198",
       "text": "playback",
       "kinds": [
@@ -119733,6 +120420,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "appendix"
       ],
@@ -120009,6 +120697,18 @@
         "thermal"
       ],
       "characters": 3,
+      "reused": null
+    },
+    {
+      "id": "973f0d8234b7f5b5336aab428e2ba38178b93a71b3768dedb8cb932e07902592",
+      "text": "The active spoiler manages airflow.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 35,
       "reused": null
     },
     {
@@ -120663,6 +121363,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "cabin"
       ],
@@ -120785,6 +121486,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "transmission",
         "suspension",
@@ -121480,6 +122182,29 @@
       ],
       "characters": 42,
       "reused": null
+    },
+    {
+      "id": "9b202ecbc6d45c6d8901d989a918878397a3eb9d00e8f48022fc051b19d21a1d",
+      "text": "US",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 2,
+      "reused": {
+        "female": {
+          "path": "assets/911-specs/female/c0b1e2ecd8d3740a6925.mp3",
+          "sha256": "c0b1e2ecd8d3740a69259857b57ddfcaf74934b6468489112dcc96e08ab47fba",
+          "bytes": 7680
+        },
+        "male": {
+          "path": "assets/911-specs/male/e29a0e0039d6ec8caf35.mp3",
+          "sha256": "e29a0e0039d6ec8caf35acbb57064dee2c12be65d11011f3de0970ba2a002307",
+          "bytes": 8160
+        }
+      }
     },
     {
       "id": "9b2479a856f23c4e9a92fc9399be79e4c743c657a9821246ab1de6e45eb994cf",
@@ -122310,6 +123035,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -122417,6 +123143,18 @@
         "body"
       ],
       "characters": 11,
+      "reused": null
+    },
+    {
+      "id": "9dbd5389182adeaa6b55a0c7007c4ee1230b1e1194a5146cc24511f2e7927f56",
+      "text": "MacPherson struts lead and a multi-link axle follows.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 53,
       "reused": null
     },
     {
@@ -122761,6 +123499,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "thermal"
       ],
       "characters": 4,
@@ -123125,6 +123864,18 @@
       "reused": null
     },
     {
+      "id": "9fc3bcccc9a3a2b2f1827fbae97a4c059c6c9a7a992d4dfd2179fe340cede339",
+      "text": "Options and other variants are identified separately.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 53,
+      "reused": null
+    },
+    {
       "id": "9fe430e5274621be518924ed90d2355f39eeb1d4d98fb00ea0022f3a26ba5595",
       "text": "air",
       "kinds": [
@@ -123256,6 +124007,18 @@
         "cabin"
       ],
       "characters": 6,
+      "reused": null
+    },
+    {
+      "id": "a05744e1bf9b659d8b0cc85d468e0f318f96926495d73cb73f65ee79e86522ee",
+      "text": "accommodation",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 13,
       "reused": null
     },
     {
@@ -124616,6 +125379,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -124875,6 +125639,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "appendix"
       ],
       "characters": 10,
@@ -124927,6 +125692,18 @@
         "cabin"
       ],
       "characters": 6,
+      "reused": null
+    },
+    {
+      "id": "a49e560b9a9a87943039d952509d8db5304a8fd7b9d4044b89286e0ca5b41105",
+      "text": "Electrical and electronic systems",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 33,
       "reused": null
     },
     {
@@ -125100,18 +125877,6 @@
         "appendix"
       ],
       "characters": 7,
-      "reused": null
-    },
-    {
-      "id": "a4de4e41a65c3e53dff4fa5b303fb16a9dfe19161d2529263c26295760a1218a",
-      "text": "01Body and load-bearing structure",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 33,
       "reused": null
     },
     {
@@ -126241,6 +127006,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "suspension",
         "electronics"
       ],
@@ -128594,6 +129360,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "transmission",
         "suspension",
@@ -129208,6 +129975,18 @@
         "engine"
       ],
       "characters": 38,
+      "reused": null
+    },
+    {
+      "id": "af8021eaebe14f5bf12bc73ba7bf8e7a521985e5c31f113ae08a92d6897b0733",
+      "text": "04 / CHASSIS",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 12,
       "reused": null
     },
     {
@@ -130043,6 +130822,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "control",
         "electronics",
@@ -131417,6 +132197,18 @@
         "electronics"
       ],
       "characters": 80,
+      "reused": null
+    },
+    {
+      "id": "b4fc6cd67283970cfe9a467adabaa6cfbc1ca13e92f1c22faf47d33c8b311a4b",
+      "text": "05 / CONTROL",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 12,
       "reused": null
     },
     {
@@ -133021,6 +133813,18 @@
       "reused": null
     },
     {
+      "id": "b982366040d809e5f1381873469c40448fd1b5457e44bfc11ef312fbde938c22",
+      "text": "Camshafts time intake and exhaust.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 34,
+      "reused": null
+    },
+    {
       "id": "b982a09b35429d8f87552f1af0a512034e382562cbc792529ed12fd0096e4bef",
       "text": "oxygen",
       "kinds": [
@@ -133924,6 +134728,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "suspension"
       ],
       "characters": 10,
@@ -134015,12 +134820,25 @@
       "reused": null
     },
     {
+      "id": "bbfa4ceafe24028c5fd995a6b589c0336f636acf384eb4b33ee23e233bd49412",
+      "text": "CABIN",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 5,
+      "reused": null
+    },
+    {
       "id": "bbfcd4160a1e8674dac62292ae48be4785262ad7078f9ec11b74a254ce70fa06",
       "text": "case",
       "kinds": [
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "appendix"
       ],
@@ -134305,6 +135123,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "thermal",
         "cabin",
@@ -134758,18 +135577,6 @@
       "reused": null
     },
     {
-      "id": "bdc8bbbcfd755921e442d6e5f15f6d20916d9192800d0be2f8fc0752c7c5fdb0",
-      "text": "CabinCabin and everyday use",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 27,
-      "reused": null
-    },
-    {
       "id": "bdcc26f7ac3e414820aad153a07543d1f3b8ca5b2e63b2c3b05dd78d08bc5779",
       "text": "1.4 Air Intakes, Cooling, and Underbody Airflow Chapter overview Contents",
       "kinds": [
@@ -135169,6 +135976,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "appendix"
       ],
@@ -136271,6 +137079,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -136613,6 +137422,18 @@
         "transmission"
       ],
       "characters": 10,
+      "reused": null
+    },
+    {
+      "id": "c22b833686e2842f67276a4234f7f344b2fe933de1b31478a69391e72f864a90",
+      "text": "Drive goes to the rear wheels.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 30,
       "reused": null
     },
     {
@@ -138294,6 +139115,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "thermal",
@@ -139085,6 +139907,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "transmission",
         "electronics",
@@ -139949,6 +140772,18 @@
       }
     },
     {
+      "id": "caa531b8a2f0e1d12edbfd7e4a725d4b23782028af116428b6a088fa33c0f746",
+      "text": "02 / ENGINE",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 11,
+      "reused": null
+    },
+    {
       "id": "caa79af4db67695cce51988cda2f98423bb7420fbaee8968cd4aca151f55d3a2",
       "text": "duration",
       "kinds": [
@@ -140554,18 +141389,6 @@
           "bytes": 6960
         }
       }
-    },
-    {
-      "id": "cc59a792a1927ea9dc57752ccd1e9f9709e67e1d883c4525aa786aa9db1f0d48",
-      "text": "02Engine internals",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 18,
-      "reused": null
     },
     {
       "id": "cc6d57d5bbd7f77553ede4e1a448fdd542349f7dd39d152af6bb244ab96f9ff1",
@@ -141739,6 +142562,18 @@
       "reused": null
     },
     {
+      "id": "cf6304aa10cf09f8f729ca2dedd3503b07f5e67e54560d4c8cbf30b67d75b23d",
+      "text": "A mixed-material unibody carries luggage and heat exchangers up front and the powertrain at the rear.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 101,
+      "reused": null
+    },
+    {
       "id": "cf6d3aa748d99abdd79fc59dedea37c706443eaea8af4732770bb0bcbb3e9c68",
       "text": "5.3 Brake torque and rotor cooling",
       "kinds": [
@@ -142763,6 +143598,18 @@
       "reused": null
     },
     {
+      "id": "d1d4eeb6c50b5fdb8ff5879a0507244006210e9964021adbe3ecfb575e7de157",
+      "text": "Trace low-voltage power to the starter, then follow the harness to sensors, the engine controller and lighting modules.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 119,
+      "reused": null
+    },
+    {
       "id": "d1d6c239f56c2896c4153ccf0a05617d713471bf3b7a88c8990f9d773c81175d",
       "text": "atomizes",
       "kinds": [
@@ -143472,6 +144319,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "appendix"
       ],
@@ -143967,6 +144815,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -144168,6 +145017,18 @@
       "reused": null
     },
     {
+      "id": "d621c1a7169f2ca51bc8674da52e9572178a66a1dde88da24da78fe4951703f9",
+      "text": "SYSTEM",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 6,
+      "reused": null
+    },
+    {
       "id": "d627a4f833e9a2e03c8dbb637187ad55e3b919a33f8f2ebe0f7392263a416dd7",
       "text": "fully",
       "kinds": [
@@ -144350,6 +145211,18 @@
         "engine"
       ],
       "characters": 85,
+      "reused": null
+    },
+    {
+      "id": "d6982e43309e31aff1f3acbacf67d7b69c88e02ca7f9944e05663f8d2a205d53",
+      "text": "Explore the central tachometer, side displays and PCM, then inspect the paddles, seats, rear accommodation and luggage space.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 125,
       "reused": null
     },
     {
@@ -144682,6 +145555,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "transmission",
         "suspension",
@@ -145337,6 +146211,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "engine",
         "transmission",
@@ -146121,6 +146996,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission"
       ],
       "characters": 8,
@@ -146860,6 +147736,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "suspension",
         "cabin"
@@ -148674,6 +149551,18 @@
       "reused": null
     },
     {
+      "id": "e0e27164814bc168a78fa204b2d1d6ac5470646af42a3912e04399cc00589998",
+      "text": "08 / CABIN",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 10,
+      "reused": null
+    },
+    {
       "id": "e0e97159da04cbb1cca5b1e5b0bc9e8fcf918ad078b7d180f7eecf8c2f31e57b",
       "text": "Trace inward from the tire's contact patch to the hub, then follow the carrier, strut and links to the subframe and body mounts.",
       "kinds": [
@@ -148910,6 +149799,18 @@
       "reused": null
     },
     {
+      "id": "e152527219e686a1487c3a3f098223a661be2f455fea07fd6935f652913a3a35",
+      "text": "gearsets",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 8,
+      "reused": null
+    },
+    {
       "id": "e1565c6e8ae490ac657b2c719b22c7f0a938e9b618ff74f9eba99cb9c17c390e",
       "text": "P22 How the accelerator pedal works",
       "kinds": [
@@ -148919,6 +149820,18 @@
         "appendix"
       ],
       "characters": 35,
+      "reused": null
+    },
+    {
+      "id": "e1608e7ee66f95be1518c61feee14e780bf2097f0ef0e1d9bf549eccda33365e",
+      "text": "01 / BODY",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 9,
       "reused": null
     },
     {
@@ -149024,6 +149937,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "thermal"
       ],
       "characters": 5,
@@ -149290,18 +150204,6 @@
         "appendix"
       ],
       "characters": 7,
-      "reused": null
-    },
-    {
-      "id": "e23ec248b5e669603977fda12581b46070e0e029004ec88f4474d430a1990e04",
-      "text": "cabincabin",
-      "kinds": [
-        "word"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 10,
       "reused": null
     },
     {
@@ -149653,6 +150555,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "electronics"
       ],
       "characters": 4,
@@ -150531,6 +151434,18 @@
           "bytes": 7200
         }
       }
+    },
+    {
+      "id": "e600e41b8316e191c440a039db78b5ef03fd65eb4ffb39788ee1a22f21c362f9",
+      "text": "ELECTRIC",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 8,
+      "reused": null
     },
     {
       "id": "e60854b862f4123fe502f4b07423a0bbf2c86955103680db4710a293cd2e736b",
@@ -151591,6 +152506,18 @@
       "reused": null
     },
     {
+      "id": "e870792ffbfe9c73666e92bac9647517d93e4d60b01f40488df67c1785125660",
+      "text": "The front lid opens over luggage space.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 39,
+      "reused": null
+    },
+    {
       "id": "e871ad8de4eb5afec5d42912a6054e414814f7c05639de5bf13da280b9f93940",
       "text": "Differences in wheel diameter or abnormal inputs can affect wheel-to-wheel comparisons.",
       "kinds": [
@@ -151674,6 +152601,18 @@
         "thermal"
       ],
       "characters": 7,
+      "reused": null
+    },
+    {
+      "id": "e8a857d844cc9d221cbd4897c530a363ae89498f7f7407b57026b4c036555062",
+      "text": "The 20-inch front and 21-inch rear wheels carry different tire widths.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 70,
       "reused": null
     },
     {
@@ -152006,18 +152945,6 @@
       "reused": null
     },
     {
-      "id": "e95a7aa169dd3f5d69ddad57ba1a07a8dde10ffd73eb38f0a9650096bf0cbc23",
-      "text": "07Engine support systems and cabin HVAC",
-      "kinds": [
-        "sentence"
-      ],
-      "pages": [
-        "index"
-      ],
-      "characters": 39,
-      "reused": null
-    },
-    {
       "id": "e965a68bdbfd6558207c4dab1cf163598446a63ecf72caa79d52749cc1700433",
       "text": "preserves",
       "kinds": [
@@ -152060,6 +152987,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "transmission",
         "suspension",
         "appendix"
@@ -152313,7 +153241,6 @@
         "word"
       ],
       "pages": [
-        "index",
         "body",
         "engine",
         "transmission",
@@ -153349,6 +154276,18 @@
       "reused": null
     },
     {
+      "id": "ecd4fc763e9e276926fb65e70aed687877d807a439117215fc0ed033480ff080",
+      "text": "rear-drive",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 10,
+      "reused": null
+    },
+    {
       "id": "ecdd6f9a1a622edcde8a64fd503f3cec405795976c2d072acff478721077c92f",
       "text": "Heating, Cooling, Ventilation, and Ride Comfort",
       "kinds": [
@@ -153379,6 +154318,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "control"
       ],
       "characters": 11,
@@ -153986,6 +154926,18 @@
         "body"
       ],
       "characters": 10,
+      "reused": null
+    },
+    {
+      "id": "ee510d1a07ac7e6491ea191cd1918ea553ed2a358c8a0a04c1b90bd89222c314",
+      "text": "workshop",
+      "kinds": [
+        "word"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 8,
       "reused": null
     },
     {
@@ -154877,6 +155829,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "thermal",
         "appendix"
@@ -156321,6 +157274,18 @@
       }
     },
     {
+      "id": "f5766f6304e637ba978ab6df463634f49075725adce3d2175f94fff3e28f1882",
+      "text": "The workshop illustrates location and motion.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 45,
+      "reused": null
+    },
+    {
       "id": "f57a92d2eb7bc6c05d2d29d9b9d9ef9a27ea5292bdc8a9bc3051a2de1c46dd00",
       "text": "separated",
       "kinds": [
@@ -156392,6 +157357,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "electronics",
         "cabin"
       ],
@@ -157289,6 +158255,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "engine",
         "suspension",
         "cabin"
@@ -157884,6 +158851,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "electronics",
         "cabin"
       ],
@@ -158509,6 +159477,18 @@
       "reused": null
     },
     {
+      "id": "fbb9848b18ae3d3018379442b5b05a560c5c3304eb7086dfd30db1ed227a8f6f",
+      "text": "Each turbine drives a compressor at the rear.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 45,
+      "reused": null
+    },
+    {
       "id": "fbc115738b0cfe336f77289cf9c047a5557d36524a47c50a2cd80f7293e25794",
       "text": "salvaged",
       "kinds": [
@@ -158539,6 +159519,7 @@
         "word"
       ],
       "pages": [
+        "index",
         "body",
         "electronics"
       ],
@@ -158569,6 +159550,18 @@
         "appendix"
       ],
       "characters": 2,
+      "reused": null
+    },
+    {
+      "id": "fbf1a6d71235f57fc95d67ff3e110d81a8828ab471620d1b2b228d842552f42d",
+      "text": "The final drive, rear differential and half-shafts feed the rear wheels.",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
+      ],
+      "characters": 72,
       "reused": null
     },
     {
@@ -159281,6 +160274,18 @@
       ],
       "pages": [
         "appendix"
+      ],
+      "characters": 8,
+      "reused": null
+    },
+    {
+      "id": "fd8de527800c153459404668cc51793738fa9da3cfb778ab46e22a87e7bf21b8",
+      "text": "07 / AUX",
+      "kinds": [
+        "sentence"
+      ],
+      "pages": [
+        "index"
       ],
       "characters": 8,
       "reused": null
@@ -160150,8 +161155,8 @@
   ],
   "audit": {
     "index.html": {
-      "visibleTextNodes": 124,
-      "coveredTextNodes": 124,
+      "visibleTextNodes": 134,
+      "coveredTextNodes": 134,
       "uncovered": [],
       "skipped": []
     },
@@ -160212,17 +161217,17 @@
   },
   "summary": {
     "pages": 10,
-    "blocks": 2833,
-    "uniqueClips": 7071,
-    "uniqueSentences": 3504,
-    "uniqueWords": 3604,
-    "reusedClips": 643,
-    "reusedFilesDecoded": 1250,
-    "newFiles": 12856,
-    "newCharacters": 519220,
+    "blocks": 2854,
+    "uniqueClips": 7114,
+    "uniqueSentences": 3532,
+    "uniqueWords": 3619,
+    "reusedClips": 647,
+    "reusedFilesDecoded": 1256,
+    "newFiles": 12934,
+    "newCharacters": 521730,
     "estimatedUsd": {
-      "hd": 51.922,
-      "turbo": 31.1532
+      "hd": 52.173,
+      "turbo": 31.3038
     },
     "consoleErrors": 0,
     "sourceUnchanged": true

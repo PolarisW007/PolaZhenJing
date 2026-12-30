@@ -15,6 +15,8 @@ on:
       - 'index.html'
       - 'assets/**'
       - 'AutoIndustry/**'
+      - 'Porsche911/**'
+      - 'BMWM5/**'
       - 'Gemfile'
   workflow_dispatch:
 

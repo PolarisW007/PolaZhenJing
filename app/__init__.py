@@ -427,10 +427,11 @@ def create_app(test_config=None):
     def serve_assets(filename):
         return send_from_directory(assets_dir, filename)
 
-    @app.get('/AutoIndustry/', defaults={'filename': 'index.html'})
-    @app.get('/AutoIndustry/<path:filename>')
-    def auto_industry(filename):
-        return send_from_directory(os.path.join(PROJECT_ROOT, 'AutoIndustry'), filename)
+    # Mirror the three static reading areas when running the application locally.
+    @app.get('/<any(AutoIndustry,Porsche911,BMWM5):area>/', defaults={'filename': 'index.html'})
+    @app.get('/<any(AutoIndustry,Porsche911,BMWM5):area>/<path:filename>')
+    def auto_industry(area, filename):
+        return send_from_directory(os.path.join(PROJECT_ROOT, area), filename)
 
     @app.route('/')
     @app.route('/admin/')

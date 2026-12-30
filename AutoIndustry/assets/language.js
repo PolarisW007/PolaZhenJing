@@ -21,6 +21,9 @@
     '保时捷 2020 Carrera S 与 4S 技术规格': 'Porsche 2020 Carrera S and 4S specifications',
     '保时捷 911 整车构造与原理图解': 'Porsche 911: An Illustrated Guide to Vehicle Systems',
     '保时捷 992.1 动力系统': 'Porsche 992.1 powertrain',
+    '页面导航': 'Page navigation',
+    '互动工坊工具栏': 'Workshop controls',
+    '图解与章节': 'Guide and chapters',
     '全书目录': 'Book contents',
     '全书章节': 'Book chapters',
     '关闭大图': 'Close image preview',
@@ -133,16 +136,16 @@
     for (const name of attributes) {
       if (name === 'content' && !element.matches('meta[name="description"]')) continue;
       const zh = element.getAttribute(name);
-      const en = zh && translate(zh);
+      const en = zh && ((name === 'alt' && element.dataset.altEn) || translate(zh));
       if (en && han.test(zh)) attributeItems.push({ element, name, zh, en });
     }
   }
   const originalTitle = document.title;
-  const englishTitle = translate(originalTitle) || originalTitle;
+  const englishTitle = window.atlasEnglishTitle || translate(originalTitle) || originalTitle;
   const currentUrl = new URL(location.href);
   const pageLinks = [...document.querySelectorAll('a[href]')].flatMap((link) => {
     const href = link.getAttribute('href');
-    return !link.hasAttribute('download') && /^(?:\.\/)?[\w-]+\.html(?:[?#]|$)/.test(href)
+    return !link.hasAttribute('download') && /^(?:\.\/|\.\.\/[\w-]+\/)?[\w-]+\.html(?:[?#]|$)/.test(href)
       ? [{ link, href }] : [];
   });
   let shareMode = currentUrl.protocol === 'file:' || currentUrl.searchParams.has('lang');

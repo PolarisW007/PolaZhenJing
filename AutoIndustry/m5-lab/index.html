@@ -2,41 +2,10 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f3f6fb">
-  <meta name="description" content="在 BMW M5 F90 的三维模型上拆解 4.4 升 V8、八速变速箱和 M xDrive，通过 18 段互动演示理解整车。">
-  <title>拆开 M5 · BMW F90 互动工坊 | 熾駒 Polaris</title>
-  <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./theme.css">
-  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宝马 M5 · PolaZhenjing</title>
+  <script>location.replace('../../BMWM5/m5-lab/index.html' + location.search + location.hash)</script>
+  <noscript><meta http-equiv="refresh" content="0;url=../../BMWM5/m5-lab/index.html"></noscript>
 </head>
-<body>
-  <header id="head"></header>
-  <main>
-    <aside id="rail"></aside>
-    <aside id="paintPanel" aria-label="车漆颜色" hidden></aside>
-    <section id="desk" aria-label="三维互动区">
-      <div id="space">
-        <div id="webgl"></div><div class="labels"></div><span class="hover" hidden></span>
-        <div id="weather"></div><div id="context"></div><div id="banner"></div>
-        <div id="modes"></div><div id="tools"></div><div id="bottom"></div>
-        <div id="extra" hidden></div>
-        <div id="load" role="status">
-          <img src="./start.webp" alt="" fetchpriority="high" width="1000" height="518">
-          <span>正在准备 BMW M5…</span>
-          <progress max="100" aria-label="模型加载进度"></progress>
-          <small class="loadNote">F90　/　4.4 L V8　/　M xDrive</small>
-        </div>
-      </div>
-      <div id="dock"></div>
-    </section>
-    <aside id="panel" hidden></aside>
-  </main>
-  <div id="dim" hidden></div>
-  <dialog id="modal"></dialog>
-  <div id="toast" role="status" hidden></div>
-  <noscript>请启用 JavaScript 和 WebGL 以查看三维模型。</noscript>
-  <script src="./launch.js"></script>
-</body>
+<body><a href="../../BMWM5/m5-lab/index.html">宝马 M5 ↗</a></body>
 </html>

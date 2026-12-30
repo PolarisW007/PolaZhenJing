@@ -1,24 +1,34 @@
 {
   "status": "preparation_complete_delivery_blocked",
   "inventory": "inventory.json",
-  "inventory_sha256": "6941277712a327a23a72aab7dc34fd55345e4d9d8cbd9925e073aa7bb0afa539",
+  "inventory_sha256": "92fe70b2a34ab92e1b267560f7f8ee89d0a445e010ed24c11aefcefa4d039fbc",
   "scope": "10 illustrated pages; existing 911 manual retained",
   "browser_collection_runs": 2,
   "inventory_reproducibility": "identical bytes",
-  "english_blocks": 2833,
-  "unique_sentences": 3504,
-  "unique_words": 3604,
-  "unique_clips": 7071,
-  "reusable_content_entries": 643,
-  "unique_existing_audio_files_decoded": 1250,
+  "english_blocks": 2854,
+  "unique_sentences": 3532,
+  "unique_words": 3619,
+  "unique_clips": 7114,
+  "reusable_content_entries": 647,
+  "unique_existing_audio_files_decoded": 1256,
   "existing_audio_decode_failures": 0,
-  "new_audio_files_required": 12856,
-  "new_input_characters_dual_voice": 519220,
+  "new_audio_files_required": 12934,
+  "new_input_characters_dual_voice": 521730,
   "model_estimates_usd": {
-    "speech-2.8-hd": { "estimate": "51.922", "conservative_reservation": "65.4374" },
-    "speech-2.8-turbo": { "estimate": "31.1532", "conservative_reservation": "39.26244" }
+    "speech-2.8-hd": {
+      "estimate": "52.173",
+      "conservative_reservation": "65.756"
+    },
+    "speech-2.8-turbo": {
+      "estimate": "31.3038",
+      "conservative_reservation": "39.4536"
+    }
   },
-  "generator_tests": { "passed": 18, "failed": 0, "evidence": "test-results.json" },
+  "generator_tests": {
+    "passed": 18,
+    "failed": 0,
+    "evidence": "test-results.json"
+  },
   "browser_console_errors": 0,
   "site_source_unchanged": true,
   "real_minimax_requests": 0,

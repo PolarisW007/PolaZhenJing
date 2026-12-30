@@ -18,7 +18,8 @@ from zipfile import ZipFile
 from PIL import Image, features
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = ROOT / "AutoIndustry"
+SITE = ROOT / "Porsche911"
+MEDIA = ROOT / "AutoIndustry" / "assets" / "media"
 NS = {
     "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
     "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
@@ -148,7 +149,7 @@ class Book:
         target = posixpath.normpath(posixpath.join("word", self.targets[key]))
         data = self.archive.read(target)
         name = "cover.webp" if cover else f"{hashlib.sha256(data).hexdigest()[:16]}.webp"
-        path = SITE / "assets" / "media" / name
+        path = MEDIA / name
         with Image.open(io.BytesIO(data)) as raw:
             raw.load()
             if cover:
@@ -398,7 +399,7 @@ def main():
     args = parser.parse_args()
     if not features.check("webp"):
         parser.error("Pillow must support WebP encoding")
-    (SITE / "assets" / "media").mkdir(parents=True, exist_ok=True)
+    (MEDIA).mkdir(parents=True, exist_ok=True)
     with ZipFile(args.docx) as archive:
         book = Book(archive)
         cover = book.save_image(images(book.cover)[0], cover=True)
@@ -408,6 +409,8 @@ def main():
     expected = set(range(1, 372))
     if book.figure_numbers != expected:
         raise SystemExit(f"Figure mismatch, missing: {sorted(expected - book.figure_numbers)}")
+    from build_vehicle_atlas import porsche
+    porsche()
     print(f"{len(CHAPTERS)} pages, {len(book.figure_numbers)} numbered figures, {len(book.image_files)} image references")
 
 

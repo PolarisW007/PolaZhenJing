@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="分别追踪跨缸列排气、间接式增压空气冷却、机油和空调制冷剂。看清车头各换热器服务的对象。">
+  <title>BMW M5 F90 · 发动机辅助系统与座舱暖通 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Engine support and climate · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html" aria-current="page"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#turbos"><span data-ai-lang="zh" lang="zh-CN">废气和新鲜空气怎样隔开</span><span data-ai-lang="en" lang="en">Two gas paths, one shaft</span></a></li><li><a href="#charge"><span data-ai-lang="zh" lang="zh-CN">压缩后为什么还要中冷</span><span data-ai-lang="en" lang="en">Why cool air after compression?</span></a></li><li><a href="#coolant"><span data-ai-lang="zh" lang="zh-CN">同一个车头，几种换热任务</span><span data-ai-lang="en" lang="en">Several heat exchangers at the nose</span></a></li><li><a href="#exhaust"><span data-ai-lang="zh" lang="zh-CN">废气出涡轮以后去了哪里</span><span data-ai-lang="en" lang="en">Where the exhaust goes next</span></a></li><li><a href="#hvac"><span data-ai-lang="zh" lang="zh-CN">空调如何把座舱的热量送出去</span><span data-ai-lang="en" lang="en">Removing heat from the cabin</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 07</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">涡轮怎样让发动机吸入更多空气？</span><span data-ai-lang="en" lang="en">How does turbocharging increase cylinder air mass?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">排气脉冲 → 涡轮与共轴压气机 → 增压空气冷却器 → 气缸</span><span data-ai-lang="en" lang="en">Exhaust pulses → turbine and shared compressor shaft → charge cooler → cylinders</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">双涡管增压器</span><span data-ai-lang="en" lang="en">Twin-scroll turbochargers</span></dt><dd>2 × TwinScroll</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">最高喷射压力</span><span data-ai-lang="en" lang="en">Maximum injection pressure</span></dt><dd>350 bar</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">冷却系统含暖风</span><span data-ai-lang="en" lang="en">Cooling system incl. heater</span></dt><dd>16.0 L</dd></div></dl>
+        <a class="text-cta" href="index.html?system=aux#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="turbos"><span class="sec-no">07.01</span> <span data-ai-lang="zh" lang="zh-CN">废气和新鲜空气怎样隔开</span><span data-ai-lang="en" lang="en">Two gas paths, one shaft</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">排气门开启，高温废气经跨缸列歧管进入两台双涡管增压器。每台增压器的两条涡管把排气脉冲分组送到涡轮。废气膨胀推动涡轮，涡轮通过同一根轴带动另一端的压气机。压气机吸入经过滤清器的新鲜空气并提高压力。废气离开涡轮后进入排气管，两股气体各走自己的通道。</span><span data-ai-lang="en" lang="en">Cross-bank manifolds route exhaust pulses into two twin-scroll turbos. Each turbine housing separates pulses into two inlet passages. Expanding gas spins a turbine and its shaft drives a compressor. The compressor raises the pressure of filtered fresh air. Spent gas continues down the exhaust through a separate path.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-boost.webp" data-zoom>
+        <img src="media/m-lesson-boost.webp" width="1010" height="652" alt="橙色侧接收排气能量，蓝色侧压缩新鲜空气。切到单台视图可见连接两端的轴。" data-alt-en="The hot side receives exhaust energy and the cool side compresses fresh air. Isolate a turbo to see the shaft." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">橙色侧接收排气能量，蓝色侧压缩新鲜空气。切到单台视图可见连接两端的轴。</span><span data-ai-lang="en" lang="en">The hot side receives exhaust energy and the cool side compresses fresh air. Isolate a turbo to see the shaft.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="charge"><span class="sec-no">07.02</span> <span data-ai-lang="zh" lang="zh-CN">压缩后为什么还要中冷</span><span data-ai-lang="en" lang="en">Why cool air after compression?</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">压气机提高压力，也让空气变热。相同压力下，冷却后的空气密度更高。F90 采用间接式中冷，压缩空气先把热传给独立低温回路里的冷却液，冷却液再到车头换热。每次进气能装入更多氧气，控制器才可以在限制范围内配入更多燃油，燃烧后推动活塞的力随之增加。</span><span data-ai-lang="en" lang="en">Compression heats the charge. At a given pressure, cooling raises density. The F90 uses indirect cooling. Charge air gives heat to a separate low-temperature coolant circuit, which rejects it at the front. More oxygen per intake event allows more fuel within control limits, increasing combustion work.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287043.jpg" data-zoom>
+        <img src="media/P90287043.jpg" width="800" height="533" alt="机舱两侧的进气路径通向增压与中冷系统。增压压力由控制器按负荷调节。" data-alt-en="Side intake paths feed the charge system. Boost is controlled according to engine load." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">机舱两侧的进气路径通向增压与中冷系统。增压压力由控制器按负荷调节。</span><span data-ai-lang="en" lang="en">Side intake paths feed the charge system. Boost is controlled according to engine load.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/0a6293eb-df28-4f30-8461-46ae5962cdfc/P90287043_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287043 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="coolant"><span class="sec-no">07.03</span> <span data-ai-lang="zh" lang="zh-CN">同一个车头，几种换热任务</span><span data-ai-lang="en" lang="en">Several heat exchangers at the nose</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">发动机冷却液带走缸体和缸盖的热量，节温器控制流向散热器的比例，低车速时风扇补充气流。增压空气的低温回路、机油冷却器和变速箱油冷却器分别服务不同对象。液体在各自通道内流动，只通过换热表面传递热量。</span><span data-ai-lang="en" lang="en">Coolant collects heat from the block and heads. The thermostat regulates flow through the radiator and fans add airflow at low speed. The charge-cooling circuit and the engine and transmission oil coolers have different jobs. Heat crosses exchanger walls while fluids remain separate.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-heat.webp" data-zoom>
+        <img src="media/m-lesson-heat.webp" width="1010" height="652" alt="观察冷却回路的去程和回程。制冷剂不会流入发动机水套。" data-alt-en="Follow the supply and return branches. Cabin refrigerant stays out of the engine jacket." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">观察冷却回路的去程和回程。制冷剂不会流入发动机水套。</span><span data-ai-lang="en" lang="en">Follow the supply and return branches. Cabin refrigerant stays out of the engine jacket.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="exhaust"><span class="sec-no">07.04</span> <span data-ai-lang="zh" lang="zh-CN">废气出涡轮以后去了哪里</span><span data-ai-lang="en" lang="en">Where the exhaust goes next</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">涡轮出口连接下行管和排气后处理装置。氧传感器提供混合气与催化器工作状态的信息。尾段保留双路排气，消声器之间的亥姆霍兹共振器抑制特定频段的噪声。排气阀改变气体经过消声结构的路径，影响声浪。车尾四个尾口对应两路排气。</span><span data-ai-lang="en" lang="en">Downpipes lead from the turbines to exhaust treatment. Oxygen sensors inform mixture control and catalyst monitoring. A Helmholtz resonator between the silencers attenuates selected frequencies. Flaps change the path through the silencers. The two exhaust branches end in four outlets.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287008.jpg" data-zoom>
+        <img src="media/P90287008.jpg" width="800" height="533" alt="从车尾看，每侧有两个尾口。进入课堂可以沿底盘向前追到涡轮。" data-alt-en="Two outlets on each side. Use the lesson to trace them forward to the turbines." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">从车尾看，每侧有两个尾口。进入课堂可以沿底盘向前追到涡轮。</span><span data-ai-lang="en" lang="en">Two outlets on each side. Use the lesson to trace them forward to the turbines.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/c96c7d20-e5a7-4ae8-9499-eb95c53e76b0/P90287008_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287008 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="hvac"><span class="sec-no">07.05</span> <span data-ai-lang="zh" lang="zh-CN">空调如何把座舱的热量送出去</span><span data-ai-lang="en" lang="en">Removing heat from the cabin</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">制冷剂蒸气经压缩机升压升温，在冷凝器向车外放热。液态制冷剂经膨胀阀降压，进入蒸发器吸收空气中的热量。鼓风机把经过滤芯和换热器的空气送入座舱。蒸发器还会让水汽凝结，除雾时再适当加热可以送出干燥的暖风。</span><span data-ai-lang="en" lang="en">The compressor raises refrigerant pressure and temperature. The condenser rejects heat outside. Pressure drops at the expansion valve and refrigerant absorbs heat in the evaporator. A blower moves filtered air through the unit. Condensing moisture and reheating the air helps clear the windows.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-ac.webp" data-zoom>
+        <img src="media/m-lesson-ac.webp" width="1010" height="652" alt="压缩机、冷凝器、膨胀阀和蒸发器形成独立的制冷剂循环。" data-alt-en="Compressor, condenser, expansion valve and evaporator form a separate refrigerant circuit." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">压缩机、冷凝器、膨胀阀和蒸发器形成独立的制冷剂循环。</span><span data-ai-lang="en" lang="en">Compressor, condenser, expansion valve and evaporator form a separate refrigerant circuit.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=4" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 4 页</span><span data-ai-lang="en" lang="en">Press kit · p. 4</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="electronics.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></a><a class="" href="cabin.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

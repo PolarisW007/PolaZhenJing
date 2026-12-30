@@ -3,7 +3,8 @@ import {studio} from './studio.js'
 import {systems,scenes,views,byPage} from './lessons.js'
 import {ic,logo} from './icons.js'
 import {videos} from './videos.js'
-import {connectReader, notifyReader, sourceNote, showLoadFailure} from './reader-bridge.js'
+import {connectReader, notifyReader} from '../../AutoIndustry/assets/workshop-frame.js'
+import {sourceNote, showLoadFailure} from './reader-bridge.js'
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 const head=$('#head'),rail=$('#rail'),panel=$('#panel'),modal=$('#modal'),space=$('#space'),extra=$('#extra'),load=$('#load'),dock=$('#dock')
 const ids=Object.keys(scenes),entries=Object.entries,els=Object.values
@@ -399,7 +400,7 @@ document.addEventListener('keydown',e=>{
 window.addEventListener('hashchange',()=>{if(stage)route()})
 try{
  busy=true;header();stage=await studio($('#webgl'),ui,pick,frame);by=stage.by;parts=els(by)
- connectReader(id=>{if(Object.hasOwn(scenes,id))goScene(id)})
+ connectReader(id=>{if(Object.hasOwn(scenes,id))goScene(id)},id=>{if(Object.hasOwn(systems,id))goSystem(id)})
  route();busy=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{load.hidden=true}))
 }catch(e){
  console.error(e)

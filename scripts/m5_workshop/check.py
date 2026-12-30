@@ -10,7 +10,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
-LAB = HERE.parents[1] / 'AutoIndustry' / 'm5-lab'
+LAB = HERE.parents[1] / 'BMWM5' / 'm5-lab'
 
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -381,6 +381,7 @@ def progressive(browser, evidence):
     from threading import Event
     from urllib.parse import urlsplit
     allow=Event()
+    prefix_seen=Event()
     requested=[]
     start=(LAB/'m5-start.bin').read_bytes()
     class Interrupted(Quiet):
@@ -400,14 +401,20 @@ def progressive(browser, evidence):
                 self.send_header('Content-Range',f'bytes {offset}-{len(start)-1}/{len(start)}')
             self.end_headers()
             self.wfile.write(start[offset:] if offset else start[:196608])
+            if not offset:
+                # Chromium can discard a partial response if the TCP close beats the first read.
+                # Cut the connection after the browser has actually consumed the prefix.
+                self.wfile.flush()
+                prefix_seen.wait(timeout=20)
             self.close_connection=True
-    with ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Interrupted,directory=str(LAB))) as web:
+    with ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Interrupted,directory=str(LAB.parents[1]))) as web:
         Thread(target=web.serve_forever,daemon=True).start()
-        site=f'http://127.0.0.1:{web.server_port}/'
+        site=f'http://127.0.0.1:{web.server_port}/BMWM5/m5-lab/'
         p,errors,external=page_for(browser,site)
         try:
             p.goto(site,wait_until='domcontentloaded')
             p.wait_for_function("document.querySelector('#load progress').value>0")
+            prefix_seen.set()
             c,go,slide,snap=interact(p,evidence)
             snap('startup',40)
             ready(p)
@@ -438,6 +445,7 @@ def progressive(browser, evidence):
             assert 'open=hood' in p.url and 'paint=C1K' in p.url
             return {'resumedFrom':offset,'startupBytes':len(start),'preservedView':True,'cachedReload':True}
         finally:
+            prefix_seen.set()
             allow.set()
             web.shutdown()
             finish(p,[e for e in errors if 'ERR_CONTENT_LENGTH_MISMATCH' not in e],external)
@@ -464,9 +472,9 @@ def main():
     args=parser.parse_args()
     if args.evidence:
         args.evidence.mkdir(parents=True,exist_ok=True)
-    web=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(LAB)))
+    web=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(LAB.parents[1])))
     Thread(target=web.serve_forever,daemon=True).start()
-    url=f'http://127.0.0.1:{web.server_port}/'
+    url=f'http://127.0.0.1:{web.server_port}/BMWM5/m5-lab/'
     results={}
     try:
         with sync_playwright() as pw:

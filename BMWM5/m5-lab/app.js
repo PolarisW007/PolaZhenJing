@@ -1,3 +1,4 @@
+import {connectReader, notifyReader, signal} from '../../AutoIndustry/assets/workshop-frame.js'
 import {comparison,videos,origin,launch,specs,press,museum,brakes,gearbox} from './reference.js'
 import {firing,gears,pistonTravel} from './mechanics.js'
 import {finishes,defaultPaint,finishFor} from './shell.js'
@@ -5,6 +6,7 @@ import {studio} from './studio.js'
 import {systems,scenes,views,rearLessons} from './lessons.js'
 import {ic,logo} from './icons.js'
 function showLoadFailure(el){
+ signal('lab:error')
  el.hidden=false
  el.innerHTML='<strong>三维模型未能载入</strong><p>请检查网络连接，并确认浏览器支持 WebGL 2。</p><button type="button" class="retry">换轻量模型重试</button>'
  el.querySelector('button').addEventListener('click',()=>{const h=new URLSearchParams(location.hash.slice(1));h.set('quality','lite');location.hash=h.toString();location.reload()})
@@ -339,7 +341,7 @@ function url(){
  if(!ui.scene&&ui.env!=='studio')h.set('env',ui.env)
  if(ui.road)h.set('drive','1');if(color!==defaultPaint)h.set('paint',color.code)
  try{history.replaceState(null,'',location.pathname+location.search+(h.size?'#'+h:''))}catch{}
-
+ notifyReader(h,ui.scene,ui.sys||by[ui.id]?.sys,ui.id)
 }
 function apply(reset=true){
  if(modal.open)closeDialog()
@@ -579,6 +581,7 @@ window.addEventListener('hashchange',()=>{if(stage)route()})
 try{
  busy=true;header();stage=await studio($('#webgl'),ui,pick,frame);by=stage.by;parts=els(by)
  saved=saved.filter(id=>by[id]);learned=learned.filter(k=>scenes[k])
+ connectReader(id=>{if(Object.hasOwn(scenes,id))goScene(id)},id=>{if(Object.hasOwn(systems,id))goSystem(id)})
  route();busy=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{load.hidden=true;void stage.refine()}))
 }catch(e){
  console.error(e)

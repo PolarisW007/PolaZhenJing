@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="前双叉臂和后五连杆控制车轮轨迹。自适应 M 悬架根据路况调节减振器阻尼。">
+  <title>BMW M5 F90 · 悬架、车轮与轮胎 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Suspension and tires · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html" aria-current="page"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#front"><span data-ai-lang="zh" lang="zh-CN">前双叉臂如何定位前轮</span><span data-ai-lang="en" lang="en">Locating the front wheel</span></a></li><li><a href="#rear"><span data-ai-lang="zh" lang="zh-CN">后五连杆怎样控制后轮姿态</span><span data-ai-lang="en" lang="en">Controlling the rear wheels with five links</span></a></li><li><a href="#damping"><span data-ai-lang="zh" lang="zh-CN">弹簧储能，减振器耗能</span><span data-ai-lang="en" lang="en">Springs store energy and dampers dissipate it</span></a></li><li><a href="#tires"><span data-ai-lang="zh" lang="zh-CN">读懂轮胎侧面的三个数字</span><span data-ai-lang="en" lang="en">Reading a tire size</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 04</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">车轮怎样上下运动，又保持正确的朝向？</span><span data-ai-lang="en" lang="en">How does a wheel move vertically and stay aligned?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">轮胎 → 轮圈与轮毂 → 转向节 → 控制臂和弹簧减振器 → 副车架与车身</span><span data-ai-lang="en" lang="en">Tire → rim and hub → upright → links and spring-damper → subframe and body</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">前 / 后轮距</span><span data-ai-lang="en" lang="en">Front / rear track</span></dt><dd>1,626 / 1,595 mm</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">前轮标准胎</span><span data-ai-lang="en" lang="en">Standard front tire</span></dt><dd>275/40 ZR 19</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">后轮标准胎</span><span data-ai-lang="en" lang="en">Standard rear tire</span></dt><dd>285/40 ZR 19</dd></div></dl>
+        <a class="text-cta" href="index.html?system=chassis#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="front"><span class="sec-no">04.01</span> <span data-ai-lang="zh" lang="zh-CN">前双叉臂如何定位前轮</span><span data-ai-lang="en" lang="en">Locating the front wheel</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">上、下导向件通过球铰连接转向节，车轮可以随转向节转向，也可以相对车身上跳。随着悬架压缩，上下连接点沿不同圆弧运动，车轮外倾角随之改变。加速、制动产生的纵向载荷也会通过控制臂和衬套传给车架。</span><span data-ai-lang="en" lang="en">Upper and lower links locate the upright through joints, allowing steering and vertical travel. As the suspension compresses the links trace different arcs, changing camber. Bushings and arms also transfer longitudinal forces under acceleration and braking.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="../AutoIndustry/assets/atlas/m-chassis.webp" data-zoom>
+        <img src="../AutoIndustry/assets/atlas/m-chassis.webp" width="1000" height="636" alt="模型左前方是前桥，沿轮毂向内找到上、下控制臂。" data-alt-en="Start at a front hub and follow the upper and lower arms inboard." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">模型左前方是前桥，沿轮毂向内找到上、下控制臂。</span><span data-ai-lang="en" lang="en">Start at a front hub and follow the upper and lower arms inboard.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="rear"><span class="sec-no">04.02</span> <span data-ai-lang="zh" lang="zh-CN">后五连杆怎样控制后轮姿态</span><span data-ai-lang="en" lang="en">Controlling the rear wheels with five links</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">后桥每侧以五根连杆约束轮架运动。前束描述车轮从上方看向内或向外偏转的角度，外倾描述车轮从前后方向看相对竖直线的倾斜。F90 加强了后桥前束连杆的橡胶安装部位，让载荷变化时的车轮指向更稳定。</span><span data-ai-lang="en" lang="en">Five links locate each rear upright. Toe is the inward or outward angle seen from above. Camber is the tilt from vertical seen from the end of the car. Stiffer toe-link mounts help the F90 maintain rear-wheel alignment as loads vary.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90286992.jpg" data-zoom>
+        <img src="media/P90286992.jpg" width="800" height="533" alt="从侧面看车轮与轮拱的关系，进入悬架系统可单独观察后桥。" data-alt-en="Compare the wheels with the arches. Isolate the suspension to inspect the rear axle." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">从侧面看车轮与轮拱的关系，进入悬架系统可单独观察后桥。</span><span data-ai-lang="en" lang="en">Compare the wheels with the arches. Isolate the suspension to inspect the rear axle.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/18da3747-4fad-4489-a1bb-f887f5950cdc/P90286992_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90286992 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="damping"><span class="sec-no">04.03</span> <span data-ai-lang="zh" lang="zh-CN">弹簧储能，减振器耗能</span><span data-ai-lang="en" lang="en">Springs store energy and dampers dissipate it</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">压过凸起时，弹簧压缩并储存能量，离开凸起后回弹。自适应 M 悬架调节减振器阀门，改变油液流动阻力。Comfort、Sport 和 Sport Plus 改变的是阻尼控制特性，钢制弹簧本身的刚度不随按钮切换。防倾杆在左右车轮行程不同时扭转，抵抗侧倾。</span><span data-ai-lang="en" lang="en">The spring stores energy over a bump and releases it on rebound. Adaptive M suspension changes valve restriction in the dampers. Comfort, Sport and Sport Plus change damping control while the steel spring rate stays the same. The anti-roll bar twists when left and right wheel travel differs.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-bump.webp" data-zoom>
+        <img src="media/m-lesson-bump.webp" width="1010" height="652" alt="在颠簸路课堂中比较轮心和车顶的上下位移。" data-alt-en="In the bump lesson compare hub travel with roof motion." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">在颠簸路课堂中比较轮心和车顶的上下位移。</span><span data-ai-lang="en" lang="en">In the bump lesson compare hub travel with roof motion.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="tires"><span class="sec-no">04.04</span> <span data-ai-lang="zh" lang="zh-CN">读懂轮胎侧面的三个数字</span><span data-ai-lang="en" lang="en">Reading a tire size</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">以标准前胎 275/40 ZR 19 为例，275 是名义断面宽度，单位为毫米。40 是高宽比，名义胎侧高度为 275 × 40% = 110 mm。19 表示适配轮圈直径为 19 英寸。选装 20 英寸轮圈配前 275/35、后 285/35 轮胎，扁平比更小。</span><span data-ai-lang="en" lang="en">On the standard 275/40 ZR 19 front tire, 275 is nominal section width in millimeters. A 40% aspect ratio gives a nominal 110 mm sidewall. The rim is 19 inches in diameter. Optional 20-inch wheels use lower-profile 275/35 fronts and 285/35 rears.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287006.jpg" data-zoom>
+        <img src="media/P90287006.jpg" width="800" height="533" alt="发布图为选装轮圈与金色制动钳。标准车的轮胎尺寸见页首。" data-alt-en="Launch photo with optional wheels and a gold caliper. Standard sizes appear above." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">发布图为选装轮圈与金色制动钳。标准车的轮胎尺寸见页首。</span><span data-ai-lang="en" lang="en">Launch photo with optional wheels and a gold caliper. Standard sizes appear above.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/84803b55-7732-4a2d-ab1f-b25f5cba48ec/P90287006_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287006 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=7" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 7 页</span><span data-ai-lang="en" lang="en">Press kit · p. 7</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="transmission.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></a><a class="" href="control.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

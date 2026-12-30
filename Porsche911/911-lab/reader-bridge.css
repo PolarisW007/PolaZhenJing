@@ -1,3 +1,4 @@
+#load .lab-poster { max-width: min(700px,95%); height: auto; max-height: 62%; object-fit: contain; }
 #load progress { width: 9rem; height: 4px; accent-color: #0e5143; }
 #load .loading-help { color: #30574c; font-size: 13px; }
 #load .load-error { max-width: 25em; text-align: center; line-height: 1.6; padding: 0 15px; }

@@ -11,7 +11,7 @@ import zipfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-LAB = ROOT / 'AutoIndustry/m5-lab'
+LAB = ROOT / 'BMWM5/m5-lab'
 SINGLE = 'BMW-M5-F90.html'
 ARCHIVE = 'BMW-M5-F90-source.zip'
 
@@ -90,9 +90,11 @@ def main():
     shutil.copyfile(qa/'01-home.png',out/'M5-preview.png')
     shutil.copyfile(qa/'check.json',out/'M5-check.json')
     with zipfile.ZipFile(out/ARCHIVE,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
-        archive.writestr('M5-guide.html',doc.replace(SINGLE,'AutoIndustry/m5-lab/index.html'))
+        archive.writestr('M5-guide.html',doc.replace(SINGLE,'BMWM5/m5-lab/index.html'))
         archive.write(qa/'check.json','M5-check.json')
         archive.write(HERE/'README.md','README.md')
+        bridge='AutoIndustry/assets/workshop-frame.js'
+        archive.write(ROOT/bridge,bridge)
         for path in sorted(LAB.rglob('*')):
             relative=path.relative_to(LAB)
             if not path.is_file() or any(p.startswith('.') for p in relative.parts):
@@ -105,7 +107,7 @@ def main():
             archive.write(HERE/name,(HERE/name).relative_to(ROOT).as_posix())
     with zipfile.ZipFile(out/ARCHIVE) as archive:
         assert archive.testzip() is None
-        assert 'AutoIndustry/m5-lab/dist/workshop.js' in archive.namelist()
+        assert 'BMWM5/m5-lab/dist/workshop.js' in archive.namelist()
     files=[SINGLE,'M5-guide.html',ARCHIVE,'M5-preview.png','M5-check.json']
     (out/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256((out/name).read_bytes()).hexdigest()+'  '+name+'\n'
                                             for name in files),encoding='utf-8')

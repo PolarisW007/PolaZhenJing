@@ -43,8 +43,13 @@ def validate_inventory(file, site):
     if inventory.get('version') != 1 or inventory.get('voices') != ['female', 'male']:
         raise ValueError('Unsupported inventory schema')
     for relative, expected in inventory['sourceFiles'].items():
-        target = (site / relative).resolve()
-        if not target.is_relative_to(site) or sha(target.read_bytes()) != expected:
+        if re.fullmatch(r'Porsche911/[a-z0-9-]+\.html', relative):
+            root = site.parent / 'Porsche911'
+            target = (root / Path(relative).name).resolve()
+        else:
+            root = site
+            target = (site / relative).resolve()
+        if not target.is_relative_to(root) or sha(target.read_bytes()) != expected:
             raise ValueError('Source changed; rebuild the inventory before generation')
     ids = set()
     for clip in inventory['clips']:

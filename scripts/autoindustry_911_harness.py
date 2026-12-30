@@ -14,7 +14,7 @@ from playwright.sync_api import expect, sync_playwright
 from autoindustry_specs_harness import check_recordings, check_specs
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = ROOT / "AutoIndustry"
+SITE = ROOT / "Porsche911"
 
 
 def check_documents():
@@ -24,7 +24,7 @@ def check_documents():
         for p in SITE.glob("*.html")
     }
     assert len(documents) == 11 and "911-specs.html" in documents, documents.keys()
-    assert documents["index.html"].select_one('.hero a[href="911-specs.html"]')
+    assert documents["index.html"].select_one('.topic-head a[href="911-specs.html"]')
     assert documents["911-specs.html"].select_one('a[href="index.html"]')
     fragments = {}
     for name, doc in documents.items():
@@ -38,9 +38,9 @@ def check_documents():
     for name, doc in documents.items():
         figures.update(int(tag["id"].split("-")[1]) for tag in doc.select("figure[id^=fig-]"))
         if name == "911-specs.html":
-            assert doc.select_one('#art img[src="assets/911-specs/turbo.jpg"]')
+            assert doc.select_one('#art img[src="../AutoIndustry/assets/911-specs/turbo.jpg"]')
         else:
-            references += len(doc.select("img[src]"))
+            references += len(doc.select('img[src]:not([src*="/atlas/"])'))
         for tag in doc.select("a[href], img[src], link[href], script[src]"):
             value = tag.get("href", tag.get("src", ""))
             url = urlsplit(value)
@@ -54,7 +54,7 @@ def check_documents():
                 assert unquote(url.fragment) in fragments[path], (name, value)
     assert figures == set(range(1, 372)), set(range(1, 372)) - figures
     assert references == 379, references
-    assert sum(p.stat().st_size for p in (SITE / "assets" / "media").glob("*.webp")) < 16_000_000
+    assert sum(p.stat().st_size for p in (ROOT / "AutoIndustry" / "assets" / "media").glob("*.webp")) < 16_000_000
     print(f"Files OK: {len(documents)} pages, {len(figures)} numbered figures, {references} image placements")
 
 
@@ -74,7 +74,9 @@ def check_browser(base, screenshots):
         assert desktop.goto(base).status == 200
         expect(desktop.get_by_role("heading", level=1)).to_contain_text("保时捷 911")
         expect(desktop.locator(".byline")).to_have_text("熾駒 Polaris")
-        assert desktop.locator(".hero img").evaluate("img => img.complete && img.naturalWidth > 0")
+        assert desktop.locator("#workshop iframe").is_visible()
+        expect(desktop.locator(".system-card")).to_have_count(8)
+        assert desktop.locator(".reading-cover img").get_attribute("src").endswith("cover.webp")
         assert_no_overflow(desktop)
         if screenshots:
             desktop.screenshot(path=screenshots / "home-desktop.png")
@@ -139,7 +141,9 @@ def local_harness(screenshots):
         app_prefix = {"X-Script-Name": "/PolaZhenjing"}
         response = client.get("/AutoIndustry", headers=app_prefix)
         assert response.status_code == 308 and response.location.endswith("/PolaZhenjing/AutoIndustry/")
-        assert client.get("/AutoIndustry/").status_code == 200
+        for area in ("AutoIndustry", "Porsche911", "BMWM5"):
+            assert client.get(f"/{area}/").status_code == 200
+            assert client.get(f"/{area}/../AGENTS.md").status_code == 404
         assert client.get("/AutoIndustry/assets/media/cover.webp").mimetype == "image/webp"
         assert client.get("/AutoIndustry/missing.html").status_code == 404
         assert client.get("/AutoIndustry/../AGENTS.md").status_code == 404
@@ -152,7 +156,7 @@ def local_harness(screenshots):
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            check_browser(f"http://127.0.0.1:{server.server_port}/PolaZhenjing/AutoIndustry/", screenshots)
+            check_browser(f"http://127.0.0.1:{server.server_port}/PolaZhenjing/Porsche911/", screenshots)
         finally:
             server.shutdown()
             thread.join(timeout=5)
@@ -160,7 +164,7 @@ def local_harness(screenshots):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--url", help="Published AutoIndustry URL for browser regression")
+    parser.add_argument("--url", help="Published Porsche911 URL for browser regression")
     parser.add_argument("--screenshots", type=Path)
     args = parser.parse_args()
     if args.screenshots:

@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
-LAB = ROOT / "AutoIndustry/m5-lab"
+LAB = ROOT / "BMWM5/m5-lab"
 
 def encoded(path):
     return base64.b64encode(path.read_bytes()).decode('ascii')

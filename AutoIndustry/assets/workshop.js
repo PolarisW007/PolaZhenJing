@@ -1,115 +1,8 @@
 (() => {
   'use strict';
 
-  // Shared by the book and the workshop. Each row also defines a return link.
-  const lessons = {
-    open: ['body', 'section29', '开启前舱', 'Front luggage compartment'],
-    aero: ['body', 'aero2', '主动尾翼', 'Active rear spoiler'],
-    boxer: ['engine', 'section4', '六缸做功', 'Flat-six engine'],
-    shift: ['transmission', 'section12', 'PDK 换挡', 'PDK shifts'],
-    bump: ['suspension', 'section18', '悬架过坎', 'Suspension travel'],
-    steer: ['control', 'section19', '转向几何', 'Steering geometry'],
-    brake: ['control', 'section20', '制动卡钳', 'Brake calipers'],
-    wet: ['control', 'section21', '湿地模式', 'Wet mode'],
-    start: ['electronics', 'section23', '发动机起动', 'Engine start'],
-    lights: ['electronics', 'section-79', '灯光控制', 'Vehicle lights'],
-    boost: ['thermal', 'section6', '涡轮增压', 'Turbocharging'],
-    exhaust: ['thermal', 'section10', '排气净化', 'Exhaust treatment'],
-    heat: ['thermal', 'section9', '冷却循环', 'Coolant circuit'],
-    ac: ['thermal', 'section26', '空调制冷', 'Air conditioning'],
-    seat: ['cabin', 'cabinTouch', '驾驶席', 'Driver’s seat']
-  };
-  const systems = {
-    body: ['body', 'section28', '车身结构', 'Body structure'],
-    engine: lessons.boxer, drive: lessons.shift,
-    chassis: ['suspension', 'section17', '悬架与车轮', 'Suspension and wheels'],
-    control: ['control', 'section19', '转向与制动', 'Steering and brakes'],
-    electric: ['electronics', 'section23', '电气系统', 'Electrical system'],
-    aux: ['thermal', 'section7', '发动机辅助系统', 'Auxiliary systems'],
-    cabin: lessons.seat
-  };
-  // Group by reading destination. Use stable component IDs from the model, not translated
-  // names or PDF page numbers. Instances of the same part share one explanation.
-  const partTopics = new Map([
-    [['body', 'section28', '白车身与载荷路径', 'Body shell and load paths'],
-      'roof floor rockerRail pillarA pillarB cant frontRail tower rearRail crossRail sill pillar quarter bPillarTrim fender'],
-    [['body', 'section29', '车门与舱盖', 'Doors and lids'],
-      'hood crest fuelFlap windscreen rearGlass rearLetters modelBadge door quarterGlass doorHinge windscreenSeal doorGrip windowSeal doorLatch frunk'],
-    [['body', 'section30', '碰撞吸能与乘员保护', 'Impact protection'],
-      'frontBeam rearBeam rearBumper belt doorBeam beltSpool beltTape crashBox buckle wheelAirbag airbagUnit'],
-    [['body', 'section31', '进风与车底导流', 'Airflow and underbody'],
-      'cowl frontBumper underCover intakeMesh airInlet airSlat chin liner deckSlats valance'],
-    [lessons.aero,
-      'deck spoiler spoilerArm'],
-    [lessons.boxer,
-      'engine shaftSeal rodCap rod ringGear crank bore rings pin pinClip flywheel piston'],
-    [['engine', 'section5', '四冲程与配气正时', 'Valve timing'],
-      'headGasket valveGuide timingSprocket intakeValve exhaustValve cam camPhaser valveSpring head camCover timingChain chainGuide'],
-    [['engine', 'section11', '发动机支承与附件驱动', 'Mounts and belt drive'],
-      'mount crankPulley idler'],
-    [lessons.shift,
-      'pdk clutchDrum clutchOdd clutchPiston inputOdd clutchEven inputEven output sumShaft oddGears synchro evenGears fork pdkMount reverseShaft parkGear'],
-    [['transmission', 'section15', 'PDK 润滑与冷却', 'PDK lubrication and cooling'],
-      'pdkPump pdkValve pdkPan pdkFilter pdkCooler'],
-    [['transmission', 'section13', '差速器与半轴', 'Differential and half-shafts'],
-      'finalDrive diff diffPinion sideGear axle pinionShaft cvJoint cvBoot cvCage'],
-    [['suspension', 'section16', '轮胎、轮圈与轮端', 'Tyres, wheels and hubs'],
-      'tire rim valveStem hub bearing hubSeal ballRow wheelBolt wheelCap wheelCrest tpms tyreReceiver'],
-    [['suspension', 'section17', '悬架定位', 'Suspension geometry'],
-      'frontFrame frameMount upright lowerArm ballJoint bush camBolt toeLink tensionLink upperArm towerBrace rearFrame rearTowerBrace rearGuide rearDiagonal'],
-    [['suspension', 'section18', '弹簧、减振器与防倾杆', 'Springs, dampers and anti-roll bars'],
-      'damperEye strut damperRod damper spring springSeat springRubber bumpStop swayBar damperLead pasmValve topMount mountBearing dustBoot swayLink swayBush pasm'],
-    [lessons.steer,
-      'tieJoint tieRod steerRack rackBar pinion steerShaft steerSensor rackBoot rackBushing eps epsControl clockSpring shaftJoint'],
-    [['control', 'section20', '液压制动与卡钳', 'Hydraulic brakes and calipers'],
-      'pad pistonBoot pistonBrake pistonSeal pinBrake padClip bleed padWear master masterRod caliper caliperLine brakeLine booster brakeTank padBack hose epb parkingShoe returnSpring'],
-    [['control', 'section22', '制动盘与散热', 'Brake discs and cooling'],
-      'hat rotorScrew rotor rotorVanes splashGuard airDuct'],
-    [['control', 'section21', 'ABS 与稳定控制', 'ABS and stability control'],
-      'encoder abs outletValve inletValve psm wheelSpeed wetSensor absPump yawSensor'],
-    [['electronics', 'section23', '起动与供电', 'Starting and power supply'],
-      'battery mainWire starter alternator fuseBox'],
-    [['electronics', 'section24', '控制器与车内网络', 'Controllers and networks'],
-      'dme gasPedal gateway canBus'],
-    [lessons.lights,
-      'lampBezel reflector lampLens lampHousing dayLight frontSignal marker tailCasing stopLight tailBar stopCenter projectorCup projector dayLightCup'],
-    [['electronics', 'section27', '车窗、雨刮与车身电机', 'Windows and wipers'],
-      'lever rearWiper wiper mirror mirrorTrim mirrorStem mirrorGlass'],
-    [['thermal', 'section7', '燃油直喷与点火', 'Injection and ignition'],
-      'fuelBridge gasTank pumpLow feed fuelRail fuelPumpHigh plug coil injector ignitionLoom'],
-    [lessons.boost,
-      'intake wastegate recirc throttle turbo airFilter freshDuct airGuide coldPipe chargePipe intercooler'],
-    [lessons.exhaust,
-      'tailpipe downpipe cat honeycomb oxygenRear oxygenFront baffle exhaustShield linkPipe exhaustClamp muffler manifold exhaustFlap'],
-    [['thermal', 'section8', '发动机润滑与通风', 'Lubrication and ventilation'],
-      'oilSump pcv oilFilter'],
-    [lessons.heat,
-      'waterPump radiator fan tankCool oilCooler'],
-    [lessons.ac,
-      'duct compressor evap heater expansion acLines condenser climate blower'],
-    [['cabin', 'cabinTouch', '驾驶席与座椅', 'Cockpit and seats'],
-      'rearMirror seatTrack seatControl dash steeringWheel wheelHorn handCrest dashTrim switchKey console wheelSpoke driveMode seatBase seatBolster seatBack seatHead chrono paddle wheelKey parkSwitch pdkSelector brakePedal'],
-    [['cabin', 'cabinDisplay', '仪表和中控', 'Instruments and PCM'],
-      'cluster tach tachNeedle pcm dashSwitch'],
-    [['cabin', 'cabinSound', '座舱音响', 'Cabin audio'],
-      'doorSpeaker mediaKnob woofer'],
-    [['cabin', 'cabinComfort', '座舱舒适性', 'Cabin comfort'],
-      'seatHeater vent climatePanel'],
-    [['cabin', 'cabinDaily', '座舱与储物', 'Seating and storage'],
-      'rearCushion rearBack carpet rearShelf passengerBox passengerCup centralCup armrest'],
-    [['cabin', 'cabinDetails', '车门内饰', 'Door trim'],
-      'doorCard insideGrip doorPocket doorRest'],
-    [['engine', 'bearing-film-cooling', '轴瓦油膜与活塞散热', 'Oil film and piston cooling'],
-      'mainBearing rodBearing'],
-    [['electronics', 'windowRegulator', '电动车窗', 'Power windows'],
-      'window windowSwitch regulator windowMotor'],
-    [['thermal', 'visual6', '涡轮增压器结构', 'Turbocharger components'],
-      'turboShaft turbine impeller'],
-    [['thermal', 'oil-circuit', '供油、回油与轴瓦油膜', 'Oil supply and return'],
-      'oilPump oilGallery oilJet turboFeed'],
-    [['thermal', 'coolant-circuit', '冷却液回路', 'Coolant circuit'],
-      'barrel returnPipe supply thermostat']
-  ].flatMap(([topic, ids]) => ids.split(' ').map(id => [id, topic])));
+  const book = window.autoWorkshop;
+  const { lessons, systems, partTopics } = book;
   const section = document.querySelector('#workshop');
   const mode = () => document.documentElement.dataset.aiMode || 'zh';
   const label = (zh, en) => mode() === 'en' ? en : mode() === 'bilingual' ? zh + ' / ' + en : zh;
@@ -154,10 +47,10 @@
   const open = section.querySelector('.workshop-open');
   const stage = section.querySelector('.workshop-stage');
   const foot = section.querySelector('.workshop-foot');
-  const original = 'https://porsche-911-lab.mesird.chatgpt.site/';
+
   const entry = open.getAttribute('href');
   const source = make('a', 'workshop-source', foot);
-  source.href = original;
+  source.href = book.source;
   source.target = '_blank';
   source.rel = 'noopener noreferrer';
   const read = make('a', 'workshop-read', foot);
@@ -167,30 +60,29 @@
   const frame = make('iframe', '', stage);
   frame.dataset.workshop = '';
   frame.allow = 'fullscreen; clipboard-write';
-  const lesson = new URLSearchParams(location.search).get('lesson');
-  let pending = Object.hasOwn(lessons, lesson) ? lesson : null;
-  let state = { scene: pending, hash: pending ? 'scene=' + pending : '' };
+  const params = new URLSearchParams(location.search);
+  const lesson = params.get('lesson');
+  const system = params.get('system');
+  let pending = Object.hasOwn(lessons, lesson) ? {scene: lesson} :
+    (Object.hasOwn(systems, system) ? {system} : null);
+  let state = { ...pending, hash: pending ? new URLSearchParams(pending).toString() : '' };
   let ready = false;
   let large = false;
   const fileMode = location.protocol === 'file:';
   const fullUrl = (embedded = false) => entry + (embedded && fileMode ? '?book=1' : '') +
     (state.hash ? '#' + state.hash : '');
-  const buttons = ['boxer', 'boost', 'shift'].map(id => {
+  const buttons = book.quick.map(id => {
     const button = make('button', '', quick);
     button.dataset.lesson = id;
     button.addEventListener('click', () => {
-      if (ready) play(id);
-      else {
-        pending = id;
-        start();
-      }
+      show({scene: id});
     });
     return button;
   });
 
   function update() {
-    frame.title = label('拆开 911 · 中文互动工坊', 'Explore the 911 in 3D (Chinese)');
-    source.textContent = label('工坊原作', 'Original workshop') + ' ↗';
+    frame.title = label(`拆开 ${book.model} · 中文互动工坊`, `Explore the ${book.model} in 3D (Chinese)`);
+    source.textContent = label(...book.credit) + ' ↗';
     contents.textContent = label('章节目录', 'Contents') + ' ↓';
     open.href = fullUrl();
     enlarge.innerHTML = (large ? shrink : icon) + '<span>' +
@@ -203,8 +95,8 @@
       button.setAttribute('aria-pressed', String(state.scene === id));
     }
     const topic = lessons[state.scene] || partTopics.get(state.part) || systems[state.system];
-    const [page, anchor, zh, en] = topic || ['index', 'contents', '七大系统', 'Seven systems'];
-    read.href = page === 'index' ? '#contents' : page + '.html?lang=' + mode() + '#' + anchor;
+    const [page, anchor, zh, en] = topic || ['index', 'book-catalog', '整车系统', 'Vehicle systems'];
+    read.href = page === 'index' ? '#book-catalog' : page + '.html?lang=' + mode() + '#' + anchor;
     read.textContent = label('阅读图解 · ' + zh, 'Read · ' + en) + (topic ? ' ↗' : ' ↓');
   }
   translate(update);
@@ -278,10 +170,34 @@
     location.assign(link.href);
   });
 
-  function play(id) {
+  function show(request) {
+    if (!ready) {
+      pending = request;
+      return start();
+    }
     alignStage();
-    send('book:lesson', id);
+    if (request.scene) send('book:lesson', request.scene);
+    else send('book:system', request.system);
   }
+
+  // Reuse the live model when the reader moves back from a system card.
+  for (const link of document.querySelectorAll('a[data-system], a[data-replay]')) {
+    link.addEventListener('click', event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      const request = link.dataset.system ? {system: link.dataset.system} : {scene: link.dataset.replay};
+      const dest = new URL(link.href);
+      history.pushState(null, '', dest.search + '#workshop');
+      section.scrollIntoView({block: 'start', behavior: 'instant'});
+      show(request);
+    });
+  }
+  window.addEventListener('popstate', () => {
+    if (location.hash !== '#workshop') return;
+    const next = new URLSearchParams(location.search);
+    if (Object.hasOwn(lessons, next.get('lesson'))) show({scene: next.get('lesson')});
+    else if (Object.hasOwn(systems, next.get('system'))) show({system: next.get('system')});
+  });
   function start() {
     if (frame.hasAttribute('src')) return;
     frame.src = fullUrl(true);
@@ -293,7 +209,10 @@
     if (pending) {
       const desired = pending;
       pending = null;
-      if (desired !== state.scene) return play(desired);
+      if ((desired.scene && desired.scene !== state.scene) || (desired.system && desired.system !== state.system)) {
+        show(desired);
+        return;
+      }
     }
     update();
   });

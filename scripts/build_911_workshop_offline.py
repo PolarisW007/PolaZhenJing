@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-LAB = Path(__file__).resolve().parents[1] / "AutoIndustry" / "911-lab"
+LAB = Path(__file__).resolve().parents[1] / "Porsche911" / "911-lab"
 
 
 def encoded(file):

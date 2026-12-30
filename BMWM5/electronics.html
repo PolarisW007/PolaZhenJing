@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="从行李厢内的 12 V 锂离子蓄电池出发，追踪起动电流、控制信号和灯光指令。">
+  <title>BMW M5 F90 · 电气电子系统 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Electrical and electronic systems · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html" aria-current="page"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#starting"><span data-ai-lang="zh" lang="zh-CN">车尾的电怎样起动车头的 V8</span><span data-ai-lang="en" lang="en">Cranking the V8 from the rear battery</span></a></li><li><a href="#charging"><span data-ai-lang="zh" lang="zh-CN">发电机和蓄电池如何分工</span><span data-ai-lang="en" lang="en">Sharing the electrical load</span></a></li><li><a href="#network"><span data-ai-lang="zh" lang="zh-CN">从传感器到控制单元</span><span data-ai-lang="en" lang="en">From sensors to controllers</span></a></li><li><a href="#lighting"><span data-ai-lang="zh" lang="zh-CN">车灯怎样把电能变成定向光束</span><span data-ai-lang="en" lang="en">Directing light from the lamps</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 06</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">按下起动键，哪些电路开始工作？</span><span data-ai-lang="en" lang="en">What happens when the start button is pressed?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">低压蓄电池 → 供电与保护 → 控制单元 → 执行器 → 状态反馈</span><span data-ai-lang="en" lang="en">Battery → protected supply → control units → actuators → feedback</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">低压系统</span><span data-ai-lang="en" lang="en">Low-voltage system</span></dt><dd>12 V</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">锂离子蓄电池</span><span data-ai-lang="en" lang="en">Lithium-ion battery</span></dt><dd>70 Ah</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">发电机额定电流</span><span data-ai-lang="en" lang="en">Alternator current</span></dt><dd>249 A</dd></div></dl>
+        <a class="text-cta" href="index.html?system=electric#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="starting"><span class="sec-no">06.01</span> <span data-ai-lang="zh" lang="zh-CN">车尾的电怎样起动车头的 V8</span><span data-ai-lang="en" lang="en">Cranking the V8 from the rear battery</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">红色按钮发出起动请求。控制系统确认起动条件后，行李厢内的蓄电池通过主电缆向起动机供电。小齿轮啮合驱动盘齿圈，带动曲轴旋转。喷油和点火建立后，发动机能自行运转，起动机随即脱开。</span><span data-ai-lang="en" lang="en">The red button requests a start. Once conditions are met, the trunk battery powers the starter through a heavy cable. A pinion engages the ring gear and turns the crankshaft. The starter disengages when injection and ignition sustain engine rotation.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287024.jpg" data-zoom>
+        <img src="media/P90287024.jpg" width="800" height="533" alt="红色起动键传递控制请求，大电流经过单独的起动电路。" data-alt-en="The button sends a request. Starter current follows a separate high-current circuit." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">红色起动键传递控制请求，大电流经过单独的起动电路。</span><span data-ai-lang="en" lang="en">The button sends a request. Starter current follows a separate high-current circuit.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/ade22333-e559-48db-aabb-31ea7e5ac071/P90287024_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287024 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="charging"><span class="sec-no">06.02</span> <span data-ai-lang="zh" lang="zh-CN">发电机和蓄电池如何分工</span><span data-ai-lang="en" lang="en">Sharing the electrical load</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">发动机运转时，曲轴经附件皮带带动发电机。整流后的电能供车载设备使用，并按需给蓄电池充电。电池传感器监测电流、电压等状态，熔断器保护各分支。70 Ah 描述电池容量，249 A 描述发电机电流，二者不能直接相加。</span><span data-ai-lang="en" lang="en">A belt drives the alternator. Rectified power feeds vehicle loads and recharges the battery as needed. A sensor monitors battery conditions and fuses protect individual branches. The battery’s 70 Ah is charge capacity. The alternator’s 249 A is current.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="../AutoIndustry/assets/atlas/m-electric.webp" data-zoom>
+        <img src="../AutoIndustry/assets/atlas/m-electric.webp" width="1000" height="636" alt="沿低压线束从行李厢看向发动机舱。连线表示功能关系。" data-alt-en="Follow the supply from the trunk toward the engine bay. Routing illustrates function." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">沿低压线束从行李厢看向发动机舱。连线表示功能关系。</span><span data-ai-lang="en" lang="en">Follow the supply from the trunk toward the engine bay. Routing illustrates function.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="network"><span class="sec-no">06.03</span> <span data-ai-lang="zh" lang="zh-CN">从传感器到控制单元</span><span data-ai-lang="en" lang="en">From sensors to controllers</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">加速踏板传感器反映驾驶请求，发动机控制单元还要结合转速、增压压力和温度确定输出。变速箱换挡或 DSC 干预时，相关控制单元通过车载网络协调扭矩。仪表把挡位和车辆状态显示给驾驶者，形成可见的反馈。</span><span data-ai-lang="en" lang="en">Pedal position represents demand. Engine management also evaluates speed, boost and temperature. Transmission and stability controllers coordinate torque requests over the vehicle network. The instrument panel presents gear and status to the driver.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287039.jpg" data-zoom>
+        <img src="media/P90287039.jpg" width="800" height="533" alt="仪表把多套控制单元提供的信息集中到驾驶者视野内。" data-alt-en="The instrument cluster brings information from several controllers into one view." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">仪表把多套控制单元提供的信息集中到驾驶者视野内。</span><span data-ai-lang="en" lang="en">The instrument cluster brings information from several controllers into one view.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/fd179f3c-e791-4eac-94e2-15a52a5ed340/P90287039_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287039 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="lighting"><span class="sec-no">06.04</span> <span data-ai-lang="zh" lang="zh-CN">车灯怎样把电能变成定向光束</span><span data-ai-lang="en" lang="en">Directing light from the lamps</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">驾驶者或自动控制功能提出照明请求，控制模块管理灯光状态。LED 驱动电路控制电流，透镜或反射结构塑造光束，散热结构带走热量。在车尾，制动灯和转向灯分别向其他道路使用者传达减速和转向意图。</span><span data-ai-lang="en" lang="en">A switch or automatic function requests lighting. Electronics regulate LED current. Optics shape the beam and heat sinks remove heat. At the rear, separate brake and indicator functions signal deceleration and turning intent.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287003.jpg" data-zoom>
+        <img src="media/P90287003.jpg" width="800" height="533" alt="F90 前期车型灯组。可在夜间课堂中切换灯光状态。" data-alt-en="Early F90 lamp assembly. Change lighting modes in the night lesson." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">F90 前期车型灯组。可在夜间课堂中切换灯光状态。</span><span data-ai-lang="en" lang="en">Early F90 lamp assembly. Change lighting modes in the night lesson.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/3c17c624-1851-40c9-9bed-565b0afb188e/P90287003_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287003 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=10" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 10 页</span><span data-ai-lang="en" lang="en">Press kit · p. 10</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="control.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></a><a class="" href="thermal.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

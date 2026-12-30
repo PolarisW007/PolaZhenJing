@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "inventory_sha256": "6941277712a327a23a72aab7dc34fd55345e4d9d8cbd9925e073aa7bb0afa539",
+  "inventory_sha256": "92fe70b2a34ab92e1b267560f7f8ee89d0a445e010ed24c11aefcefa4d039fbc",
   "profile_id": "9153b569014f93cd818aa5de8944092d28b0d32ed2582ed736293270022551df",
   "profile": {
     "model": "speech-2.8-turbo",
@@ -30,10 +30,10 @@
       "male": "English_Trustworth_Man"
     }
   },
-  "requests": 12856,
-  "input_characters": 519220,
-  "estimated_usd": "31.1532",
-  "conservative_reservation_usd": "39.26244",
+  "requests": 12934,
+  "input_characters": 521730,
+  "estimated_usd": "31.3038",
+  "conservative_reservation_usd": "39.4536",
   "network_requests": 0,
   "limits": "Local reservations cannot enforce a provider-side hard spending cap. Unknown outcomes are never automatically retried.",
   "pricing_source": "https://platform.minimax.io/docs/pricing/overview",

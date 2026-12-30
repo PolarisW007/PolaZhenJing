@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="S63 的两列气缸之间装着两台涡轮增压器。看八个活塞如何驱动曲轴，气门升程与正时怎样调节。">
+  <title>BMW M5 F90 · 发动机本体 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Engine internals · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html" aria-current="page"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#layout"><span data-ai-lang="zh" lang="zh-CN">S63 的两列气缸与涡轮</span><span data-ai-lang="en" lang="en">Two banks, two turbos</span></a></li><li><a href="#crank"><span data-ai-lang="zh" lang="zh-CN">从一个气缸看到整根曲轴</span><span data-ai-lang="en" lang="en">From one cylinder to the crankshaft</span></a></li><li><a href="#timing"><span data-ai-lang="zh" lang="zh-CN">气门什么时候开，开多大</span><span data-ai-lang="en" lang="en">When and how far the valves open</span></a></li><li><a href="#fuel"><span data-ai-lang="zh" lang="zh-CN">供油、缸内直喷和点火</span><span data-ai-lang="en" lang="en">Fuel supply, direct injection and ignition</span></a></li><li><a href="#lubrication"><span data-ai-lang="zh" lang="zh-CN">轴瓦油膜怎样维持</span><span data-ai-lang="en" lang="en">Maintaining the bearing oil film</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 02</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">八个活塞怎样把燃烧压力变成扭矩？</span><span data-ai-lang="en" lang="en">How do eight pistons turn combustion pressure into torque?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">燃烧室 → 活塞销 → 连杆 → 曲柄销 → 曲轴 → 驱动盘</span><span data-ai-lang="en" lang="en">Chamber → wrist pin → connecting rod → crankpin → crankshaft → flexplate</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">排量</span><span data-ai-lang="en" lang="en">Displacement</span></dt><dd>4,395 cm³</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">缸径 × 行程</span><span data-ai-lang="en" lang="en">Bore × stroke</span></dt><dd>89.0 × 88.3 mm</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">压缩比</span><span data-ai-lang="en" lang="en">Compression ratio</span></dt><dd>10.0 ∶ 1</dd></div></dl>
+        <a class="text-cta" href="index.html?system=engine#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="layout"><span class="sec-no">02.01</span> <span data-ai-lang="zh" lang="zh-CN">S63 的两列气缸与涡轮</span><span data-ai-lang="en" lang="en">Two banks, two turbos</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">从车头看，前舱中央的 S63 V8 沿车长方向安装，两列气缸各四个。进气从两列外侧进入，排气朝 V 形夹角内侧汇集，两台涡轮增压器也在夹角内。这种布局缩短了高温废气到涡轮的路径，热量集中在中央，隔热和冷却尤其重要。</span><span data-ai-lang="en" lang="en">The longitudinal S63 V8 has four cylinders per bank. Intake air enters from the outer sides. Exhaust flows inward to two turbos nestled in the V. Short hot-gas paths help response but concentrate heat in the valley, making shielding and cooling important.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287042.jpg" data-zoom>
+        <img src="media/P90287042.jpg" width="800" height="533" alt="原厂发动机舱。先找左右进气通道，涡轮位于中央覆盖件下方。" data-alt-en="Factory engine bay. Look for the intake paths on each side. The turbos are beneath the central covers." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">原厂发动机舱。先找左右进气通道，涡轮位于中央覆盖件下方。</span><span data-ai-lang="en" lang="en">Factory engine bay. Look for the intake paths on each side. The turbos are beneath the central covers.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/a8c453e1-667e-49f1-b620-8eb480f24931/P90287042_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287042 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="crank"><span class="sec-no">02.02</span> <span data-ai-lang="zh" lang="zh-CN">从一个气缸看到整根曲轴</span><span data-ai-lang="en" lang="en">From one cylinder to the crankshaft</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">压缩行程末段，火花塞点燃混合气。气体膨胀推活塞下行，活塞销把力传给连杆小头。大头套在偏心的曲柄销上，沿切线方向的分力产生转矩。主轴承支撑旋转的曲轴，末端驱动盘把转矩送到液力变矩器。四冲程循环跨 720°，八缸均匀点火的间隔为 720° ÷ 8 = 90°。</span><span data-ai-lang="en" lang="en">Near the end of compression, the spark plug ignites the charge. Expansion forces the piston down. The wrist pin loads the small end of the rod. At the offset crankpin, the tangential force produces torque. Main bearings support the shaft. The flexplate drives the converter. Eight evenly spaced firing events in a 720° cycle are 90° apart.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-v8.webp" data-zoom>
+        <img src="media/m-lesson-v8.webp" width="1010" height="652" alt="在课堂中切到单缸，再恢复八缸，观察连杆大头如何绕主轴线运动。" data-alt-en="Switch between one and eight cylinders to see the rod big ends orbit the main axis." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">在课堂中切到单缸，再恢复八缸，观察连杆大头如何绕主轴线运动。</span><span data-ai-lang="en" lang="en">Switch between one and eight cylinders to see the rod big ends orbit the main axis.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="timing"><span class="sec-no">02.03</span> <span data-ai-lang="zh" lang="zh-CN">气门什么时候开，开多大</span><span data-ai-lang="en" lang="en">When and how far the valves open</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">正时链条让凸轮轴与曲轴保持相位关系。四冲程中曲轴转两圈，凸轮轴转一圈。Double-VANOS 调整进、排气凸轮轴相位，使气门开闭时刻前移或后移。VALVETRONIC 改变进气门升程，调节每次吸入的空气量。</span><span data-ai-lang="en" lang="en">A timing chain synchronizes crankshaft and camshafts. A camshaft turns once per two crank revolutions. Double-VANOS varies intake and exhaust cam phase. VALVETRONIC changes intake valve lift to meter the air entering the cylinders.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="../AutoIndustry/assets/atlas/m-engine.webp" data-zoom>
+        <img src="../AutoIndustry/assets/atlas/m-engine.webp" width="1000" height="636" alt="透过上部覆盖件观察凸轮轴与左右气缸列的相对位置。" data-alt-en="Look through the covers at the camshafts and the two cylinder banks." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">透过上部覆盖件观察凸轮轴与左右气缸列的相对位置。</span><span data-ai-lang="en" lang="en">Look through the covers at the camshafts and the two cylinder banks.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="fuel"><span class="sec-no">02.04</span> <span data-ai-lang="zh" lang="zh-CN">供油、缸内直喷和点火</span><span data-ai-lang="en" lang="en">Fuel supply, direct injection and ignition</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">低压泵把汽油从油箱送往高压泵。高压油轨向喷油器供油，首发规格的最高喷射压力为 350 bar，实际压力随工况变化。发动机控制单元依据曲轴位置和负荷安排喷油与点火。爆震传感器反馈燃烧振动，供控制器修正点火时刻。</span><span data-ai-lang="en" lang="en">An in-tank pump supplies the high-pressure pumps and rails. Maximum injection pressure is 350 bar on the launch engine and varies with demand. Engine management uses crank position and load to schedule injection and spark. Knock feedback allows timing adjustments.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90273022.jpg" data-zoom>
+        <img src="media/P90273022.jpg" width="800" height="533" alt="两列气缸共用一根曲轴。喷油器与点火线圈装在各自气缸对应的位置。" data-alt-en="Both banks share one crankshaft. Each cylinder has its own injector and ignition coil." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">两列气缸共用一根曲轴。喷油器与点火线圈装在各自气缸对应的位置。</span><span data-ai-lang="en" lang="en">Both banks share one crankshaft. Each cylinder has its own injector and ignition coil.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/5cc4f646-c51d-48c6-8b8e-7aa59d02ab90/P90273022_highRes_the-new-bmw-m5-08-20" target="_blank" rel="noopener noreferrer">BMW Group · P90273022 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="lubrication"><span class="sec-no">02.05</span> <span data-ai-lang="zh" lang="zh-CN">轴瓦油膜怎样维持</span><span data-ai-lang="en" lang="en">Maintaining the bearing oil film</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">机油由集油区经吸油口进入可变流量油泵，经过滤清器和油道到达主轴承等用油点。旋转的轴颈把油带入收敛间隙，形成承载油膜。活塞冷却喷嘴把油喷向活塞背面，回油重新汇入油底壳。油泵根据需求调节供油量，减少不必要的泵送损耗。</span><span data-ai-lang="en" lang="en">The variable oil pump draws from the sump and feeds the filter, galleries and bearings. A rotating journal draws oil into a converging gap to build a supporting film. Jets cool the piston undersides. Oil drains back to the sump and pump output follows demand.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-oil.webp" data-zoom>
+        <img src="media/m-lesson-oil.webp" width="1010" height="652" alt="高亮线条表示机油流向。颜色只用来区分路径。" data-alt-en="Highlighted lines illustrate the oil paths. Colors distinguish the branches." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">高亮线条表示机油流向。颜色只用来区分路径。</span><span data-ai-lang="en" lang="en">Highlighted lines illustrate the oil paths. Colors distinguish the branches.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=4" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 4 页</span><span data-ai-lang="en" lang="en">Press kit · p. 4</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="body.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></a><a class="" href="transmission.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>

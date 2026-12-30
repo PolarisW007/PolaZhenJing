@@ -1,6 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id), all=(q,root=document)=>Array.from(root.querySelectorAll(q));
 const {guide:D,speech:audioDB}=window.polaris911;
+const specAssets=new URL('.',document.currentScript.src);
+const photoSrc=file=>new URL(D.images[file].split('/').pop(),specAssets).href;
 const {models,years,sections}=D, rows=sections.flatMap(g=>g.rows);
 const e=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const byID=new Map(rows.map(r=>[r.id,r])), icon=(id,cl='')=>`<svg aria-hidden="true" class="i ${cl}"><use href="#${id}"></use></svg>`;
@@ -82,8 +84,8 @@ function labelPhoto(){const pic=$('art').firstElementChild;if(pic)pic.alt=langua
 function setPhoto(n){
  slide=n;
  const [file,model,z,en,cz,ce]=D.photos[n];
- if($('art').firstElementChild?.getAttribute('src')!==D.images[file]){
-  const pic=new Image();pic.src=D.images[file];$('art').replaceChildren(pic);
+ if($('art').firstElementChild?.src!==photoSrc(file)){
+  const pic=new Image();pic.src=photoSrc(file);$('art').replaceChildren(pic);
  }
  labelPhoto();
  $('photo-title').innerHTML=`<small>${nn(n+1)} / ${nn(D.photos.length)}</small>${words(model)}`;
@@ -345,7 +347,7 @@ function setPlayerState(phase,position,total){
 function getRecording(voice,idx){
  if(!audioDB.voices.includes(voice)||!Number.isInteger(idx)||idx<0||idx>=audioDB.count)return null;
  const file=audioDB.clips[voice][idx];
- return file?'assets/911-specs/'+voice+'/'+file+'.mp3':null;
+ return file?new URL(voice+'/'+file+'.mp3',specAssets).href:null;
 }
 function setNarrator(value,store=true){
  if(!audioDB.voices.includes(value))return;

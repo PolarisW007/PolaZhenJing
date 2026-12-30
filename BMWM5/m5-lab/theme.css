@@ -3,6 +3,9 @@
  --shadow:0 5px 22px #1638690d,0 1px 4px #172e540a;
  font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif
 }
+html.inline-book #webgl canvas{touch-action:pan-y!important}
+.zoom-tip::before{content:'滚轮缩放'}
+html.inline-book .zoom-tip::before{content:'＋ / − 缩放'}
 button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#1680dd}
 #space{background:radial-gradient(ellipse at 48% 39%,#fff 1%,#f5f8fc 50%,#e3e9f1 100%)}
 #space:not(.real) #banner h1{color:#11233d}

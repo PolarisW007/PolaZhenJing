@@ -12,8 +12,10 @@ const output = path.resolve(process.argv[3] || path.join(__dirname, 'inventory.j
 const pages = ['index', 'body', 'engine', 'transmission', 'suspension', 'control', 'electronics', 'thermal', 'cabin', 'appendix'];
 const hash = value => crypto.createHash('sha256').update(value).digest('hex');
 const normalize = value => value.normalize('NFC').replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').trim();
-const sourceFiles = [...pages.map(name => `${name}.html`), ...pages.map(name => `assets/i18n/${name}.en.js`), 'assets/language.js', 'assets/reader.js', 'assets/reader.css', 'assets/language.css', 'assets/911-specs/guide.js'];
-const fingerprints = () => Object.fromEntries(sourceFiles.map(name => [name, hash(fs.readFileSync(path.join(site, name)))]));
+const topic = path.resolve(site, '../Porsche911');
+const sourceFiles = [...pages.map(name => `Porsche911/${name}.html`), ...pages.map(name => `assets/i18n/${name}.en.js`), 'assets/language.js', 'assets/reader.js', 'assets/reader.css', 'assets/language.css', 'assets/911-specs/guide.js'];
+const sourcePath = name => name.startsWith('Porsche911/') ? path.join(topic, path.basename(name)) : path.join(site,name);
+const fingerprints = () => Object.fromEntries(sourceFiles.map(name => [name, hash(fs.readFileSync(sourcePath(name)))]));
 const before = fingerprints();
 const guideSource = fs.readFileSync(path.join(site, 'assets/911-specs/guide.js'), 'utf8');
 assert(guideSource.startsWith('window.polaris911 = '));
@@ -45,8 +47,10 @@ const server = http.createServer((req, res) => {
   try {
     if (req.method !== 'GET') { res.writeHead(405).end(); return; }
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    const file = path.resolve(site, '.' + pathname);
-    if (!file.startsWith(site + path.sep) || !fs.statSync(file).isFile()) { res.writeHead(404).end(); return; }
+    const reader = pathname.startsWith('/Porsche911/');
+    const root = reader ? topic : site;
+    const file = path.resolve(root, '.' + pathname.replace(/^\/(AutoIndustry|Porsche911)\//, '/'));
+    if (!file.startsWith(root + path.sep) || !fs.statSync(file).isFile()) { res.writeHead(404).end(); return; }
     res.setHeader('Content-Type', mime[path.extname(file)] || 'application/octet-stream');
     res.setHeader('Cache-Control', 'no-store');
     const stream = fs.createReadStream(file);
@@ -62,6 +66,8 @@ async function main() {
   const browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+    // This inventory covers the illustrated reading text. The interactive lab has its own controls.
+    await page.route('**/911-lab/**', route => route.fulfill({contentType:'text/html',body:'<!doctype html>'}));
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const entries = new Map();
@@ -81,12 +87,12 @@ async function main() {
     };
     const segments = new Intl.Segmenter('en-US', { granularity: 'sentence' });
     for (const name of pages) {
-      const response = await page.goto(`${base}${name}.html?lang=en`, { waitUntil: 'domcontentloaded' });
+      const response = await page.goto(`${base}Porsche911/${name}.html?lang=en`, { waitUntil: 'domcontentloaded' });
       assert.equal(response.status(), 200);
       await page.waitForFunction(() => document.documentElement.dataset.aiMode === 'en');
       const extracted = await page.evaluate(() => {
-        const selector = 'h1,h2,h3,h4,p,li,td,th';
-        const excluded = 'nav,.sidebar,.hero-actions,script,style,noscript,[aria-hidden="true"],[data-ai-lang="zh"]';
+        const selector = 'h1,h2,h3,h4,p,li,td,th,dt,dd';
+        const excluded = 'nav,.sidebar,.workshop,.topic-variant,.topic-actions,.inline-links,.hero-actions,script,style,noscript,[aria-hidden="true"],[data-ai-lang="zh"]';
         const blocks = [];
         const skipped = [];
         let visibleTextNodes = 0;

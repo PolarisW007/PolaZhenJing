@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="熾駒 Polaris">
+  <meta name="description" content="液力变矩器、八挡行星齿轮机构、M xDrive 分动箱和主动式 M 差速器依次承担不同任务。">
+  <title>BMW M5 F90 · 传动系统 · PolaZhenjing</title>
+  <link rel="stylesheet" href="../AutoIndustry/assets/reader.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/language.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/workshop.css">
+  <link rel="stylesheet" href="../AutoIndustry/assets/atlas.css">
+  <script>window.atlasEnglishTitle = "BMW M5 F90 · Drivetrain · PolaZhenjing";</script>
+  <script defer src="../AutoIndustry/assets/language.js"></script>
+  <script defer src="../AutoIndustry/assets/atlas.js"></script>
+  <script defer src="../AutoIndustry/assets/reader.js"></script>
+  <script defer src="reading-map.js"></script>
+  <script defer src="../AutoIndustry/assets/workshop.js"></script>
+</head>
+<body class="atlas chapter">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="../AutoIndustry/index.html"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a href="../Porsche911/index.html">Porsche 911</a><a href="../BMWM5/index.html">BMW M5</a><a class="" href="index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></a></nav>
+</div></header>
+<main id="main-content" class="layout">
+  <div class="reading-shell">
+    <aside class="sidebar">
+      <details class="book-nav" open>
+        <summary><span data-ai-lang="zh" lang="zh-CN">系统目录</span><span data-ai-lang="en" lang="en">Contents</span></summary>
+        <nav><ul><li><a href="body.html"><span class="chapter-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span></a></li><li><a href="engine.html"><span class="chapter-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span></a></li><li><a href="transmission.html" aria-current="page"><span class="chapter-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span></a></li><li><a href="suspension.html"><span class="chapter-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span></a></li><li><a href="control.html"><span class="chapter-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span></a></li><li><a href="electronics.html"><span class="chapter-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span></a></li><li><a href="thermal.html"><span class="chapter-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span></a></li><li><a href="cabin.html"><span class="chapter-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span></a></li></ul></nav>
+      </details>
+      <details class="local-nav">
+        <summary><span data-ai-lang="zh" lang="zh-CN">本章目录</span><span data-ai-lang="en" lang="en">In this chapter</span></summary>
+        <nav><ul><li><a href="#converter"><span data-ai-lang="zh" lang="zh-CN">停车挂挡，发动机为何还能运转</span><span data-ai-lang="en" lang="en">How the engine can idle with a gear engaged</span></a></li><li><a href="#gears"><span data-ai-lang="zh" lang="zh-CN">八个前进挡怎样切换</span><span data-ai-lang="en" lang="en">Selecting eight forward ratios</span></a></li><li><a href="#xdrive"><span data-ai-lang="zh" lang="zh-CN">M xDrive 负责前后轴</span><span data-ai-lang="en" lang="en">M xDrive manages front-to-rear distribution</span></a></li><li><a href="#differential"><span data-ai-lang="zh" lang="zh-CN">主动式 M 差速器负责两个后轮</span><span data-ai-lang="en" lang="en">The Active M Differential acts across the rear axle</span></a></li></ul></nav>
+      </details>
+    </aside>
+    <article class="reader m5-reader">
+      <header>
+        <p class="kicker">BMW M5 &nbsp; / &nbsp; F90 &nbsp; / &nbsp; 03</p>
+        <h1><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></h1>
+        <p class="m5-question"><span data-ai-lang="zh" lang="zh-CN">发动机的扭矩怎样抵达四个车轮？</span><span data-ai-lang="en" lang="en">How does engine torque reach all four wheels?</span></p>
+        <p class="path"><span data-ai-lang="zh" lang="zh-CN">曲轴 → 变矩器 → 八挡变速箱 → 分动箱 → 前后桥 → 半轴</span><span data-ai-lang="en" lang="en">Crankshaft → converter → eight-speed transmission → transfer case → axles → half-shafts</span></p>
+        <dl class="facts"><div><dt><span data-ai-lang="zh" lang="zh-CN">一挡传动比</span><span data-ai-lang="en" lang="en">First gear</span></dt><dd>5.000 ∶ 1</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">六挡传动比</span><span data-ai-lang="en" lang="en">Sixth gear</span></dt><dd>1.000 ∶ 1</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">主减速比</span><span data-ai-lang="en" lang="en">Final drive</span></dt><dd>3.150 ∶ 1</dd></div></dl>
+        <a class="text-cta" href="index.html?system=drive#workshop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">在三维车上定位本系统</span><span data-ai-lang="en" lang="en">Locate this system in 3D</span><span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="m5-unit">
+        <h2 id="converter"><span class="sec-no">03.01</span> <span data-ai-lang="zh" lang="zh-CN">停车挂挡，发动机为何还能运转</span><span data-ai-lang="en" lang="en">How the engine can idle with a gear engaged</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">液力变矩器的泵轮与发动机相连，涡轮连接变速箱输入轴。起步时油液传递扭矩，两轮可以有转速差。导轮改变回流方向，在较大的转速差下帮助增扭。锁止离合器接合后，动力经机械连接传递，减少油液滑差带来的能量损失。</span><span data-ai-lang="en" lang="en">The engine spins the pump wheel. Fluid drives the turbine attached to the transmission input. Slip allows different speeds at launch. The stator redirects returning fluid to help multiply torque at high slip. A lock-up clutch later provides a mechanical path that reduces fluid losses.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-shift.webp" data-zoom>
+        <img src="media/m-lesson-shift.webp" width="1010" height="652" alt="变矩器位于发动机和行星齿轮组之间。这里的涡轮靠油液带动。" data-alt-en="The converter sits between engine and planetary sets. Fluid drives this turbine." fetchpriority="high">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">变矩器位于发动机和行星齿轮组之间。这里的涡轮靠油液带动。</span><span data-ai-lang="en" lang="en">The converter sits between engine and planetary sets. Fluid drives this turbine.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="gears"><span class="sec-no">03.02</span> <span data-ai-lang="zh" lang="zh-CN">八个前进挡怎样切换</span><span data-ai-lang="en" lang="en">Selecting eight forward ratios</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">M Steptronic 通过离合器和制动器改变行星齿轮机构中各元件的连接与约束。控制单元驱动电磁阀调节油压，完成接合与释放。Drivelogic 提供三套换挡程序。以锁止后输入 3,000 r/min 为例，一挡输出 600 r/min，六挡输出 3,000 r/min，八挡约 4,688 r/min，均为主减速前的轴速。</span><span data-ai-lang="en" lang="en">The M Steptronic applies clutches and brakes to connect or hold planetary members. Solenoids meter hydraulic pressure. Drivelogic offers three shift programs. At 3,000 rpm input with lock-up, output before the final drive is 600 rpm in first, 3,000 in sixth and about 4,688 in eighth.</span></p>
+        <figure class="chapter-figure photograph">
+      <a class="figure-media" href="media/P90287021.jpg" data-zoom>
+        <img src="media/P90287021.jpg" width="800" height="533" alt="原厂换挡杆。观察挡位标记，再用课堂里的转速控制比较各挡输出。" data-alt-en="The production selector. Use the lesson controls to compare output speeds at a given input." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">原厂换挡杆。观察挡位标记，再用课堂里的转速控制比较各挡输出。</span><span data-ai-lang="en" lang="en">The production selector. Use the lesson controls to compare output speeds at a given input.</span> <small><a href="https://newsroom.bmwgroup.com/global/asset/ec5312cc-c15b-4c4f-8120-9607a8280d50/P90287021_highRes_the-new-bmw-m5-11-20" target="_blank" rel="noopener noreferrer">BMW Group · P90287021 <span aria-hidden="true">↗</span></a></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="xdrive"><span class="sec-no">03.03</span> <span data-ai-lang="zh" lang="zh-CN">M xDrive 负责前后轴</span><span data-ai-lang="en" lang="en">M xDrive manages front-to-rear distribution</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">动力从变速箱进入分动箱。后桥有直接传动路径，分动箱内的多片离合器调节通向前桥的扭矩。控制器综合车轮转速、驾驶请求和车身状态改变压紧力。车辆起动时默认 4WD、DSC 开启。2WD 仅在 DSC 关闭的配置中提供，四驱时也没有恒定的前后分配比例。</span><span data-ai-lang="en" lang="en">The transfer case has a direct rear drive path. A multi-plate clutch regulates torque to the front in response to wheel speeds, driver input and vehicle motion. The car starts in 4WD with DSC on. 2WD is only available with DSC off. The AWD split varies with conditions.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-drive.webp" data-zoom>
+        <img src="media/m-lesson-drive.webp" width="1010" height="652" alt="沿变速箱输出端找到分支。短支路向前，长传动轴通往后桥。" data-alt-en="Trace the branch after the transmission. The shorter branch runs forward and the long shaft reaches the rear." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">沿变速箱输出端找到分支。短支路向前，长传动轴通往后桥。</span><span data-ai-lang="en" lang="en">Trace the branch after the transmission. The shorter branch runs forward and the long shaft reaches the rear.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+<section class="m5-unit">
+        <h2 id="differential"><span class="sec-no">03.04</span> <span data-ai-lang="zh" lang="zh-CN">主动式 M 差速器负责两个后轮</span><span data-ai-lang="en" lang="en">The Active M Differential acts across the rear axle</span></h2>
+        <p><span data-ai-lang="zh" lang="zh-CN">转弯时，外侧后轮走得更远，差速齿轮允许它转得更快。两侧附着能力相差较大时，电子控制的离合器可增加锁止程度，限制左右轮转速差。原厂给出的 0–100% 表示锁止作用范围。即使完全锁止，两轮等速也不意味着各自承受相同扭矩。</span><span data-ai-lang="en" lang="en">In a turn, the outside rear wheel travels farther and rotates faster. A controlled clutch can restrict the difference when available grip is uneven. BMW’s 0–100% figure describes locking action. Equal wheel speeds under full lock can still coexist with unequal wheel torque.</span></p>
+        <figure class="chapter-figure rendering">
+      <a class="figure-media" href="media/m-lesson-diff.webp" data-zoom>
+        <img src="media/m-lesson-diff.webp" width="1010" height="652" alt="后桥中央为差速器，左右半轴经等速万向节带动车轮。" data-alt-en="The differential sits between two half-shafts whose CV joints accommodate suspension motion." loading="lazy">
+      </a>
+      <figcaption><span data-ai-lang="zh" lang="zh-CN">后桥中央为差速器，左右半轴经等速万向节带动车轮。</span><span data-ai-lang="en" lang="en">The differential sits between two half-shafts whose CV joints accommodate suspension motion.</span> <small><span data-ai-lang="zh" lang="zh-CN">三维结构示意</span><span data-ai-lang="en" lang="en">Workshop illustration</span></small></figcaption>
+    </figure>
+      </section>
+      <div class="references inline-links"><strong>BMW Group</strong><a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">原厂规格表</span><span data-ai-lang="en" lang="en">Technical data</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf#page=5" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">技术说明 · 第 5 页</span><span data-ai-lang="en" lang="en">Press kit · p. 5</span> <span aria-hidden="true">↗</span></a><a href="https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">发布资料与图片</span><span data-ai-lang="en" lang="en">Press materials</span> <span aria-hidden="true">↗</span></a></div>
+      <nav class="chapter-pagination" aria-label="前后章节"><a class="" href="engine.html"><small><span data-ai-lang="zh" lang="zh-CN">上一章</span><span data-ai-lang="en" lang="en">Previous</span></small><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></a><a class="" href="suspension.html"><small><span data-ai-lang="zh" lang="zh-CN">下一章</span><span data-ai-lang="en" lang="en">Next</span></small><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></a></nav>
+    </article>
+  </div>
+</main>
+<footer class="page-footer"><span class="byline">熾駒 Polaris</span><span>BMW M5 &nbsp; / &nbsp; F90</span><a href="#main-content">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" aria-label="大图预览">
+  <button class="close-viewer" type="button" aria-label="关闭大图">×</button>
+  <img alt="">
+  <p class="viewer-caption"></p>
+</dialog>
+</body>
+</html>
