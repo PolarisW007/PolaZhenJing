@@ -62,7 +62,7 @@ async () => {
   // The painted panel has one perimeter and no interior holes. Check the
   // topology and the actual triangles in both former inlet regions.
   const hood=by.hood.units[0].parts.find(m=>m.name.startsWith('hood__'))
-  check(hood&&hood.userData.mat.color.getHexString()==='91908b','C28 finish')
+  check(hood&&hood.userData.mat.color.getHexString()==='15191f','475 finish')
   const geo=hood.geometry,idx=geo.index.array,pos=geo.attributes.position
   const edges=new Map(),border=new Map()
   for(let i=0;i<idx.length;i+=3){
@@ -99,7 +99,7 @@ async () => {
     check(hits.length&&hits[0].point.y>.816,'missing bonnet at '+x+','+z)
     samples++
   }
-  result.bonnet={boundaries:1,samples,paint:'C28'}
+  result.bonnet={boundaries:1,samples,paint:'475'}
   const fixedCounts={bore:8,piston:8,rod:8,pin:8,cam:4,camLobe:32,crankpin:4,intakeValve:16,exhaustValve:16,
     sparkPlug:8,injector:8,turbo:2,turbine:2,impeller:2,intercooler:2,door:4,rim:4,tire:4,
     rotor:4,caliper:4,brakePiston:14,pad:8,guidePin:4,parkingMotor:2,transfer:1,transferChain:1,axle:4}

@@ -118,14 +118,14 @@ def desktop(browser, url, evidence):
     page.wait_for_selector('.partTitle')
     c('back')
     c('colors')
-    assert page.locator('[data-act="color:7"] svg').count()==1
-    assert '多宁顿灰' in page.locator('[data-act="color:7"]').get_attribute('title')
-    for n in (1, 2, 3, 4, 5, 6, 0, 7):
-        c('color:' + str(n))
-        if n!=7:
-            assert f'paint={n}' in page.url
-        else:
-            assert 'paint=' not in page.url
+    finishes = ['475', 'C1K', 'C28', '300', 'B41', 'C17', 'C2Y', 'C3Z', 'C47', 'P80']
+    assert page.locator('[data-paint]').evaluate_all('(els) => els.map(el => el.dataset.paint)') == finishes
+    selected = page.locator('[data-paint][aria-pressed="true"]')
+    assert '宝石青' in selected.get_attribute('title') and selected.get_attribute('data-paint') == '475'
+    for code in finishes[1:] + finishes[:1]:
+        c('color:' + code)
+        assert selected.get_attribute('data-paint') == code
+        assert ('paint=' not in page.url) if code == '475' else (f'paint={code}' in page.url)
     c('collapse')
     c('parts')
     for name in ('hood','door','rearDoor','trunk','window','flap','park','lights'):
@@ -417,16 +417,16 @@ def progressive(browser, evidence):
             assert 0<offset<=196608,requested
             snap('fast')
             c('colors')
-            c('color:0')
+            c('color:C1K')
             c('collapse')
             c('parts')
             c('toggle:hood')
             c('collapse')
-            assert 'paint=0' in p.url and 'open=hood' in p.url
+            assert 'paint=C1K' in p.url and 'open=hood' in p.url
             snap('fast-hood')
             allow.set()
             p.wait_for_selector('canvas[data-model=fine]',timeout=25000)
-            assert 'paint=0' in p.url and 'open=hood' in p.url
+            assert 'paint=C1K' in p.url and 'open=hood' in p.url
             snap('refined-hood')
             assert len(requested)==3,requested
             p.wait_for_function("""async()=>!!(await (await caches.open('pola-m5-shell')).keys())
@@ -435,7 +435,7 @@ def progressive(browser, evidence):
             ready(p)
             p.wait_for_selector('canvas[data-model=fine]')
             assert len(requested)==3,requested
-            assert 'open=hood' in p.url and 'paint=0' in p.url
+            assert 'open=hood' in p.url and 'paint=C1K' in p.url
             return {'resumedFrom':offset,'startupBytes':len(start),'preservedView':True,'cachedReload':True}
         finally:
             allow.set()

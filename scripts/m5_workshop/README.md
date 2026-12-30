@@ -9,7 +9,7 @@
 - 作为 PolaZhenJing 子目录使用时，入口是 `/PolaZhenjing/AutoIndustry/m5-lab/index.html`。站点只需静态文件服务。无需数据库、API 密钥、外部页面嵌入或模型推理服务。
 - 浏览器内保存收藏和已答对的课程。本机文件与网站的存储空间相互独立。关闭浏览器的本地存储会影响进度保存。
 
-默认车漆为多宁顿灰金属漆（C28）。用左下角的调色盘切换八种颜色。`#paint=0` 仍对应滨海蓝。`#view=top` 查看封闭机盖，`#open=hood` 打开发动机舱。
+默认车漆为宝石青（475）。用调色盘切换十种颜色。`#paint=C1K` 与旧链接 `#paint=0` 均对应滨海湾蓝。`#view=top` 查看封闭机盖，`#open=hood` 打开发动机舱。
 
 ## 操作路线
 
@@ -62,7 +62,7 @@ python3 scripts/m5_workshop/check.py --offline BMW-M5-F90.html --evidence m5-che
 
 ## 模型和口径
 
-- 原始车身及座舱为 [RES1N 的 2018 BMW M5 F90](https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留原作者和来源元数据。派生版本做了分组、缩放、轴距与轮距对齐、材质重建、重贴图、网格精简和活动部件拆分。保留素材轮圈。用 `factory_hood.py` 重新铺设封闭的 F90 机盖曲面，增加内侧加强结构。默认车漆为[多宁顿灰](https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/m-series/pdf/M5_F90_%E9%85%8D%E7%BD%AE%E8%A1%A8_Q2-%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1649322007191.pdf#page=8)（[Donington Grey Metallic，C28](https://www.press.bmwgroup.com/canada/article/attachment/T0276857EN/399021#page=4)）的屏幕近似，环境光会影响呈色。
+- 原始车身及座舱为 [RES1N 的 2018 BMW M5 F90](https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留原作者和来源元数据。派生版本做了分组、缩放、轴距与轮距对齐、材质重建、重贴图、网格精简和活动部件拆分。保留素材轮圈。用 `factory_hood.py` 重新铺设封闭的 F90 机盖曲面，增加内侧加强结构。默认车漆为[宝石青](https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240202/F90_M5_0722.pdf.asset.1706869065879.pdf#page=8)（[Black Sapphire Metallic，475](https://www.press.bmwgroup.com/canada/article/attachment/T0276857EN/399021#page=4)）。加载器会在首帧应用所选漆面。十种颜色是屏幕近似值，受环境光、材质与显示设备影响。
 - 已包含处理好的两档 GLB，无需重新转换。若需从头重建，可使用[固定版本的源 GLB](https://raw.githubusercontent.com/adityarajwaini-commits/BMW-3D_MODEL/884b26d971941edd728ee6e2a8b0fc7af989e9c4/public/models/bmw.glb)。转换脚本先检查 SHA-256 为 `70fdb8224e77a8c73f191b35a98e03b2bf7d518d095b68fd042c219c3961b809`，其他版本的网格编号可能不同。另装 NumPy 2.3.5、Pillow 13.0.0 和 meshoptimizer 0.25.0，将其置于脚本可见的模块目录后执行 `python3 scripts/m5_workshop/prepare_shell.py SOURCE.glb AutoIndustry/m5-lab`。
 - 交互框架、场景素材和公共界面资源来自 PolaZhenJing 现有汽车工坊。Three.js、Lucide 的许可文本随 `vendor` 和离线文件提供。[Poly Haven](https://polyhaven.com/) 的 Shanghai Bund、Victoria Sunset、Sunny Country Road、Asphalt 02 为 CC0。
 - 车型资料来自 [BMW 首发说明](https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260722114152244)、[原厂数据表](https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf)、[技术说明](https://newsroom.bmwgroup.com/global/download/c12295cd-e38a-483d-a584-a1cfa07138a8/20260722114123264-776.pdf)、[北美发布资料中的制动器尺寸](https://newsroom.bmwgroup.com/americas/the-all-new-2018-bmw-m5-the-quintessential-high-performance-sedan)和 [ZF 八速变速箱](https://www.zf.com/products/en/cars/products_64238.html)。站点使用 600 PS 的公制口径。

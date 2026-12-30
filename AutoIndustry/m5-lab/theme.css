@@ -41,8 +41,51 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#1680dd}
 .specList dt{color:#5b6e86}
 .specList dd{color:#143361;font-weight:540}
 #readout{color:#16385f;max-width:100%;text-align:center;white-space:normal}
-#extra .paints{gap:6px}
-#extra .paints button{width:clamp(21px,6.4vw,28px);height:clamp(21px,6.4vw,28px);flex-shrink:0}
+main:has(#paintPanel:not([hidden])) #rail{display:none}
+#paintPanel{width:var(--rail);flex:none;display:flex;flex-direction:column;min-height:0;background:#fff;border-right:1px solid var(--line);padding:0 12px 14px}
+.paintHeader{display:flex;align-items:center;gap:6px;padding:17px 4px 13px 8px;flex:none}
+.paintHeader strong{font-size:16px;letter-spacing:.02em}
+.paintHeader output{display:none}
+.paintHeader .icon{width:32px;height:32px;margin-left:auto;border-radius:9px}
+.paintHeader .icon:hover{background:#eef4fa}
+.paintGrid{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;overflow:auto;overscroll-behavior:contain;min-height:0;scrollbar-width:thin;padding:2px}
+.paintGrid button{display:grid;grid-template-columns:31px 1fr auto;width:100%;min-width:0;gap:10px;text-align:left;padding:0 9px;height:clamp(47px,6.5vh,64px);font-size:14px;font-weight:530;border:1px solid transparent;border-radius:11px}
+.paintGrid button:hover{background:#f2f5fa}
+.paintGrid button[aria-pressed=true]{background:#eaf3ff;color:#064a9a;border-color:#c4dcf9}
+.paintGrid button:focus-visible{outline-offset:-2px}
+.paintGrid b{font-size:12px;color:#667993;font-variant-numeric:tabular-nums;font-weight:570}
+.paintGrid button[aria-pressed=true] b{color:#064a9a}
+.paintGrid span{white-space:normal;line-height:1.2}
+.swatch{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;color:white;box-shadow:inset 0 0 0 1px #0f1d3026,inset 1px 1px 2px #fff3,0 1px 3px #12243a1c;background:linear-gradient(145deg,#fff7 1%,#fff0 48%,#0002 50%,#fff1 87%),var(--paint)}
+[data-paint="P80"] .swatch{background:linear-gradient(140deg,#fff3,#0001),var(--paint)}
+[data-paint="300"] .swatch,[data-paint="C2Y"] .swatch,[data-paint="C28"] .swatch{color:#11233d}
+.swatch svg{visibility:hidden}
+[aria-pressed="true"] .swatch svg{visibility:visible;stroke-width:3}
+@media(max-width:1300px){
+ #paintPanel{padding-inline:8px}
+ .paintGrid button{gap:7px;font-size:13px;padding-inline:6px;grid-template-columns:27px 1fr auto}
+ .swatch{width:27px;height:27px}
+}
+@media(max-width:800px) and (orientation:portrait),(max-width:580px){
+ main:has(#paintPanel:not([hidden])){flex-direction:column}
+ main:has(#paintPanel:not([hidden])) #dock{display:none}
+ #paintPanel{width:100%;order:2;border-top:1px solid var(--line);border-right:0;max-height:42%;padding:0 10px calc(8px + env(safe-area-inset-bottom))}
+ .paintHeader{padding:5px 0 4px 6px}
+ .paintHeader strong{font-size:14px}
+ .paintHeader output{display:inline-block;color:var(--green);font-size:12px;padding-left:6px}
+ .paintGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 5px}
+ .paintGrid button{font-size:13px;height:42px;grid-template-columns:25px 1fr auto;gap:6px;padding-inline:6px;border-radius:9px}
+ .paintGrid b{font-size:11px}
+ .swatch{width:25px;height:25px}
+}
+@media(max-width:365px){
+ .paintGrid button{font-size:12px;gap:4px;padding-inline:4px}
+}
+@media(max-width:800px) and (min-width:581px) and (orientation:landscape){
+ main:has(#paintPanel:not([hidden])){flex-direction:row}
+ #paintPanel{width:183px}
+ .paintGrid button{font-size:12px;gap:5px}
+}
 @media(max-width:600px){
  .brand .logo{width:35px;height:23px}
  .labCtrl{margin:7px 0 10px}
@@ -95,3 +138,10 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#1680dd}
 @media(max-width:449px){
  #space:not(.detail):has(.splitMode) .meta{visibility:hidden}
  .splitBar:has(.splitMode) .spread{padding:6px;gap:5px}
+}
+@media(max-width:400px){
+ .paintGrid button[data-paint=C17]{font-size:12px;letter-spacing:-.35px}
+}
+@media(max-width:800px) and (max-height:740px), (orientation:landscape) and (max-height:565px){
+ main:has(#paintPanel:not([hidden])) :is(#weather,#context,#tools,#bottom,.labels,#modes,#banner .meta){display:none}
+}

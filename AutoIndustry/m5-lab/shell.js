@@ -1,9 +1,35 @@
 import * as T from 'three'
 import {define,pi,V,wheel,sideName,wheelName,clip} from './mechanics.js'
-// Preserve paint numbers embedded in shared links to the original seven finishes.
-export const palette=['#0e5899','#e2e6ec','#9e1127','#323b49','#b6b9b4','#102f2a','#151820','#91908b']
-export const paintNames=['滨海蓝','冰川白','酒红','石墨灰','钛银','松林绿','曜石黑','多宁顿灰 · C28']
-export const defaultPaint=7
+// The F90 workshop presents the ten requested finishes in the supplied order.
+// Base colours are sRGB approximations for this studio, not measured paint values.
+export const finishes=[
+ {code:'475',name:'宝石青',en:'Black Sapphire Metallic',hex:'#15191f'},
+ {code:'C1K',name:'滨海湾蓝',en:'Marina Bay Blue Metallic',hex:'#0e5899'},
+ {code:'C28',name:'多宁顿灰',en:'Donington Grey Metallic',hex:'#91908b'},
+ {code:'300',name:'雪山白',en:'Alpine White',hex:'#edeeed',solid:true},
+ {code:'B41',name:'新加坡灰',en:'Singapore Grey Metallic',hex:'#44484d'},
+ {code:'C17',name:'布兰兹哈奇赛道灰',en:'Brands Hatch Grey Metallic',hex:'#636d76'},
+ {code:'C2Y',name:'石青色',en:'Bluestone Metallic',hex:'#869bad'},
+ {code:'C3Z',name:'丹泉石蓝',en:'Tanzanite Blue II Metallic',hex:'#153766'},
+ {code:'C47',name:'蓝晶黑',en:'Azurite Black Metallic',hex:'#101e37'},
+ {code:'P80',name:'磨砂深绿色',en:'Frozen Deep Green Metallic',hex:'#174437',frozen:true}
+]
+export const defaultPaint=finishes[0]
+// Retain old numeric URLs, including the retired burgundy finish.
+const oldCodes=['C1K','300','2','B41','C2Y','P80','475','C28']
+const wine={code:'2',name:'酒红',hex:'#9e1127'}
+export function finishFor(value){
+ const token=(value??'').toString().trim().toUpperCase()
+ const code=/^[0-7]$/.test(token)?oldCodes[Number(token)]:token
+ return code==='2'?wine:finishes.find(f=>f.code===code)||defaultPaint
+}
+export function coat(material,finish){
+ material.color.set(finish.hex)
+ material.metalness=finish.solid?.12:finish.frozen?.49:.61
+ material.roughness=finish.frozen?.52:.22
+ material.clearcoat=finish.frozen?.24:1
+ material.clearcoatRoughness=finish.frozen?.51:.105
+}
 define('engine','open','engine',`
 powerTrim|发动机上部饰罩|Engine top trim|覆盖夹角内高温区域的一部分。移除饰罩就能看到两台增压器和跨缸列歧管。
 towerTrim|发动机舱侧盖|Engine bay side cover|盖住前轮拱内侧的附件和支点，隔开线束与机舱上方的活动件。
@@ -140,7 +166,8 @@ const trunkParts=new Set('deck deckTrim deckLiner bootBadge tailClusterInner tai
 const handParts=new Set(['steeringWheel','paddle','wheelSwitch','hornKey'])
 export function exterior(api,glb){
  const {node,tick,paints,bulbs}=api,groups=new Map(),matCache=new Map()
- const paint=new T.MeshPhysicalMaterial({name:'paint',color:palette[defaultPaint],metalness:.61,roughness:.22,clearcoat:1,clearcoatRoughness:.105,side:T.DoubleSide})
+ const paint=new T.MeshPhysicalMaterial({name:'paint',side:T.DoubleSide})
+ coat(paint,defaultPaint)
  paints.push(paint)
  const handAxis=V(.963,.269,0).normalize()
  function group(id,code){

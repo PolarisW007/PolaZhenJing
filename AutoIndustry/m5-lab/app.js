@@ -1,6 +1,6 @@
 import {comparison,videos,origin,launch,specs,press,museum,brakes,gearbox} from './reference.js'
 import {firing,gears,pistonTravel} from './mechanics.js'
-import {paintNames,defaultPaint} from './shell.js'
+import {finishes,defaultPaint,finishFor} from './shell.js'
 import {studio} from './studio.js'
 import {systems,scenes,views,rearLessons} from './lessons.js'
 import {ic,logo} from './icons.js'
@@ -78,11 +78,38 @@ function navigation(){
  space.classList.toggle('detail',!home)
  space.classList.toggle('inside',ui.view==='seat')
 }
-function hideExtra(){menu='';extra.hidden=true}
+const paintPanel=$('#paintPanel')
+function paintState(){
+ for(const el of paintPanel.querySelectorAll('[data-paint]')){
+  el.setAttribute('aria-pressed',String(el.dataset.paint===color.code))
+ }
+ const current=paintPanel.querySelector('output')
+ if(current)current.textContent=color.name+' · '+color.code
+}
+function hideExtra(){
+ menu='';extra.hidden=true;paintPanel.hidden=true
+ const button=$('[data-act="colors"]')
+ if(button){button.setAttribute('aria-expanded','false');button.classList.remove('selected')}
+}
 function extraMenu(k){
  if(menu===k)return hideExtra()
- menu=k;extra.hidden=false
- extra.innerHTML='<div class="smallTitle">'+(k==='colors'?'车漆颜色':'车身操控')+tool('collapse','x','收起')+'</div>'+(k==='colors'?'<div class="paints">'+stage.palette.map((c,i)=>'<button aria-label="'+paintNames[i]+'" title="'+paintNames[i]+'" data-act="color:'+i+'" style="--paint:'+c+'">'+(i===color?ic('check',17):'')+'</button>').join('')+'</div>':'<div class="switches">'+entries(trigger).map(([j,[ico,txt]])=>btn('toggle:'+j,ico,txt,on(ui[j]))).join('')+btn('reset','rotate-ccw','全复位')+'</div>')
+ hideExtra();menu=k
+ if(k==='colors'){
+  const swatches=finishes.map(f=>{
+   const label=f.name+' · '+f.code
+   return '<button type="button" data-act="color:'+f.code+'" data-paint="'+f.code+'" aria-label="'+label+'" title="'+label+' · '+f.en+'">'+
+    '<i class="swatch" style="--paint:'+f.hex+'">'+ic('check',15)+'</i><span>'+f.name+'</span><b>'+f.code+'</b></button>'
+  })
+  paintPanel.innerHTML='<div class="paintHeader"><strong>车漆颜色</strong><output aria-live="polite"></output>'+tool('collapse','x','收起车漆')+'</div><div class="paintGrid" role="group" aria-label="选择车漆">'+swatches.join('')+'</div>'
+  paintState();paintPanel.hidden=false
+  const button=$('[data-act="colors"]')
+  button.setAttribute('aria-expanded','true');button.classList.add('selected')
+  const selected=paintPanel.querySelector('[aria-pressed="true"]')
+  if(selected){selected.focus({preventScroll:true});selected.scrollIntoView({block:'nearest'})}
+  return
+ }
+ extra.hidden=false
+ extra.innerHTML='<div class="smallTitle">车身操控'+tool('collapse','x','收起')+'</div><div class="switches">'+entries(trigger).map(([j,[ico,txt]])=>btn('toggle:'+j,ico,txt,on(ui[j]))).join('')+btn('reset','rotate-ccw','全复位')+'</div>'
 }
 function chips(arr){
  return '<div class="chips">'+[...new Set(arr)].filter(id=>by[id]).map(id=>btn('part:'+id,null,by[id].name,on(id===ui.id))).join('')+'</div>'
@@ -277,7 +304,7 @@ function qualityMenu(){
 function info(){
  const link=(href,title)=>'<a target="_blank" rel="noopener noreferrer" href="'+href+'">'+title+' ↗</a>'
  const specsList=[['车型','2018 BMW M5 Sedan · F90'],['发动机','4,395 cm³ · 90° V8 双涡轮'],['缸径 × 冲程','89.0 × 88.3 mm'],['最大功率','441 kW（600 PS）'],['峰值扭矩','750 N·m'],['变速箱','8 速 M Steptronic'],['驱动系统','M xDrive · 主动式 M 后桥差速器'],['0–100 km/h','3.4 秒'],['尺寸','4,965 × 1,903 × 1,473 mm'],['轴距','2,982 mm'],['标准轮胎','前 275/40 ZR19 · 后 285/40 ZR19']]
- openDialog('info','拆开 M5','BMW M5 · F90 首发标准版 · 熾駒 Polaris','<div class="guide"><h3>从整车到零件</h3><p>拖动旋转，滚轮或双指缩放。点击车身或标注选取零件，切到「定位」「单件」「分解」查看。整车拆解时可选择「按总成」或「逐件」，拖动间距滑块就能比较装回前后的位置。拆下零件后，可以继续选择下层零件，或撤销移除。</p><p>按 / 搜索中英文名称。空格暂停或继续演示，Esc 返回。收藏和答题进度保存在当前浏览器。</p><h3>试一试</h3><p>试车时切换透视，观察传动轴和车轮。夜景可以对比远近光，颠簸路可以改变减速带高度。在做功课单看 1 号缸，或按点火顺序逐缸定位。在增压课放大同轴叶轮，在换挡课调节输入转速，在制动与悬架课切换前后轮。</p><div class="twins">'+btn('scene:v8','engine','看八缸做功')+btn('scene:drive','gears','看四驱分流')+'</div><h3>原厂参数</h3><dl class="specList">'+specsList.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><h3>模型与范围</h3><p>本工坊按八个系统组织 '+parts.length+' 类部件、'+(stage?.units.length||0)+' 个可选位置。一个位置可以代表一个总成或一组同类零件。数量只统计当前三维模型。</p><p>外形和座舱使用 Res1n 的 BMW M5 F90 模型，拆分了车身、车门、座舱、灯具和车轮，校准轴距和轮距，重建材质并生成轻量版。机盖按 F90 的封闭式外形重建。默认车漆模拟多宁顿灰金属漆（C28），轮辐和部分饰件保留车模造型。</p><p>机件按 F90 架构重新建模。用原厂规格计算冲程、排量和传动比。内部尺寸、齿轮组约束、气门时序、管线和驾驶响应为原理示意。演示放慢了运动并放大局部间隙，不能用作维修装配图或零件订购清单。</p><h3>宝马技术资料与实车视频</h3><div class="refList">'+[link(launch,'BMW Group · F90 首发资料'),link(specs,'M5 原厂规格表'),link(press,'整车技术说明'),link(brakes,'BMW USA · 制动器尺寸'),link(gearbox,'ZF · 八速自动变速箱'),link(museum,'BMW M · M5 F90'),link('https://www.press.bmwgroup.com/canada/article/attachment/T0276857EN/399021#page=4','BMW · 原厂漆色与色号'),link(videos[11][1],'M xDrive 英文动画'),link(videos[5][1],'座舱实拍'),link(videos[6][1],'车身外观实拍')].join('')+'</div><h3>制作与署名</h3><p>'+link(origin,'Res1n · BMW M5 F90')+'　'+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'<br>车身与座舱模型经分组、缩放、简化和材质调整。三维交互沿用 PolaZhenJing 汽车工坊框架。</p><p>'+link('https://threejs.org/','Three.js')+'　'+link('https://lucide.dev/license','Lucide')+'　'+link('https://polyhaven.com/','Poly Haven')+'<br>环境与路面使用 Shanghai Bund、Victoria Sunset、Sunny Country Road、Asphalt 02（CC0）。</p></div>')
+ openDialog('info','拆开 M5','BMW M5 · F90 首发标准版 · 熾駒 Polaris','<div class="guide"><h3>从整车到零件</h3><p>拖动旋转，滚轮或双指缩放。点击车身或标注选取零件，切到「定位」「单件」「分解」查看。整车拆解时可选择「按总成」或「逐件」，拖动间距滑块就能比较装回前后的位置。拆下零件后，可以继续选择下层零件，或撤销移除。</p><p>按 / 搜索中英文名称。空格暂停或继续演示，Esc 返回。收藏和答题进度保存在当前浏览器。</p><h3>试一试</h3><p>试车时切换透视，观察传动轴和车轮。夜景可以对比远近光，颠簸路可以改变减速带高度。在做功课单看 1 号缸，或按点火顺序逐缸定位。在增压课放大同轴叶轮，在换挡课调节输入转速，在制动与悬架课切换前后轮。</p><div class="twins">'+btn('scene:v8','engine','看八缸做功')+btn('scene:drive','gears','看四驱分流')+'</div><h3>原厂参数</h3><dl class="specList">'+specsList.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><h3>模型与范围</h3><p>本工坊按八个系统组织 '+parts.length+' 类部件、'+(stage?.units.length||0)+' 个可选位置。一个位置可以代表一个总成或一组同类零件。数量只统计当前三维模型。</p><p>外形和座舱使用 Res1n 的 BMW M5 F90 模型，拆分了车身、车门、座舱、灯具和车轮，校准轴距和轮距，重建材质并生成轻量版。机盖按 F90 的封闭式外形重建。默认车漆模拟宝石青金属漆（475），调色盘提供十种 F90 车漆。漆色随环境光变化，轮辐和部分饰件保留车模造型。</p><p>机件按 F90 架构重新建模。用原厂规格计算冲程、排量和传动比。内部尺寸、齿轮组约束、气门时序、管线和驾驶响应为原理示意。演示放慢了运动并放大局部间隙，不能用作维修装配图或零件订购清单。</p><h3>宝马技术资料与实车视频</h3><div class="refList">'+[link(launch,'BMW Group · F90 首发资料'),link(specs,'M5 原厂规格表'),link(press,'整车技术说明'),link(brakes,'BMW USA · 制动器尺寸'),link(gearbox,'ZF · 八速自动变速箱'),link(museum,'BMW M · M5 F90'),link('https://www.press.bmwgroup.com/canada/article/attachment/T0276857EN/399021#page=4','BMW · 原厂漆色与色号'),link(videos[11][1],'M xDrive 英文动画'),link(videos[5][1],'座舱实拍'),link(videos[6][1],'车身外观实拍')].join('')+'</div><h3>制作与署名</h3><p>'+link(origin,'Res1n · BMW M5 F90')+'　'+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'<br>车身与座舱模型经分组、缩放、简化和材质调整。三维交互沿用 PolaZhenJing 汽车工坊框架。</p><p>'+link('https://threejs.org/','Three.js')+'　'+link('https://lucide.dev/license','Lucide')+'　'+link('https://polyhaven.com/','Poly Haven')+'<br>环境与路面使用 Shanghai Bund、Victoria Sunset、Sunny Country Road、Asphalt 02（CC0）。</p></div>')
 
 }
 function snapshot(){return Object.fromEntries(Object.keys(base).map(k=>[k,ui[k]]))}
@@ -310,7 +337,7 @@ function url(){
  }
  if(ui.quality!=='auto')h.set('quality',ui.quality)
  if(!ui.scene&&ui.env!=='studio')h.set('env',ui.env)
- if(ui.road)h.set('drive','1');if(color!==defaultPaint)h.set('paint',color)
+ if(ui.road)h.set('drive','1');if(color!==defaultPaint)h.set('paint',color.code)
  try{history.replaceState(null,'',location.pathname+location.search+(h.size?'#'+h:''))}catch{}
 
 }
@@ -336,7 +363,7 @@ function home(){ui.removed.clear();historyStack=[];change({},false)}
 function back(){const prior=historyStack.pop();if(prior){if(prior.id)ui.removed.delete(by[prior.id].units[prior.slot].no);change(prior,false)}else home()}
 function route(){
  const h=new URLSearchParams(location.hash.slice(1)),env=Object.hasOwn(worlds,h.get('env'))?h.get('env'):'studio',id=h.get('part'),k=h.get('scene'),sys=h.get('system')
- color=/^[0-9]+$/.test(h.get('paint'))&&stage.palette[+h.get('paint')]?+h.get('paint'):defaultPaint;stage.paint(color)
+ color=finishFor(h.get('paint'));stage.paint(color)
  if(h.get('drive')==='1'&&!ui.road){beginDrive();ui.env=env;ui.mode=h.get('mode')==='xray'?'xray':'whole';ui.view=Object.hasOwn(views,h.get('view'))?h.get('view'):'side';apply()}
  else if(Object.hasOwn(by,id))goPart(id,+h.get('slot')||0,h.get('detail'))
   else if(Object.hasOwn(scenes,k)){
@@ -472,8 +499,8 @@ function action(cmd,elem){
   return
  }
  if(a==='parts'||a==='colors')return extraMenu(a)
- if(a==='collapse')return hideExtra()
- if(a==='color'){stage.paint(color=+x);menu='';extraMenu('colors');url();return}
+ if(a==='collapse'){const active=menu;hideExtra();$('[data-act="'+active+'"]')?.focus({preventScroll:true});return}
+ if(a==='color'){color=finishFor(x);stage.paint(color);paintState();url();return}
  if(a==='toggle'||a==='reset'){
   if(a==='reset'){Object.keys(trigger).forEach(k=>ui[k]=false);ui.view='front'}
   else ui[x]=!ui[x]
@@ -532,7 +559,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-act]')
  if(e.target===$('#dim'))drawer(false)
- if(!extra.contains(e.target)&&!b?.matches('[data-act="parts"],[data-act="colors"]'))hideExtra()
+ if(!extra.contains(e.target)&&!paintPanel.contains(e.target)&&!b?.matches('[data-act="parts"],[data-act="colors"]'))hideExtra()
  if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog()}
  if(b)action(b.dataset.act,b)
 })

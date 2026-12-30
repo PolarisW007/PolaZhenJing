@@ -1,5 +1,5 @@
 import {separate,sameAssembly,majorOffset} from './assembly.js'
-import {palette} from './shell.js'
+import {coat} from './shell.js'
 import {assembled} from './batches.js'
 import {world,ride,outdoor,isBumpy} from './world.js'
 import * as T from 'three'
@@ -545,7 +545,7 @@ export async function studio(container,ui,pick,frame){
   const ctx=out.getContext('2d');ctx.fillStyle='#f5f6f6';ctx.fillRect(0,0,out.width,out.height);ctx.drawImage(cv,0,0)
   const a=document.createElement('a');a.download='M5-F90-'+(ui.id||ui.sys||ui.scene||ui.view)+'.png';a.href=out.toDataURL('image/png');a.click()
  }
- function paint(i){for(let m of model.paints)m.color.set(palette[i]);dirty=3;cache.clear()}
+ function paint(finish){for(const m of model.paints)coat(m,finish);dirty=3;cache.clear()}
  const quality=small?'lite':'fine'
  cv.dataset.model=model.refine?'start':quality
  async function refine(){
@@ -567,5 +567,5 @@ export async function studio(container,ui,pick,frame){
   return '当前使用'+(small?'轻量模型':'精细模型')
  }
  resize();update();focus(true);requestAnimationFrame(draw)
- return {measures:()=> (statFPS?'约 '+statFPS+' fps · ':'')+Math.round(r.info.render.triangles/1000)+'k 三角面 · '+r.info.render.calls+' 次绘制',focus,resize,update,by,cur,units,groupFor,zoom,thumb,picture,paint,palette,refine,qualityText,invalidate(){dirty=3},pause(x){paused=x;dirty=4}}
+ return {measures:()=> (statFPS?'约 '+statFPS+' fps · ':'')+Math.round(r.info.render.triangles/1000)+'k 三角面 · '+r.info.render.calls+' 次绘制',focus,resize,update,by,cur,units,groupFor,zoom,thumb,picture,paint,refine,qualityText,invalidate(){dirty=3},pause(x){paused=x;dirty=4}}
 }
