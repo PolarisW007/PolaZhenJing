@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "inventory_sha256": "92493162f5a49dd2901df219516608ae2d7bbb0573cf42723efb7c9ed54cebe5",
+  "inventory_sha256": "6941277712a327a23a72aab7dc34fd55345e4d9d8cbd9925e073aa7bb0afa539",
   "profile_id": "09b8a4ec90a3dd3d7c84f168a41ef7e696d8c758aa72e5a76bd0095921b74b38",
   "profile": {
     "model": "speech-2.8-hd",

@@ -1,0 +1,140 @@
+/* The book owns the frame. The workshop owns the light, neutral scene inside it. */
+.workshop {
+  --lab-ink: #efd5a1;
+  margin: 0 0 clamp(2.5rem, 5vw, 4.5rem);
+  scroll-margin-top: .25rem;
+  border-block: 1px solid var(--gold-line);
+  background: var(--bg);
+}
+.workshop-bar, .workshop-foot, .workshop-tools, .workshop-lessons,
+.workshop button, .lesson-return a {
+  display: flex;
+  align-items: center;
+}
+.workshop-bar, .workshop-foot {
+  gap: clamp(.75rem, 2.5vw, 2.3rem);
+  padding-block: .85rem;
+  line-height: 1.4;
+}
+.workshop-bar { flex-wrap: wrap; }
+.workshop-bar h2 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); margin-right: auto; }
+.workshop-tools { gap: clamp(.85rem, 1.6vw, 1.5rem); }
+.workshop-tools, .workshop-lessons, .workshop-foot { font-size: .85rem; }
+.workshop a, .workshop button, .lesson-return a {
+  background: none;
+  color: var(--body);
+  font: inherit;
+  text-decoration: none;
+}
+.workshop button { padding: 0; border: 0; min-height: 38px; cursor: pointer; gap: .42rem; }
+.workshop button:disabled { cursor: default; opacity: .45; }
+.workshop button:not(:disabled):hover, .workshop a:hover,
+.workshop button[aria-pressed="true"], .lesson-return a:hover { color: var(--gold-light); }
+.workshop-open::after { content: ' ↗'; color: var(--gold); }
+.workshop .workshop-enlarge { color: var(--lab-ink); }
+.workshop-lessons { gap: clamp(.75rem, 2vw, 1.7rem); }
+.workshop-lessons button { position: relative; }
+.workshop-lessons button[aria-pressed="true"]::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: currentColor;
+}
+.workshop-stage {
+  height: clamp(610px, calc(100svh - var(--ai-header-height, 62px) - 165px), 860px);
+  min-height: 0;
+  background: #f2f5f4;
+  color-scheme: light;
+}
+.workshop-stage iframe { width: 100%; height: 100%; display: block; border: none; }
+.workshop-stage:empty, .workshop-lessons:empty, .workshop-foot:empty { display: none; }
+.workshop .workshop-source { color: var(--muted); font-size: .79rem; }
+.workshop .workshop-read { color: var(--lab-ink); margin-left: auto; }
+.workshop-foot { min-height: 3.5rem; }
+.workshop-foot a { padding-block: .25rem; }
+.workshop .workshop-contents { flex-shrink: 0; }
+.workshop-focus { overflow: hidden; }
+.workshop.is-large {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  margin: 0;
+  border: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.workshop.is-large .workshop-stage { flex: 1; }
+.workshop.is-large .workshop-bar { padding: 4px clamp(.9rem, 2vw, 2rem); }
+.workshop.is-large .workshop-bar h2 { font-size: 1.02rem; }
+.workshop.is-large .workshop-foot { display: none; }
+.lesson-return { margin: -.2rem 0 1rem; width: fit-content; font-size: .91rem; }
+.reader .lesson-return a {
+  gap: .48rem;
+  padding-block: .3rem;
+  color: var(--gold);
+  font-weight: 500;
+  line-height: 1.55;
+  text-decoration: none;
+}
+.reader .lesson-return a:hover { color: var(--gold-light); text-decoration: underline; }
+.lesson-return svg { flex: none; }
+.hero .workshop-jump { background: var(--gold); color: #16130d; }
+.hero .workshop-jump:hover { background: var(--gold-light); color: #100e0a; }
+.hero .workshop-jump + .start-reading { color: var(--gold-light); background: transparent; border-color: var(--gold-line); }
+.hero .workshop-jump + .start-reading:hover { border-color: var(--gold); }
+.hero .workshop-jump ~ .start-reading { gap: .7rem; }
+.hero .hero-actions:has(.workshop-jump) { gap: .6rem; }
+.workshop-bar .ai-translation { display: inline; }
+@media (max-width: 980px) {
+  .workshop-bar { gap: .15rem .8rem; padding-block: .65rem; }
+  .workshop-lessons { order: 3; width: 100%; gap: 1.5rem; }
+  .workshop.is-large .workshop-lessons { display: none; }
+}
+@media (max-width: 800px) {
+  .workshop-stage { height: clamp(570px, 75svh, 770px); }
+  .workshop-foot { gap: .65rem; font-size: .8rem; }
+  .workshop-tools, .workshop-lessons { font-size: .8rem; }
+  .workshop-lessons { justify-content: space-between; gap: .5rem; }
+  .workshop .workshop-read { text-align: right; }
+  .workshop-bar h2 { font-size: 1.15rem; }
+  .workshop-bar .ai-translation { display: block; margin: 2px 0 0; }
+  .workshop-foot a { padding-block: .5rem; }
+  .workshop-foot { flex-wrap: wrap; padding-block: .4rem; }
+  .workshop .workshop-source { font-size: .73rem; }
+  html[data-ai-mode="bilingual"] .workshop-lessons button {
+    max-width: 33%; font-size: .74rem; line-height: 1.4; text-align: left;
+  }
+  html[data-ai-mode="bilingual"] .workshop .workshop-read {
+    order: -1; width: 100%; text-align: left; padding-bottom: 0;
+  }
+  html[data-ai-mode="bilingual"] .workshop-contents { margin-left: auto; }
+}
+@media (max-width: 580px) {
+  .hero .hero-actions:has(.workshop-jump) { display: grid; grid-template-columns: 1fr 1.25fr; }
+  .hero .hero-actions:has(.workshop-jump) .start-reading { justify-content: space-between; gap: .3rem; }
+  .hero .hero-actions:has(.workshop-jump) .specs-link { grid-column: 1 / -1; }
+  html:not([data-ai-mode="zh"]) .hero .hero-actions:has(.workshop-jump) { grid-template-columns: 1fr; }
+  .workshop { margin-inline: -1rem; }
+  .workshop-bar, .workshop-foot { padding-inline: 1rem; }
+  .workshop-tools { gap: .85rem; }
+  .workshop .workshop-enlarge span { display: none; }
+  .workshop .workshop-enlarge { min-width: 2.5rem; justify-content: center; }
+  .workshop-lessons button { min-height: 42px; }
+  .workshop-bar h2 { font-size: 1.1rem; }
+  .workshop-stage { height: clamp(540px, 74svh, 715px); }
+  .workshop .workshop-open { display: flex; align-items: center; gap: .2em; min-height: 42px; }
+  .workshop-open > .ai-translation { display: none; }
+  .workshop-foot .workshop-source { margin-right: auto; }
+  html[data-ai-mode="en"] .workshop .workshop-read { order: -1; width: 100%; text-align: left; }
+  .workshop-foot { gap: .24rem .65rem; }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .workshop-stage { height: max(340px, 90svh); }
+  .workshop.is-large .workshop-bar { padding-block: 0; }
+  .workshop.is-large .workshop-lessons { display: none; }
+}

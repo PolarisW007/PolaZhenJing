@@ -312,6 +312,7 @@ def shell(filename, name, position, article, sections, cover):
       <p class="hero-summary">从车身和动力总成到座舱，图解 911 的七大系统。</p>
       <p class="byline">{AUTHOR}</p>
       <div class="hero-actions">
+        <a class="start-reading workshop-jump" href="#workshop">三维拆车 <span aria-hidden="true">↓</span></a>
         <a class="start-reading" href="#contents">查看七大系统 <span aria-hidden="true">↓</span></a>
         <a class="start-reading specs-link" href="911-specs.html">911 双语参数手册 <span aria-hidden="true">↗</span></a>
       </div>
@@ -319,6 +320,17 @@ def shell(filename, name, position, article, sections, cover):
     <div class="hero-media"><img src="{cover_path}" alt="深绿色保时捷 911 的前轮、翼子板和前灯"
       width="{width}" height="{height}" fetchpriority="high"></div>
   </header>
+  <section class="workshop" id="workshop" aria-labelledby="workshop-title">
+    <nav class="workshop-bar" aria-label="互动工坊工具栏">
+      <h2 id="workshop-title">三维互动工坊</h2>
+      <div class="workshop-lessons"></div>
+      <div class="workshop-tools">
+        <a class="workshop-open" href="911-lab/index.html" target="_blank" rel="noopener">独立打开</a>
+      </div>
+    </nav>
+    <div class="workshop-stage"></div>
+    <nav class="workshop-foot" aria-label="图解与章节"></nav>
+  </section>
   <section class="catalog-block" aria-labelledby="book-catalog">
     <h2 id="book-catalog">章节目录</h2>
     {chapter_catalog()}
@@ -338,6 +350,8 @@ def shell(filename, name, position, article, sections, cover):
   <title>{escape(head)} · PolaZhenjing</title>
   <link rel="stylesheet" href="assets/reader.css">
   <script src="assets/reader.js" defer></script>
+  <link rel="stylesheet" href="assets/workshop.css">
+  <script src="assets/workshop.js" defer></script>
 </head>
 <body class="{'landing' if home else 'chapter'}">
 <a class="skip-link" href="#main-content">跳到正文</a>

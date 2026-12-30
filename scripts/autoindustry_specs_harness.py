@@ -66,6 +66,8 @@ def check_specs(browser, base, screenshots):
     audible("male")
     page.wait_for_function("player.ended&&player.currentTime>3.2")
     page.locator("#close").click()
+    # The December language selector hides the English column in Chinese mode.
+    page.locator("button[data-ai-language=bilingual]").click()
     page.locator("nav a[href='#guide']").click()
     page.locator("#item-01-02 .ren [data-say=torque]").click()
     audible("male")
@@ -129,6 +131,7 @@ def check_specs(browser, base, screenshots):
             phone.screenshot(path=screenshots / "specs-mobile.png")
     phone.set_viewport_size({"width": 390, "height": 844})
     phone.locator("#close").tap()
+    phone.locator("button[data-ai-language=bilingual]").tap()
     phone.locator("#jump").select_option("14")
     phone.locator("#item-14-04 .ren [data-say=Boost]").tap()
     phone.wait_for_function("playing.key==='Boost' && player.currentTime>.06")

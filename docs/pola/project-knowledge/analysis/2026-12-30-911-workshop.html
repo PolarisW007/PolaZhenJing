@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拆开 911 的制作方法 · 熾駒 Polaris</title>
+<link rel="icon" href="../../../../AutoIndustry/911-lab/mark.svg">
+<style>
+:root{--paper:#f7f6f0;--ink:#142d29;--soft:#4d625c;--green:#07584c;--line:#c8d0c7;--rust:#ac431e;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;--serif:Georgia,"Songti SC","Noto Serif SC",serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.84 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--rust)}
+button,a,input{touch-action:manipulation}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #d8772b;outline-offset:3px}
+p{margin:0 0 1.1em;max-width:50em}
+h1,h2,h3{font-family:var(--serif);text-wrap:balance;line-height:1.32;margin:0 0 .6em}
+h1{font-size:clamp(2.25rem,5.3vw,4.5rem);letter-spacing:-.043em}
+h2{font-size:clamp(1.72rem,3.25vw,2.65rem);letter-spacing:-.03em}
+h3{font-size:1.32em}
+b,strong{font-weight:660}
+.wrap{max-width:1192px;margin:auto;padding:0 clamp(20px,5.25vw,66px)}
+.bar,.buttons,.caption,.foot,.readout{display:flex;align-items:center;gap:1em;justify-content:space-between}
+.bar{padding:21px 0;border-bottom:1px solid var(--line);font-size:.89em}
+.bar b{font:700 1.24em var(--serif)}
+.bar a,.go,.foot a{font-weight:600;text-decoration:none}
+.go{white-space:nowrap;display:inline-block}
+header{padding:clamp(3em,6.3vw,6em) 0 1.6em}
+header p{max-width:45em;font-size:1.13em;color:var(--soft)}
+.kicker,.no{color:var(--rust);font:600 .79rem/1.4 var(--mono);letter-spacing:.11em;margin:0 0 1.45em}
+.buttons{justify-content:flex-start;gap:.35rem 1.75rem;flex-wrap:wrap;font-size:.94em}
+.buttons button{position:relative;padding:.46em 0;border-bottom:2px solid transparent}
+.buttons [aria-pressed=true]{border-color:var(--rust);font-weight:650;color:var(--rust)}
+figure{margin:0}
+#photo{margin-top:1.1em;width:100%;height:auto;display:block;background:#101618;box-shadow:0 18px 35px -25px #102c29aa}
+.caption{align-items:baseline;margin-top:1.2em;font-size:.9em;color:var(--soft)}
+.caption span{max-width:47em}
+.note{padding:1.15em 1.4em;border-left:3px solid var(--rust);background:#eeede4;margin:2.1em 0 0;font-size:.97em}
+section{display:grid;grid-template-columns:1fr 3.2fr;gap:2.8em;border-top:1px solid var(--line);margin:4em 0 0;padding-top:2.65em}
+section>div{min-width:0}.no{padding-top:.7em}
+code{font: .91em var(--mono);overflow-wrap:anywhere;color:var(--green)}
+table{border-collapse:collapse;width:100%;text-align:right;margin:1.55em 0 .6em;font-size:.93em;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--line);padding:10px .15em}
+td:first-child,th:first-child{text-align:left}
+th{font-size:.95em;color:var(--soft);font-weight:500}
+.small,.sources{font-size:.86em;color:var(--soft)}
+.sources{line-height:2.05;overflow-wrap:anywhere}
+.sources a{margin-right:.55em}
+.line{padding:1.45em 0;border-bottom:1px solid var(--line)}
+.line h3{margin:0 0 .5em}.line p:last-child,.line:last-child{margin-bottom:0;border-bottom:0;padding-bottom:0}
+#demo{margin:1.55em 0;background:#0d332e;color:#f6f1e4;padding:clamp(16px,2.8vw,32px)}
+#demo svg{display:block;width:100%;height:auto;margin:.5rem 0;overflow:visible}
+#demo svg text{font:20px var(--sans);fill:#d6e4df}
+#demo input{width:100%;height:32px;accent-color:#f99b52;margin:0;cursor:ew-resize}
+.readout{align-items:flex-end;flex-wrap:wrap;gap:.5rem}
+.readout strong{font:500 clamp(1.65rem,4vw,2.8rem)/1.1 var(--mono);color:#ffc17b;letter-spacing:-.07em}
+.readout small{display:block;color:#c7d7d0;font-size:.8em;margin-bottom:.25em}
+#demo .buttons{gap:.25em;justify-content:space-between;font: .9em var(--mono)}
+#demo button{padding:.55em .3em;color:#e6ece9}
+#demo button[aria-pressed=true]{color:#ffc17b;border-color:#ffc17b}
+.formula{font: .95rem/1.65 var(--mono);margin:1.2em 0;padding:1.1em .9em;border-top:1px solid var(--line);border-bottom:1px solid var(--line);word-break:normal;overflow-wrap:anywhere}
+details{border-top:1px solid var(--line);padding:1.05em 0}
+summary{cursor:pointer;color:var(--green);font-weight:650}
+details p{margin:.8em 0 .55em;color:var(--soft)}
+.copy{font-size:.88em;text-decoration:underline;text-underline-offset:.25em;color:var(--rust);padding:.28em 0}
+.foot{padding:2em 0 3em;margin-top:3em;border-top:1px solid var(--line);font-size:.88em;color:var(--soft);flex-wrap:wrap}
+@media(max-width:740px){body{font-size:16px}.bar{font-size:.82em}header p{font-size:1.05em}.caption{flex-wrap:wrap;gap:.5rem}.buttons{column-gap:1.05rem;font-size:.92em}section{display:block;margin-top:2.8em;padding-top:1.7em}.no{margin-bottom:1.15em}.note{padding:1em}table{font-size:.84em}#demo svg text{font-size:23px}#demo .buttons{font-size:.83em}#demo .buttons button{padding:.8em .1em}}
+@media print{button,input,.bar a,.foot a{display:none}body{font-size:11pt}section{display:block;margin-top:1.5em;padding-top:1.5em}details>*{display:block}figure,#demo,table,.line{break-inside:avoid}#demo{print-color-adjust:exact}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body><main class="wrap">
+<nav class="bar" aria-label="阅读入口"><b>熾駒 Polaris</b><a href="../../../../AutoIndustry/index.html#workshop">在读本中操作 911 ↗</a></nav>
+<header>
+<div class="kicker">911 &nbsp;/&nbsp; 992.1 &nbsp; · &nbsp; INTERACTIVE DESIGN</div>
+<h1>拆开 911 的制作方法</h1>
+<p>车漆的高光随视角移动，前盖绕铰链打开，六个活塞在车尾交替做功。这三种效果分别来自布光、零件分组和机械运动计算。把它们放在同一辆车上，才有了这座可以边看边拆的工坊。</p>
+</header>
+<figure>
+<div class="buttons" id="gallery" aria-label="查看工坊实拍画面" role="group">
+<button data-view="overview" aria-pressed="true">整车</button><button data-view="explode" aria-pressed="false">拆解</button><button data-view="boxer" aria-pressed="false">六缸</button><button data-view="turbo" aria-pressed="false">涡轮</button><button data-view="night" aria-pressed="false">夜景</button>
+</div>
+<a id="zoom" href="../test-reports/911-workshop/1440-overview.png" target="_blank" rel="noopener"><img id="photo" src="../test-reports/911-workshop/1440-overview.png" alt="本地工坊的整车展厅，点击放大截图" width="1440" height="960"></a>
+<figcaption class="caption"><span id="caption" aria-live="polite">沿车顶到后翼子板看亮带。灯板的形状经车漆反射，勾勒出曲面的起伏。点图可放大截图。</span><a id="live" class="go" href="../../../../AutoIndustry/911-lab/index.html">进入三维展厅 ↗</a></figcaption>
+</figure>
+<p class="note"><strong>Astra 完成了多少？</strong> 公开文件保留了原模型署名、渲染程序、课程脚本和运动公式，可以据此复现效果。它们没有记录原始提示词、作者的操作过程、工具调用或修改轮数。即便整套工作都由智能体执行，它也需要导入模型、建立零件关系并运行代码。仅凭发布域名，无法判断哪些步骤由 Astra 自动执行，哪些经过人工修改。</p>
+<section><div class="no">01 &nbsp;/&nbsp; ASSETS</div><div>
+<h2>先找车身，再补内部结构</h2>
+<p>工坊两份 GLB 三维文件里都写着同一条来源。基础模型是 JK3Dstudios 的 <a href="https://sketchfab.com/3d-models/porsche-911-c4s-2020-aerokit-ee69c474a1cc4085944cde4cb7ae87db">Porsche 911 C4S 2020 Aerokit</a>。工坊调整了几何与材质，讲解的车型是 2020 年款后驱 Carrera S。原车造型与课程车型有区别，内部示意不能当作工厂装配尺寸图。</p>
+<table><thead><tr><th>文件</th><th>体积</th><th>三角面</th><th>网格</th><th>动画轨道组</th></tr></thead>
+<tbody><tr><td>精细版</td><td>12.72 MB</td><td>528,291</td><td>433</td><td>0</td></tr><tr><td>轻量版</td><td>8.43 MB</td><td>306,499</td><td>433</td><td>0</td></tr></tbody></table>
+<p class="small">按两份文件的 glTF 2.0 数据统计，1 MB 按一百万字节计。每份都有 39 种材质、6 张内嵌图像。生成器字段为 <code>992.1 study tools</code>，无法据此确定建模软件。</p>
+<p>以行李厢盖为例。模型里的 <code>hood_0</code> 在 <a href="../../../../AutoIndustry/911-lab/911.json">911.json</a> 中标成前行李厢盖，归入车身系统，还指定了转轴和动作。程序把同一零件、同一位置的网格组合起来，所以打开前盖时，附在盖板上的细节也能一起移动。</p>
+<p>433 个网格归为 112 个基础零件编号、216 组安装位置。再由程序构建前舱、动力和底盘等部件，最终图鉴显示 <b>346 类零件、900 处可选位置</b>。例如，同名活塞可以分布在不同气缸里。这几个数字都不代表保时捷的制造件总数。</p>
+<div class="sources">核对原件 &nbsp; <a href="https://porsche-911-lab.mesird.chatgpt.site/">原工坊的「资料与模型说明」</a> <a href="https://porsche-911-lab.mesird.chatgpt.site/911.json">网格表</a> <a href="https://porsche-911-lab.mesird.chatgpt.site/car.js">整车装配</a> <a href="https://creativecommons.org/licenses/by/4.0/">基础模型 CC BY 4.0</a></div>
+</div></section>
+
+<section><div class="no">02 &nbsp;/&nbsp; MOTION</div><div>
+<h2>转动曲轴，量出活塞行程</h2>
+<p>打开 <a href="https://porsche-911-lab.mesird.chatgpt.site/power.js">power.js</a>，搜索 <code>pinZ</code>。曲柄销绕曲轴中心转圈，活塞销沿气缸轴线滑动，两个销之间的距离由连杆固定。知道曲柄角，就能算出活塞的位置。下面把工坊的公式画成一个可拖动的单缸剖面。</p>
+<figure id="demo" aria-label="单缸曲柄连杆交互示意">
+<div class="readout"><div><small>曲柄角</small><strong id="angleValue">90°</strong></div><div><small>距上止点</small><strong id="distance">43.6 mm</strong></div><div><small>理想冲程</small><b id="stroke">进气</b></div></div>
+<svg viewBox="0 0 640 286" role="img" aria-label="左侧曲轴与右侧活塞由连杆连接。浅绿色区域为缸内空间。">
+<defs>
+<pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v8" stroke="#89a29a" stroke-width="2"/></pattern>
+<linearGradient id="aluminum" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8dd"/><stop offset=".33" stop-color="#cfdcd2"/><stop offset=".7" stop-color="#899f9a"/><stop offset="1" stop-color="#d2ddd4"/></linearGradient>
+</defs>
+<g fill="none" stroke="#77948c"><circle cx="118" cy="140" r="84.04" stroke-dasharray="5 4"/><path d="M12 140H615" stroke-dasharray="9 5"/></g>
+<path d="M277 69h321v142H277v-15h300V84H277Z" fill="url(#lines)" stroke="#9bb2a9"/>
+<path d="M277 84h300v112H277" fill="none" stroke="#bfd0c6" stroke-width="3"/>
+<rect id="chamber" x="520" y="86" width="55" height="108" fill="#4a9888" opacity=".58"/>
+<path id="crank" d="M118 140L118 56" stroke="#e98948" stroke-width="34" stroke-linecap="round"/>
+<circle cx="118" cy="140" r="21" fill="#0d332e" stroke="#f4ac6a" stroke-width="6"/>
+<circle cx="118" cy="140" r="5" fill="#f4ac6a"/>
+<g id="piston" transform="translate(412 140)">
+<path d="M-37 -53H51V53H-37V31L-12 19V-19L-37 -31Z" fill="url(#aluminum)" stroke="#edecdb"/>
+<path d="M24 -53V53m9 -106V53m9 -106V53" stroke="#415b55" stroke-width="4"/>
+</g>
+<g id="rod" transform="translate(118 56)">
+<path d="M5 -14L300 -8V8L5 14Z" fill="url(#aluminum)" stroke="#f5efe0"/>
+<path d="M29 0H285" stroke="#546b65" stroke-width="5"/>
+<circle r="20" fill="#f5eed9" stroke="#253e3a" stroke-width="2"/><circle r="11" fill="#ed8c4c" stroke="#806048"/>
+<circle cx="305.8" r="14" fill="#e4ebe1" stroke="#294d47" stroke-width="2"/><circle cx="305.8" r="7" fill="#586b64"/>
+</g>
+<g text-anchor="middle"><text x="118" y="24">曲轴</text><text x="320" y="24">连杆</text><text x="472" y="51">活塞</text><text x="590" y="51">缸盖</text></g>
+<path id="pistonLine" d="M472 56L436 80" stroke="#e7f0de" fill="none"/>
+<path d="M340 238h168m-168 -8v16m168 -16v16" stroke="#f9ae65" fill="none" stroke-width="2"/>
+<circle id="pinMark" cx="413" cy="238" r="5.5" fill="#ffbb76"/>
+<text x="424" y="273" text-anchor="middle">行程 76.4 mm</text>
+</svg>
+<input id="angle" aria-label="调节曲柄角，单位为度" type="range" min="0" max="720" value="90" step="1">
+<div id="presets" class="buttons" role="group" aria-label="指定曲柄角"><button>0°</button><button>90°</button><button>180°</button><button>360°</button><button>540°</button><button>720°</button></div>
+</figure>
+<p>从 0° 拖到 180°，活塞从靠近缸盖的上止点移到下止点。工坊取曲柄半径 <b>r = 38.2 mm</b>、连杆中心距 <b>L = 139 mm</b>。图中用的是教学模型的参数。</p>
+<div class="formula">位移 d = r + L − r cos θ − √(L² − r² sin² θ)</div>
+<p>转半圈，位移等于两倍曲柄半径，即 <b>76.4 mm</b>。转到 360° 时，活塞又回到了上止点。对同一个气缸，0° 与 360° 的位置一样，但后者正处在压缩结束、准备做功的时刻。完整的四冲程要转到 720°。</p>
+<p>工坊把计算结果同时用于活塞、活塞环、活塞销和卡簧，再根据两销坐标调整连杆方向。左右气缸有各自的相位，拖动课堂进度条时，整套机构会一起更新。</p>
+<a class="go" href="../../../../AutoIndustry/index.html?lesson=boxer&amp;lang=zh#workshop">在整车中看六缸联动 ↗</a>
+<div class="line"><h3>涡轮怎样和发动机连起来</h3>
+<p>气缸排出的高温废气推动橙色涡轮。它通过共用轴带动蓝色压气机，将新鲜空气压缩。空气经中冷器降温后进入气缸。两股气流各走各的管路，能量通过轴传过去。</p>
+<p>程序将两只叶轮和共用轴都绑定到 <code>turboAngle()</code>，再用一小段延迟表现增压响应。课堂可以解释传力关系，画面里的转速与延迟不能用作实车测量值。</p>
+<a class="go" href="../../../../AutoIndustry/index.html?lesson=boost&amp;lang=zh#workshop">跟随两条气路看增压 ↗</a></div>
+</div></section>
+<section><div class="no">03 &nbsp;/&nbsp; STUDIO</div><div>
+<h2>展厅质感从哪里来</h2>
+<div class="line"><h3>把长条灯映在漆面上</h3><p><a href="https://porsche-911-lab.mesird.chatgpt.site/studio.js">studio.js</a> 的 <code>room()</code> 在车顶、侧面和底部布置不同尺寸的发光平面，用 <a href="https://threejs.org/docs/pages/PMREMGenerator.html">PMREMGenerator</a> 将它们转换为可供材质采样的环境反射。调整灯板的位置和长宽，能改变车门和轮拱上的亮带。车身下方及四条轮胎下方再叠上软阴影，轮胎看起来就贴住了地面。</p></div>
+<div class="line"><h3>用清漆保住第二层高光</h3><p>在 <a href="https://porsche-911-lab.mesird.chatgpt.site/car.js">car.js</a> 搜索 <a href="https://threejs.org/docs/pages/MeshPhysicalMaterial.html">MeshPhysicalMaterial</a>。这里把金属度设成 0.592，粗糙度 0.206，清漆强度 1，清漆粗糙度 0.082。底色保留柔和反射，表面的清漆再映出较窄的亮边。它们是这套场景的渲染参数。换一套环境光，应重新调试。</p></div>
+<div class="line"><h3>让用户随手就能拆、点、还原</h3><p><a href="https://threejs.org/docs/pages/OrbitControls.html">OrbitControls</a> 处理旋转与缩放。点击车门时，<a href="https://threejs.org/docs/pages/Raycaster.html">Raycaster</a> 从相机穿过点击位置发出射线，找出命中的零件。拖动拆解滑块后，程序用「装配位置 ＋ 拆开方向和距离 × 滑块比例」移动零件，滑块归零便回到装配位置。</p></div>
+<div class="line"><h3>让车动起来时仍然好操作</h3><p>小屏或触控设备优先使用轻量版。<a href="https://porsche-911-lab.mesird.chatgpt.site/batches.js">batches.js</a> 把一起运动、材质相同的部分表面合并绘制，原网格继续负责点击识别。拖动时暂时降低渲染分辨率，停下再恢复。<a href="https://porsche-911-lab.mesird.chatgpt.site/world.js">world.js</a> 在切换室外场景时才读取全景贴图。</p></div>
+<div class="line"><h3>把拆车变成课程</h3><p><a href="https://porsche-911-lab.mesird.chatgpt.site/lessons.js">lessons.js</a> 为每课记录观察角度、要突出显示的零件、分步讲解和随堂题。这里的课堂和图鉴共享同一套零件编号。读者可以从“做功”跳到“连杆”，再回到图解对应的小节。收藏和答题记录通过浏览器本地存储保存。</p></div>
+</div></section>
+
+<section><div class="no">04 &nbsp;/&nbsp; REBUILD</div><div>
+<h2>怎样用 Astra 复现</h2>
+<p>建议先只做一扇能打开的前盖和一套能运动的曲柄连杆。把这两处做好，就能分别验证现成网格和代码生成部件的两条制作路线。以下是按公开实现编写的分步要求，可逐段复制给 Astra。</p>
+<p><strong>准备工具。</strong> 选一份允许改造、署名清楚的 GLB 模型。可用 <a href="https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html">Blender</a> 导入 glTF 2.0，在编辑模式选中盖板面片，按 P 选择「按选中项分离」，把旋转原点放在铰链上。导出精细和轻量两版，保留相同的节点名称。Blender 是一条可行的复现路径，原作者使用的建模软件仍未知。</p>
+<p>浏览器端可沿用工坊已经使用的 Three.js r180、<a href="https://threejs.org/docs/pages/GLTFLoader.html">GLTFLoader</a>、JavaScript 和 WebGL 2。网页用 HTML 与 CSS 排版，模型和三维场景画在画布里。先交给 Astra 模型、车型资料和要讲解的机械关系，再分步要求它交付能操作的页面。</p>
+<details open><summary>第一步　确认模型能拆到哪里</summary>
+<p>读取我提供的两份 911 GLB，列出节点名、父子层级、材质、尺寸、转轴和已有动画。分别标出可直接复用、需要分件、需要另建的结构。做一个本地查看器，点哪里就显示对应网格名。先检查车门、前盖和四个车轮，确认两种精度下点到同一个部件。保留原作者、许可、来源和修改记录。</p><button class="copy">复制这一步</button></details>
+<details><summary>第二步　做一个能打开前盖的展厅</summary>
+<p>用 Three.js 和 GLTFLoader 加载模型。给前盖和随动装饰建立同一个父节点，以靠近风挡的铰链为轴旋转。用长方形灯板做环境反射，给轮胎补接触阴影。交付前侧、正侧和俯视三个可切换视角。打开和关闭前盖各两次，检查零件是否穿模、错位，关闭后是否完全回到原位。给我三张对比图和可操作的本地页面。</p><button class="copy">复制这一步</button></details>
+<details><summary>第三步　让活塞、连杆和曲轴真正联动</summary>
+<p>先做一个气缸。用曲柄半径 38.2 mm、教学连杆长度 139 mm，按曲柄角实时计算活塞销坐标和连杆倾角。给出 0° 到 720° 的滑块，标明进气、压缩、做功、排气。验证 0°、180°、360° 的位移分别是 0、76.4、0 mm。再按核对过的六缸相位扩展到左右两列。区分教学近似与实车参数，缺少数据的地方标清依据。</p><button class="copy">复制这一步</button></details>
+<details><summary>第四步　把机械演示接回读本</summary>
+<p>把零件编号、位置、功能、所属系统、阅读小节和课堂步骤写进数据表。先用“涡轮增压”串联一条完整路径，点废气涡轮，看共用轴与压气机同步旋转，跳入进排气图解，再从图解返回同一课。补上搜索、独立查看、收藏和测验。最后在桌面和手机核对点选、滑动、放大、还原、页面返回与断网阅读，报告实际结果。</p><button class="copy">复制这一步</button></details>
+<p class="small" aria-live="polite" id="copyStatus"></p>
+</div></section>
+<section><div class="no">05 &nbsp;/&nbsp; FILES</div><div>
+<h2>对照源文件</h2>
+<p>下面是项目内的可读源码。按函数名搜索，可以直接核对每个效果。图解中使用的画面来自本地集成版的浏览器截图。</p>
+<div class="sources">
+<p><a href="../../../../AutoIndustry/911-lab/car.js">car.js</a> <code>createCar</code> 读取车身与零件表，<code>animate</code> 更新拆解和运动。<br>
+<a href="../../../../AutoIndustry/911-lab/front.js">front.js</a> <a href="../../../../AutoIndustry/911-lab/power.js">power.js</a> <a href="../../../../AutoIndustry/911-lab/chassis.js">chassis.js</a> 增加内部结构。搜索 <code>pinZ</code>、<code>pose</code>、<code>turboAngle</code>。<br>
+<a href="../../../../AutoIndustry/911-lab/studio.js">studio.js</a> <a href="../../../../AutoIndustry/911-lab/world.js">world.js</a> <a href="../../../../AutoIndustry/911-lab/batches.js">batches.js</a> 管理布光、场景和绘制。<br>
+<a href="../../../../AutoIndustry/911-lab/lessons.js">lessons.js</a> <a href="../../../../AutoIndustry/911-lab/app.js">app.js</a> 组织课程、进度和操作。<br>
+<a href="../../../../AutoIndustry/assets/workshop.js">workshop.js</a> <a href="../../../../AutoIndustry/911-lab/reader-bridge.js">reader-bridge.js</a> 本次新增的目录、图解和工坊联动。</p>
+<p>全景与路面素材来自 Poly Haven。<a href="https://polyhaven.com/a/shanghai_bund">上海外滩</a><a href="https://polyhaven.com/a/victoria_sunset">海岸日落</a><a href="https://polyhaven.com/a/sunny_country_road">乡间道路</a><a href="https://polyhaven.com/a/asphalt_02">沥青材质</a></p>
+<p><a href="https://porsche-911-lab.mesird.chatgpt.site/">查看原站</a> <a href="../../../../AutoIndustry/911-lab/vendor/three-LICENSE.txt">Three.js 许可</a> <a href="../../../../AutoIndustry/911-lab/vendor/lucide-LICENSE.txt">Lucide 许可</a> <a href="../test-reports/911-workshop/390-overview.png">手机画面</a></p>
+</div>
+</div></section>
+<footer class="foot"><span>熾駒 Polaris &nbsp; / &nbsp; 911 互动工坊 &nbsp; · &nbsp; 2026.12.30</span><a href="../../../../AutoIndustry/index.html#workshop">返回汽车工业读本 ↑</a></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id)
+const views = {
+  overview:['整车展厅','沿车顶到后翼子板看亮带。灯板的形状经车漆反射，勾勒出曲面的起伏。点图可放大截图。',''],
+  explode:['拆解视图','前盖向上，车轮向两边，部分车身沿纵向拉开。不同的移动方向让原本重叠的零件分开。','#mode=explode'],
+  boxer:['六缸课堂','橙色活塞、连杆和曲轴关联在同一套运动计算里。在课堂中拖动进度条，观察每个零件的方向。','#scene=boxer'],
+  turbo:['涡轮课堂','废气端和进气端由同一根轴连接。观察两只叶轮，再跟随进气管路找到中冷器。','#scene=boost'],
+  night:['城市夜景','把展厅换成上海外滩的全景图，再试近光、远光和制动灯。视角变化时车身反射也会变化。','#env=night']
+}
+for (const b of $('gallery').querySelectorAll('button')) b.addEventListener('click',()=>{
+  for (const tab of $('gallery').querySelectorAll('button')) tab.setAttribute('aria-pressed', String(tab===b))
+  const key=b.dataset.view, [title,desc,hash]=views[key]
+  $('photo').src=$('zoom').href='../test-reports/911-workshop/1440-'+key+'.png'
+  $('photo').alt='本地工坊的'+title+'，点击放大截图'
+  $('caption').textContent=desc
+  $('live').href='../../../../AutoIndustry/911-lab/index.html'+hash
+  $('live').textContent='进入'+title+' ↗'
+})
+const r=38.2, L=139, scale=2.2
+function showPosition(){
+  const deg=Number($('angle').value), theta=deg*Math.PI/180
+  const a=r*Math.cos(theta), b=r*Math.sin(theta), c=Math.sqrt(L*L-b*b)
+  const x=118+scale*a, y=140-scale*b, pin=x+scale*c
+  const mm=Math.max(0,r+L-a-c).toFixed(1)
+  $('crank').setAttribute('d','M118 140L'+x+' '+y)
+  $('rod').setAttribute('transform','translate('+x+' '+y+') rotate('+(Math.atan2(b,c)*180/Math.PI)+')')
+  $('piston').setAttribute('transform','translate('+pin+' 140)')
+  $('chamber').setAttribute('x',pin+52)
+  $('chamber').setAttribute('width',575-pin-52)
+  $('chamber').setAttribute('fill',deg>=360 && deg<540?'#e87e38':'#4a9888')
+  $('pistonLine').setAttribute('d','M472 56L'+pin+' 80')
+  $('pinMark').setAttribute('cx',pin)
+  $('angleValue').textContent=deg+'°'
+  $('distance').textContent=mm+' mm'
+  $('stroke').textContent=['进气','压缩','做功','排气','循环结束'][Math.floor(deg/180)]
+  $('angle').setAttribute('aria-valuetext',deg+' 度，'+$('stroke').textContent+'，位移 '+mm+' 毫米')
+  for (const b of $('presets').querySelectorAll('button')) b.setAttribute('aria-pressed',String(parseInt(b.textContent,10)===deg))
+}
+$('angle').addEventListener('input',showPosition)
+for (const b of $('presets').querySelectorAll('button')) b.addEventListener('click',()=>{
+  $('angle').value=parseInt(b.textContent,10)
+  showPosition()
+})
+showPosition()
+for (const button of document.querySelectorAll('.copy')) button.addEventListener('click',async()=>{
+  const content=button.previousElementSibling
+  try {
+    await navigator.clipboard.writeText(content.textContent)
+    button.textContent='已复制'
+    window.setTimeout(()=>button.textContent='复制这一步',1800)
+    $('copyStatus').textContent=''
+  } catch {
+    const selection=window.getSelection(), range=document.createRange()
+    range.selectNodeContents(content)
+    selection.removeAllRanges()
+    selection.addRange(range)
+    $('copyStatus').textContent='要求已选中，请使用系统的复制功能。'
+  }
+})
+</script>
+</body></html>

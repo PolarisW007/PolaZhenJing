@@ -1,0 +1,5947 @@
+{
+ "hood_0": {
+  "id": "hood",
+  "place": "",
+  "side": 0,
+  "motion": "hood",
+  "name": "前行李厢盖",
+  "sys": "body",
+  "page": 11,
+  "what": "前盖下方是行李空间。找到盾徽，沿盖板边线向后看靠近风挡的铰接位置。",
+  "en": "Front luggage compartment lid",
+  "pivot": [
+   -0.741272,
+   0.881468,
+   0.000109
+  ]
+ },
+ "hood_1": {
+  "id": "hood",
+  "place": "",
+  "side": 0,
+  "motion": "hood",
+  "name": "前行李厢盖",
+  "sys": "body",
+  "page": 11,
+  "what": "前盖下方是行李空间。找到盾徽，沿盖板边线向后看靠近风挡的铰接位置。",
+  "en": "Front luggage compartment lid",
+  "pivot": [
+   -0.741272,
+   0.881468,
+   0.000109
+  ]
+ },
+ "crest_2": {
+  "id": "crest",
+  "place": "",
+  "side": 0,
+  "motion": "hood",
+  "name": "前盖盾徽",
+  "sys": "body",
+  "page": 11,
+  "what": "位于前盖中心线上。沿车头弧面观察盾形标识与盖板的贴合。",
+  "en": "Hood crest",
+  "pivot": [
+   -0.741272,
+   0.881468,
+   0.000109
+  ]
+ },
+ "fuelFlap_3": {
+  "id": "fuelFlap",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "加油口盖",
+  "sys": "body",
+  "page": 11,
+  "what": "加油口藏在右前翼子板。可从前轮拱上方辨认这片盖板。",
+  "en": "Fuel filler flap"
+ },
+ "windscreen_4": {
+  "id": "windscreen",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "前风挡玻璃",
+  "sys": "body",
+  "page": 11,
+  "what": "玻璃把高速气流导向车顶。沿下缘找雨刮的停靠位置。",
+  "en": "Windshield"
+ },
+ "windscreenSeal_5": {
+  "id": "windscreenSeal",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "前风挡包边",
+  "sys": "body",
+  "page": 13,
+  "what": "遮住风挡与车体之间的接缝。玻璃本身仍由粘接层固定。",
+  "en": "Windshield molding"
+ },
+ "cowl_6": {
+  "id": "cowl",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "雨刮槽盖板",
+  "sys": "body",
+  "page": 16,
+  "what": "位于风挡和前盖之间。看它怎样遮住下方的雨刮传动机构。",
+  "en": "Cowl cover"
+ },
+ "rearGlass_7": {
+  "id": "rearGlass",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后风挡玻璃",
+  "sys": "body",
+  "page": 11,
+  "what": "顺着车顶向后倾斜，给驾驶者提供后方视野。下边缘靠近发动机上方的进风格栅。",
+  "en": "Rear window"
+ },
+ "rearWiper_8": {
+  "id": "rearWiper",
+  "place": "",
+  "side": 0,
+  "motion": "rearWiper",
+  "name": "后窗雨刮",
+  "sys": "electric",
+  "page": 89,
+  "what": "刮片扫去后窗雨水。它是此模型保留的选装配置。",
+  "en": "Rear wiper",
+  "pivot": [
+   1.42448,
+   1.046743,
+   0.189081
+  ]
+ },
+ "rearMirror_9": {
+  "id": "rearMirror",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "车内后视镜",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从驾驶位透过后风挡观察车后。旁边的外后视镜补充左右两侧视野。",
+  "en": "Interior mirror"
+ },
+ "rearMirror_10": {
+  "id": "rearMirror",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "车内后视镜",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从驾驶位透过后风挡观察车后。旁边的外后视镜补充左右两侧视野。",
+  "en": "Interior mirror"
+ },
+ "frontBumper_11": {
+  "id": "frontBumper",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "前保险杠外罩",
+  "sys": "body",
+  "page": 16,
+  "what": "包住车头并留出进风开口。真正的吸能结构位于外罩后面。",
+  "en": "Front bumper cover"
+ },
+ "rearBumper_12": {
+  "id": "rearBumper",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后保险杠外罩",
+  "sys": "body",
+  "page": 14,
+  "what": "包覆车尾下部，为排气尾管留出开口。外罩后方还有负责分散冲击的支撑件。",
+  "en": "Rear bumper cover"
+ },
+ "spoiler_13": {
+  "id": "spoiler",
+  "place": "",
+  "side": 0,
+  "motion": "spoiler",
+  "name": "主动式后扰流板",
+  "sys": "body",
+  "page": 19,
+  "what": "收起时顺着车尾曲线，伸出时改变尾部气流。比较前后两种姿态的迎风角。",
+  "en": "Adaptive rear spoiler",
+  "pivot": [
+   1.808954,
+   0.917528,
+   0.000109
+  ]
+ },
+ "roof_14": {
+  "id": "roof",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "车顶外板",
+  "sys": "body",
+  "page": 7,
+  "what": "连接前风挡和后窗上缘。沿弧线从侧面看车顶如何逐渐下落。",
+  "en": "Roof skin"
+ },
+ "deck_15": {
+  "id": "deck",
+  "place": "",
+  "side": 0,
+  "motion": "trunk",
+  "name": "后发动机舱通风盖",
+  "sys": "body",
+  "page": 18,
+  "what": "位于后玻璃下方，覆盖发动机上部。顺着竖条之间的空隙找空气进入的位置。",
+  "en": "Engine compartment lid",
+  "pivot": [
+   1.524778,
+   1.007678,
+   0.000109
+  ]
+ },
+ "deck_16": {
+  "id": "deck",
+  "place": "",
+  "side": 0,
+  "motion": "trunk",
+  "name": "后发动机舱通风盖",
+  "sys": "body",
+  "page": 18,
+  "what": "位于后玻璃下方，覆盖发动机上部。顺着竖条之间的空隙找空气进入的位置。",
+  "en": "Engine compartment lid",
+  "pivot": [
+   1.524778,
+   1.007678,
+   0.000109
+  ]
+ },
+ "deckSlats_17": {
+  "id": "deckSlats",
+  "place": "",
+  "side": 0,
+  "motion": "trunk",
+  "name": "后盖进风格栅",
+  "sys": "body",
+  "page": 18,
+  "what": "一排窄条分隔进风口。叶片下方连通发动机舱。",
+  "en": "Engine lid grille",
+  "pivot": [
+   1.524778,
+   1.007678,
+   0.000109
+  ]
+ },
+ "underCover_18": {
+  "id": "underCover",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "底部导流护板",
+  "sys": "body",
+  "page": 16,
+  "what": "遮住车底凹凸结构，帮助气流平稳通过。轮拱旁边保留悬架活动空间。",
+  "en": "Underbody panel"
+ },
+ "rearLetters_19": {
+  "id": "rearLetters",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "车尾字标",
+  "sys": "body",
+  "page": 11,
+  "what": "位于贯穿式尾灯下方。从侧面能看出字母沿车尾弧面排列。",
+  "en": "Rear lettering"
+ },
+ "modelBadge_20": {
+  "id": "modelBadge",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "车型铭牌",
+  "sys": "body",
+  "page": 11,
+  "what": "车型名称安装在尾灯下面。此处按 Carrera S 版本保留标识。",
+  "en": "Model designation"
+ },
+ "intakeMesh_21": {
+  "id": "intakeMesh",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "sill_22": {
+  "id": "sill",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "门槛外饰板",
+  "sys": "body",
+  "page": 9,
+  "what": "位于前后车轮之间。打开车门后，脚跨过的就是这里。",
+  "en": "Side skirt"
+ },
+ "door_23": {
+  "id": "door",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门外板",
+  "sys": "body",
+  "page": 11,
+  "what": "乘员从这里进入。注意向前连接的铰链和向后闭合的锁扣。",
+  "en": "Door outer skin",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "door_24": {
+  "id": "door",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门外板",
+  "sys": "body",
+  "page": 11,
+  "what": "乘员从这里进入。注意向前连接的铰链和向后闭合的锁扣。",
+  "en": "Door outer skin",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "fender_25": {
+  "id": "fender",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "前翼子板",
+  "sys": "body",
+  "page": 11,
+  "what": "罩在前轮外侧，前端环抱圆形头灯。转动车轮，比较轮胎与轮拱之间的距离。",
+  "en": "Front fender"
+ },
+ "pillar_26": {
+  "id": "pillar",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "车顶侧围",
+  "sys": "body",
+  "page": 9,
+  "what": "这圈结构围住侧窗。前端接前风挡，后端与后翼子板交汇。",
+  "en": "Roof side panel"
+ },
+ "quarter_27": {
+  "id": "quarter",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "后翼子板",
+  "sys": "body",
+  "page": 9,
+  "what": "覆盖后轮拱，车身在这里向两侧鼓起。沿车门后缝找到它与门板的交界。",
+  "en": "Rear quarter panel"
+ },
+ "doorGrip_28": {
+  "id": "doorGrip",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "隐藏式外门把手",
+  "sys": "body",
+  "page": 13,
+  "what": "平时与车门外侧靠齐。车门内的机构把拉动动作传给门锁。",
+  "en": "Flush door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "window_29": {
+  "id": "window",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "无框车窗玻璃",
+  "sys": "body",
+  "page": 89,
+  "what": "升起时上沿直接贴合车顶密封条。开门时玻璃会先下降一小段。",
+  "en": "Frameless door glass",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "quarterGlass_30": {
+  "id": "quarterGlass",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "后侧三角窗",
+  "sys": "body",
+  "page": 11,
+  "what": "前端接车门玻璃，后端顺着车顶弧线收尖。它固定在后排乘员身旁。",
+  "en": "Rear quarter glass"
+ },
+ "windowSeal_31": {
+  "id": "windowSeal",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "侧窗密封条",
+  "sys": "body",
+  "page": 13,
+  "what": "橡胶沿开口贴住玻璃边缘。注意车顶的密封条在车门开启时留在车身上。",
+  "en": "Window channels and seals"
+ },
+ "bPillarTrim_32": {
+  "id": "bPillarTrim",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "B柱外饰盖",
+  "sys": "body",
+  "page": 9,
+  "what": "位于可升降侧窗与固定后窗的交界。看它后方的支柱如何连接车顶和下部结构。",
+  "en": "B-pillar trim"
+ },
+ "mirror_33": {
+  "id": "mirror",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "后视镜外壳",
+  "sys": "body",
+  "page": 90,
+  "what": "容纳调节机构和镜片。壳体通过窄支座与车门连接。",
+  "en": "Exterior mirror housing",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "mirrorTrim_34": {
+  "id": "mirrorTrim",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "后视镜下护板",
+  "sys": "body",
+  "page": 90,
+  "what": "包住镜片周边并连接外壳。观察不同材质之间的接缝。",
+  "en": "Mirror surround",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "mirrorStem_35": {
+  "id": "mirrorStem",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "后视镜支座",
+  "sys": "body",
+  "page": 90,
+  "what": "把镜壳支在门板外侧。车门打开时整面镜子跟着移动。",
+  "en": "Mirror base",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "mirrorGlass_36": {
+  "id": "mirrorGlass",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "外后视镜片",
+  "sys": "body",
+  "page": 90,
+  "what": "让驾驶者看到斜后方车道。调节镜面角度可以改变视野。",
+  "en": "Exterior mirror glass",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "wiper_37": {
+  "id": "wiper",
+  "place": "右",
+  "side": -1,
+  "motion": "wiper",
+  "name": "前雨刮臂与刮片",
+  "sys": "electric",
+  "page": 89,
+  "what": "两支刮臂把电机输出变成玻璃上的摆动。找靠近风挡下缘的两个转动支点。",
+  "en": "Windshield wiper",
+  "pivot": [
+   -0.825853,
+   0.880466,
+   -0.404376
+  ]
+ },
+ "airInlet_38": {
+  "id": "airInlet",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "前部进风口框",
+  "sys": "body",
+  "page": 16,
+  "what": "左右开口引导空气流向热交换器。顺着车头向里看散热器安装区域。",
+  "en": "Air intake surround"
+ },
+ "airSlat_39": {
+  "id": "airSlat",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "intakeMesh_40": {
+  "id": "intakeMesh",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "tailpipe_41": {
+  "id": "tailpipe",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "tailpipe_42": {
+  "id": "tailpipe",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "spoilerArm_43": {
+  "id": "spoilerArm",
+  "place": "右",
+  "side": -1,
+  "motion": "spoiler",
+  "name": "扰流板支架",
+  "sys": "body",
+  "page": 19,
+  "what": "从下方托起活动翼面。左右支撑需要同步移动，防止翼面偏斜。",
+  "en": "Spoiler support",
+  "pivot": [
+   1.808954,
+   0.917528,
+   0.000109
+  ]
+ },
+ "sill_44": {
+  "id": "sill",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "门槛外饰板",
+  "sys": "body",
+  "page": 9,
+  "what": "位于前后车轮之间。打开车门后，脚跨过的就是这里。",
+  "en": "Side skirt"
+ },
+ "door_45": {
+  "id": "door",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门外板",
+  "sys": "body",
+  "page": 11,
+  "what": "乘员从这里进入。注意向前连接的铰链和向后闭合的锁扣。",
+  "en": "Door outer skin",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "door_46": {
+  "id": "door",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门外板",
+  "sys": "body",
+  "page": 11,
+  "what": "乘员从这里进入。注意向前连接的铰链和向后闭合的锁扣。",
+  "en": "Door outer skin",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "fender_47": {
+  "id": "fender",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "前翼子板",
+  "sys": "body",
+  "page": 11,
+  "what": "罩在前轮外侧，前端环抱圆形头灯。转动车轮，比较轮胎与轮拱之间的距离。",
+  "en": "Front fender"
+ },
+ "pillar_48": {
+  "id": "pillar",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "车顶侧围",
+  "sys": "body",
+  "page": 9,
+  "what": "这圈结构围住侧窗。前端接前风挡，后端与后翼子板交汇。",
+  "en": "Roof side panel"
+ },
+ "quarter_49": {
+  "id": "quarter",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "后翼子板",
+  "sys": "body",
+  "page": 9,
+  "what": "覆盖后轮拱，车身在这里向两侧鼓起。沿车门后缝找到它与门板的交界。",
+  "en": "Rear quarter panel"
+ },
+ "doorGrip_50": {
+  "id": "doorGrip",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "隐藏式外门把手",
+  "sys": "body",
+  "page": 13,
+  "what": "平时与车门外侧靠齐。车门内的机构把拉动动作传给门锁。",
+  "en": "Flush door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "window_51": {
+  "id": "window",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "无框车窗玻璃",
+  "sys": "body",
+  "page": 89,
+  "what": "升起时上沿直接贴合车顶密封条。开门时玻璃会先下降一小段。",
+  "en": "Frameless door glass",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "quarterGlass_52": {
+  "id": "quarterGlass",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "后侧三角窗",
+  "sys": "body",
+  "page": 11,
+  "what": "前端接车门玻璃，后端顺着车顶弧线收尖。它固定在后排乘员身旁。",
+  "en": "Rear quarter glass"
+ },
+ "windowSeal_53": {
+  "id": "windowSeal",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "侧窗密封条",
+  "sys": "body",
+  "page": 13,
+  "what": "橡胶沿开口贴住玻璃边缘。注意车顶的密封条在车门开启时留在车身上。",
+  "en": "Window channels and seals"
+ },
+ "bPillarTrim_54": {
+  "id": "bPillarTrim",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "B柱外饰盖",
+  "sys": "body",
+  "page": 9,
+  "what": "位于可升降侧窗与固定后窗的交界。看它后方的支柱如何连接车顶和下部结构。",
+  "en": "B-pillar trim"
+ },
+ "mirror_55": {
+  "id": "mirror",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "后视镜外壳",
+  "sys": "body",
+  "page": 90,
+  "what": "容纳调节机构和镜片。壳体通过窄支座与车门连接。",
+  "en": "Exterior mirror housing",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "mirrorTrim_56": {
+  "id": "mirrorTrim",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "后视镜下护板",
+  "sys": "body",
+  "page": 90,
+  "what": "包住镜片周边并连接外壳。观察不同材质之间的接缝。",
+  "en": "Mirror surround",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "mirrorStem_57": {
+  "id": "mirrorStem",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "后视镜支座",
+  "sys": "body",
+  "page": 90,
+  "what": "把镜壳支在门板外侧。车门打开时整面镜子跟着移动。",
+  "en": "Mirror base",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "mirrorGlass_58": {
+  "id": "mirrorGlass",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "外后视镜片",
+  "sys": "body",
+  "page": 90,
+  "what": "让驾驶者看到斜后方车道。调节镜面角度可以改变视野。",
+  "en": "Exterior mirror glass",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "wiper_59": {
+  "id": "wiper",
+  "place": "左",
+  "side": 1,
+  "motion": "wiper",
+  "name": "前雨刮臂与刮片",
+  "sys": "electric",
+  "page": 89,
+  "what": "两支刮臂把电机输出变成玻璃上的摆动。找靠近风挡下缘的两个转动支点。",
+  "en": "Windshield wiper",
+  "pivot": [
+   -0.825853,
+   0.880466,
+   0.244286
+  ]
+ },
+ "airInlet_60": {
+  "id": "airInlet",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "前部进风口框",
+  "sys": "body",
+  "page": 16,
+  "what": "左右开口引导空气流向热交换器。顺着车头向里看散热器安装区域。",
+  "en": "Air intake surround"
+ },
+ "airSlat_61": {
+  "id": "airSlat",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "intakeMesh_62": {
+  "id": "intakeMesh",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "tailpipe_63": {
+  "id": "tailpipe",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "tailpipe_64": {
+  "id": "tailpipe",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "spoilerArm_65": {
+  "id": "spoilerArm",
+  "place": "左",
+  "side": 1,
+  "motion": "spoiler",
+  "name": "扰流板支架",
+  "sys": "body",
+  "page": 19,
+  "what": "从下方托起活动翼面。左右支撑需要同步移动，防止翼面偏斜。",
+  "en": "Spoiler support",
+  "pivot": [
+   1.808954,
+   0.917528,
+   0.000109
+  ]
+ },
+ "lampLens_66": {
+  "id": "lampLens",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前灯透明罩",
+  "sys": "electric",
+  "page": 87,
+  "what": "弧形灯罩贴合前翼子板，隔开水汽和尘土。透过它看中央透镜和周围的四个发光点。",
+  "en": "Headlamp cover",
+  "front": true
+ },
+ "lampHousing_67": {
+  "id": "lampHousing",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "黑色外壳托住前灯光学件，后端接线束。拆开后比较壳体开口和外侧灯罩的形状。",
+  "en": "Headlamp housing",
+  "front": true
+ },
+ "dayLight_68": {
+  "id": "dayLight",
+  "place": "右前 上外",
+  "side": -1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_69": {
+  "id": "dayLight",
+  "place": "右前 上内",
+  "side": -1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_70": {
+  "id": "dayLight",
+  "place": "右前 下外",
+  "side": -1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_71": {
+  "id": "dayLight",
+  "place": "右前 下内",
+  "side": -1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "frontSignal_72": {
+  "id": "frontSignal",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前转向灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "橙色闪烁表示车辆准备转弯。它位于左右进风口的上方。",
+  "en": "Front turn signal",
+  "front": true
+ },
+ "marker_73": {
+  "id": "marker",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "侧标志灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "从侧向观察车辆时帮助辨认车头。美规车型在前轮之前有琥珀色标志灯。",
+  "en": "Side marker",
+  "front": true
+ },
+ "tailCasing_74": {
+  "id": "tailCasing",
+  "place": "右后",
+  "side": -1,
+  "motion": "",
+  "name": "尾灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "把光带、侧灯和灯罩固定到车身上。壳体向两侧延伸到后翼子板。",
+  "en": "Tail lamp housing",
+  "front": false
+ },
+ "reflector_75": {
+  "id": "reflector",
+  "place": "右后",
+  "side": -1,
+  "motion": "",
+  "name": "后反光片",
+  "sys": "body",
+  "page": 14,
+  "what": "红色反光材料会把后车照射来的部分光线反射回去。它安装在尾灯更低的位置。",
+  "en": "Rear reflector",
+  "front": false
+ },
+ "lampLens_76": {
+  "id": "lampLens",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前灯透明罩",
+  "sys": "electric",
+  "page": 87,
+  "what": "弧形灯罩贴合前翼子板，隔开水汽和尘土。透过它看中央透镜和周围的四个发光点。",
+  "en": "Headlamp cover",
+  "front": true
+ },
+ "lampHousing_77": {
+  "id": "lampHousing",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "黑色外壳托住前灯光学件，后端接线束。拆开后比较壳体开口和外侧灯罩的形状。",
+  "en": "Headlamp housing",
+  "front": true
+ },
+ "dayLight_78": {
+  "id": "dayLight",
+  "place": "左前 上外",
+  "side": 1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_79": {
+  "id": "dayLight",
+  "place": "左前 上内",
+  "side": 1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_80": {
+  "id": "dayLight",
+  "place": "左前 下外",
+  "side": 1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "dayLight_81": {
+  "id": "dayLight",
+  "place": "左前 下内",
+  "side": 1,
+  "motion": "",
+  "name": "四点式日行灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "白天帮助其他道路使用者辨认车辆。每个前灯里有四枚分开的发光单元。",
+  "en": "Daytime running light",
+  "front": true
+ },
+ "frontSignal_82": {
+  "id": "frontSignal",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前转向灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "橙色闪烁表示车辆准备转弯。它位于左右进风口的上方。",
+  "en": "Front turn signal",
+  "front": true
+ },
+ "marker_83": {
+  "id": "marker",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "侧标志灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "从侧向观察车辆时帮助辨认车头。美规车型在前轮之前有琥珀色标志灯。",
+  "en": "Side marker",
+  "front": true
+ },
+ "tailCasing_84": {
+  "id": "tailCasing",
+  "place": "左后",
+  "side": 1,
+  "motion": "",
+  "name": "尾灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "把光带、侧灯和灯罩固定到车身上。壳体向两侧延伸到后翼子板。",
+  "en": "Tail lamp housing",
+  "front": false
+ },
+ "reflector_85": {
+  "id": "reflector",
+  "place": "左后",
+  "side": 1,
+  "motion": "",
+  "name": "后反光片",
+  "sys": "body",
+  "page": 14,
+  "what": "红色反光材料会把后车照射来的部分光线反射回去。它安装在尾灯更低的位置。",
+  "en": "Rear reflector",
+  "front": false
+ },
+ "stopLight_86": {
+  "id": "stopLight",
+  "place": "左后",
+  "side": 1,
+  "motion": "",
+  "name": "后组合制动灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "制动时亮度增强，提示后车正在减速。比较它与中间尾灯段和高位灯的位置。",
+  "en": "Brake light",
+  "front": false
+ },
+ "stopLight_87": {
+  "id": "stopLight",
+  "place": "右后",
+  "side": -1,
+  "motion": "",
+  "name": "后组合制动灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "制动时亮度增强，提示后车正在减速。比较它与中间尾灯段和高位灯的位置。",
+  "en": "Brake light",
+  "front": false
+ },
+ "tailBar_88": {
+  "id": "tailBar",
+  "place": "后",
+  "side": 0,
+  "motion": "",
+  "name": "贯穿式尾灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "一条红色光带横贯车尾，让后车看清车辆宽度。分别找两端灯体和中间横段。",
+  "en": "Rear light bar",
+  "front": false
+ },
+ "tailCasing_89": {
+  "id": "tailCasing",
+  "place": "后",
+  "side": 0,
+  "motion": "",
+  "name": "尾灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "把光带、侧灯和灯罩固定到车身上。壳体向两侧延伸到后翼子板。",
+  "en": "Tail lamp housing",
+  "front": false
+ },
+ "stopCenter_90": {
+  "id": "stopCenter",
+  "place": "",
+  "side": 0,
+  "motion": "trunk",
+  "name": "高位刹车灯",
+  "sys": "electric",
+  "page": 87,
+  "what": "中央制动信号从较高的位置提示后车。它竖立在发动机通风格栅的中央。",
+  "en": "High-mounted brake light",
+  "pivot": [
+   1.524778,
+   1.007678,
+   0.000109
+  ]
+ },
+ "tire_91": {
+  "id": "tire",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "tire_92": {
+  "id": "tire",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "rim_93": {
+  "id": "rim",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_94": {
+  "id": "wheelBolt",
+  "place": "右前 1 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_95": {
+  "id": "wheelBolt",
+  "place": "右前 1 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_96": {
+  "id": "wheelBolt",
+  "place": "右前 2 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_97": {
+  "id": "wheelBolt",
+  "place": "右前 2 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_98": {
+  "id": "wheelBolt",
+  "place": "右前 3 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_99": {
+  "id": "wheelBolt",
+  "place": "右前 3 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_100": {
+  "id": "wheelBolt",
+  "place": "右前 4 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_101": {
+  "id": "wheelBolt",
+  "place": "右前 4 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_102": {
+  "id": "wheelBolt",
+  "place": "右前 5 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelBolt_103": {
+  "id": "wheelBolt",
+  "place": "右前 5 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelCap_104": {
+  "id": "wheelCap",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelCrest_105": {
+  "id": "wheelCrest",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈盾徽",
+  "sys": "chassis",
+  "page": 55,
+  "what": "小盾徽随轮圈和轮心盖一同转动。比较轮心与前盖上两处不同大小的标识。",
+  "en": "Center cap crest",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "valveStem_106": {
+  "id": "valveStem",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "valveStem_107": {
+  "id": "valveStem",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "tire_108": {
+  "id": "tire",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "tire_109": {
+  "id": "tire",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "rim_110": {
+  "id": "rim",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_111": {
+  "id": "wheelBolt",
+  "place": "右后 1 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_112": {
+  "id": "wheelBolt",
+  "place": "右后 1 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_113": {
+  "id": "wheelBolt",
+  "place": "右后 2 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_114": {
+  "id": "wheelBolt",
+  "place": "右后 2 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_115": {
+  "id": "wheelBolt",
+  "place": "右后 3 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_116": {
+  "id": "wheelBolt",
+  "place": "右后 3 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_117": {
+  "id": "wheelBolt",
+  "place": "右后 4 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_118": {
+  "id": "wheelBolt",
+  "place": "右后 4 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_119": {
+  "id": "wheelBolt",
+  "place": "右后 5 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelBolt_120": {
+  "id": "wheelBolt",
+  "place": "右后 5 号",
+  "side": -1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelCap_121": {
+  "id": "wheelCap",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelCrest_122": {
+  "id": "wheelCrest",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈盾徽",
+  "sys": "chassis",
+  "page": 55,
+  "what": "小盾徽随轮圈和轮心盖一同转动。比较轮心与前盖上两处不同大小的标识。",
+  "en": "Center cap crest",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "valveStem_123": {
+  "id": "valveStem",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "valveStem_124": {
+  "id": "valveStem",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "tire_125": {
+  "id": "tire",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "tire_126": {
+  "id": "tire",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "rim_127": {
+  "id": "rim",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_128": {
+  "id": "wheelBolt",
+  "place": "左后 1 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_129": {
+  "id": "wheelBolt",
+  "place": "左后 1 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_130": {
+  "id": "wheelBolt",
+  "place": "左后 2 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_131": {
+  "id": "wheelBolt",
+  "place": "左后 2 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_132": {
+  "id": "wheelBolt",
+  "place": "左后 3 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_133": {
+  "id": "wheelBolt",
+  "place": "左后 3 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_134": {
+  "id": "wheelBolt",
+  "place": "左后 4 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_135": {
+  "id": "wheelBolt",
+  "place": "左后 4 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_136": {
+  "id": "wheelBolt",
+  "place": "左后 5 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelBolt_137": {
+  "id": "wheelBolt",
+  "place": "左后 5 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelCap_138": {
+  "id": "wheelCap",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelCrest_139": {
+  "id": "wheelCrest",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈盾徽",
+  "sys": "chassis",
+  "page": 55,
+  "what": "小盾徽随轮圈和轮心盖一同转动。比较轮心与前盖上两处不同大小的标识。",
+  "en": "Center cap crest",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "valveStem_140": {
+  "id": "valveStem",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "valveStem_141": {
+  "id": "valveStem",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "tire_142": {
+  "id": "tire",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "tire_143": {
+  "id": "tire",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮胎",
+  "sys": "chassis",
+  "page": 54,
+  "what": "胎面接地，把驱动、制动和转弯的力传给路面。前轮 245/35 ZR20，后轮 305/30 ZR21。",
+  "en": "Tire",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "rim_144": {
+  "id": "rim",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_145": {
+  "id": "wheelBolt",
+  "place": "左前 1 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_146": {
+  "id": "wheelBolt",
+  "place": "左前 1 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_147": {
+  "id": "wheelBolt",
+  "place": "左前 2 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_148": {
+  "id": "wheelBolt",
+  "place": "左前 2 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_149": {
+  "id": "wheelBolt",
+  "place": "左前 3 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_150": {
+  "id": "wheelBolt",
+  "place": "左前 3 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_151": {
+  "id": "wheelBolt",
+  "place": "左前 4 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_152": {
+  "id": "wheelBolt",
+  "place": "左前 4 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_153": {
+  "id": "wheelBolt",
+  "place": "左前 5 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelBolt_154": {
+  "id": "wheelBolt",
+  "place": "左前 5 号",
+  "side": 1,
+  "motion": "wheel",
+  "name": "车轮螺栓",
+  "sys": "chassis",
+  "page": 55,
+  "what": "五个螺栓把轮圈压紧在轮毂安装面上。它们跟随轮毂转动，中央盖板单独固定。",
+  "en": "Wheel bolt",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelCap_155": {
+  "id": "wheelCap",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelCrest_156": {
+  "id": "wheelCrest",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈盾徽",
+  "sys": "chassis",
+  "page": 55,
+  "what": "小盾徽随轮圈和轮心盖一同转动。比较轮心与前盖上两处不同大小的标识。",
+  "en": "Center cap crest",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "valveStem_157": {
+  "id": "valveStem",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "valveStem_158": {
+  "id": "valveStem",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "充气气门嘴",
+  "sys": "chassis",
+  "page": 54,
+  "what": "从轮圈靠外的一侧给轮胎充气。轮胎里面的传感器可以装在它附近。",
+  "en": "Tire valve",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "rearCushion_159": {
+  "id": "rearCushion",
+  "place": "右后",
+  "side": -1,
+  "motion": "",
+  "name": "后排座垫",
+  "sys": "cabin",
+  "page": 122,
+  "what": "两张后排小座椅组成2+2布局。前排座位向后移动时，后排腿部空间也会缩小。",
+  "en": "Rear seat cushion",
+  "front": false
+ },
+ "rearBack_160": {
+  "id": "rearBack",
+  "place": "右后",
+  "side": -1,
+  "motion": "",
+  "name": "后排可折靠背",
+  "sys": "cabin",
+  "page": 122,
+  "what": "向前放倒靠背可形成临时置物平面。留意靠背底部的铰接位置。",
+  "en": "Folding rear backrest",
+  "front": false
+ },
+ "seatTrack_161": {
+  "id": "seatTrack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排滑轨",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两条平行轨道连接座椅和地板。前后移动后锁止机构把座椅固定在选定位置。",
+  "en": "Front seat rails",
+  "front": true
+ },
+ "seatTrack_162": {
+  "id": "seatTrack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排滑轨",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两条平行轨道连接座椅和地板。前后移动后锁止机构把座椅固定在选定位置。",
+  "en": "Front seat rails",
+  "front": true
+ },
+ "seatHeater_163": {
+  "id": "seatHeater",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "座椅加热垫",
+  "sys": "electric",
+  "page": 121,
+  "what": "电流让座垫表层下的发热元件升温。它加热身体接触的表面，与空调热风的路径不同。",
+  "en": "Seat heating pad",
+  "front": true
+ },
+ "seatControl_164": {
+  "id": "seatControl",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "seatControl_165": {
+  "id": "seatControl",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "seatControl_166": {
+  "id": "seatControl",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "buckle_167": {
+  "id": "buckle",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "安全带带扣",
+  "sys": "body",
+  "page": 15,
+  "what": "锁住安全带插片。红色按键释放锁止机构，位置靠近中央通道。",
+  "en": "Seat belt buckle",
+  "front": true
+ },
+ "buckle_168": {
+  "id": "buckle",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "安全带带扣",
+  "sys": "body",
+  "page": 15,
+  "what": "锁住安全带插片。红色按键释放锁止机构，位置靠近中央通道。",
+  "en": "Seat belt buckle",
+  "front": true
+ },
+ "belt_169": {
+  "id": "belt",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "安全带肩部导向环",
+  "sys": "body",
+  "page": 14,
+  "what": "织带从卷收器向上穿过导向环，再向下经过乘员肩部。导向环固定在车门后方靠近肩膀的位置。",
+  "en": "Shoulder belt guide"
+ },
+ "belt_170": {
+  "id": "belt",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "安全带肩部导向环",
+  "sys": "body",
+  "page": 14,
+  "what": "织带从卷收器向上穿过导向环，再向下经过乘员肩部。导向环固定在车门后方靠近肩膀的位置。",
+  "en": "Shoulder belt guide"
+ },
+ "doorCard_171": {
+  "id": "doorCard",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorCard_172": {
+  "id": "doorCard",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "insideGrip_173": {
+  "id": "insideGrip",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "内开门把手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "拉起把手释放门锁。旁边更长的扶手用于拉回整扇车门。",
+  "en": "Interior door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "insideGrip_174": {
+  "id": "insideGrip",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "内开门把手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "拉起把手释放门锁。旁边更长的扶手用于拉回整扇车门。",
+  "en": "Interior door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorPocket_175": {
+  "id": "doorPocket",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "门板储物袋",
+  "sys": "cabin",
+  "page": 123,
+  "what": "收纳小件物品。它位于扶手下方，向座舱一侧敞开。",
+  "en": "Door pocket",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorPocket_176": {
+  "id": "doorPocket",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "门板储物袋",
+  "sys": "cabin",
+  "page": 123,
+  "what": "收纳小件物品。它位于扶手下方，向座舱一侧敞开。",
+  "en": "Door pocket",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "windowSwitch_177": {
+  "id": "windowSwitch",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "windowSwitch_178": {
+  "id": "windowSwitch",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "windowSwitch_179": {
+  "id": "windowSwitch",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorSpeaker_180": {
+  "id": "doorSpeaker",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorSpeaker_181": {
+  "id": "doorSpeaker",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorSpeaker_182": {
+  "id": "doorSpeaker",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorHinge_183": {
+  "id": "doorHinge",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门铰链",
+  "sys": "body",
+  "page": 12,
+  "what": "上下两个铰链支撑车门。转动车门时，两个铰链沿同一条轴线工作。",
+  "en": "Door hinges",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorHinge_184": {
+  "id": "doorHinge",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门铰链",
+  "sys": "body",
+  "page": 12,
+  "what": "上下两个铰链支撑车门。转动车门时，两个铰链沿同一条轴线工作。",
+  "en": "Door hinges",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorBeam_185": {
+  "id": "doorBeam",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门防撞梁",
+  "sys": "body",
+  "page": 14,
+  "what": "横跨车门内部，侧碰时分散冲击载荷。拆下内饰板后能看到它与门框两端的连接。",
+  "en": "Side impact beam",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorLatch_186": {
+  "id": "doorLatch",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "门锁锁体",
+  "sys": "body",
+  "page": 13,
+  "what": "位于车门后缘。关门时锁爪扣住车身上的锁扣，拉动内把手可以释放。",
+  "en": "Door latch",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorLatch_187": {
+  "id": "doorLatch",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "门锁锁体",
+  "sys": "body",
+  "page": 13,
+  "what": "位于车门后缘。关门时锁爪扣住车身上的锁扣，拉动内把手可以释放。",
+  "en": "Door latch",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "regulator_188": {
+  "id": "regulator",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车窗升降导轨",
+  "sys": "electric",
+  "page": 89,
+  "what": "导轨约束玻璃在门内的路径。无框玻璃合门后需与车顶密封条重新贴合。",
+  "en": "Window regulator rails",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "windowMotor_189": {
+  "id": "windowMotor",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "升窗电机",
+  "sys": "electric",
+  "page": 89,
+  "what": "电机通过减速机构带动升降器。改变旋转方向就能让玻璃上升或下降。",
+  "en": "Window lift motor",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "windowMotor_190": {
+  "id": "windowMotor",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "升窗电机",
+  "sys": "electric",
+  "page": 89,
+  "what": "电机通过减速机构带动升降器。改变旋转方向就能让玻璃上升或下降。",
+  "en": "Window lift motor",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "rearCushion_191": {
+  "id": "rearCushion",
+  "place": "左后",
+  "side": 1,
+  "motion": "",
+  "name": "后排座垫",
+  "sys": "cabin",
+  "page": 122,
+  "what": "两张后排小座椅组成2+2布局。前排座位向后移动时，后排腿部空间也会缩小。",
+  "en": "Rear seat cushion",
+  "front": false
+ },
+ "rearBack_192": {
+  "id": "rearBack",
+  "place": "左后",
+  "side": 1,
+  "motion": "",
+  "name": "后排可折靠背",
+  "sys": "cabin",
+  "page": 122,
+  "what": "向前放倒靠背可形成临时置物平面。留意靠背底部的铰接位置。",
+  "en": "Folding rear backrest",
+  "front": false
+ },
+ "seatTrack_193": {
+  "id": "seatTrack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排滑轨",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两条平行轨道连接座椅和地板。前后移动后锁止机构把座椅固定在选定位置。",
+  "en": "Front seat rails",
+  "front": true
+ },
+ "seatTrack_194": {
+  "id": "seatTrack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排滑轨",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两条平行轨道连接座椅和地板。前后移动后锁止机构把座椅固定在选定位置。",
+  "en": "Front seat rails",
+  "front": true
+ },
+ "seatHeater_195": {
+  "id": "seatHeater",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "座椅加热垫",
+  "sys": "electric",
+  "page": 121,
+  "what": "电流让座垫表层下的发热元件升温。它加热身体接触的表面，与空调热风的路径不同。",
+  "en": "Seat heating pad",
+  "front": true
+ },
+ "seatControl_196": {
+  "id": "seatControl",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "seatControl_197": {
+  "id": "seatControl",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "seatControl_198": {
+  "id": "seatControl",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "buckle_199": {
+  "id": "buckle",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "安全带带扣",
+  "sys": "body",
+  "page": 15,
+  "what": "锁住安全带插片。红色按键释放锁止机构，位置靠近中央通道。",
+  "en": "Seat belt buckle",
+  "front": true
+ },
+ "buckle_200": {
+  "id": "buckle",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "安全带带扣",
+  "sys": "body",
+  "page": 15,
+  "what": "锁住安全带插片。红色按键释放锁止机构，位置靠近中央通道。",
+  "en": "Seat belt buckle",
+  "front": true
+ },
+ "belt_201": {
+  "id": "belt",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "安全带肩部导向环",
+  "sys": "body",
+  "page": 14,
+  "what": "织带从卷收器向上穿过导向环，再向下经过乘员肩部。导向环固定在车门后方靠近肩膀的位置。",
+  "en": "Shoulder belt guide"
+ },
+ "belt_202": {
+  "id": "belt",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "安全带肩部导向环",
+  "sys": "body",
+  "page": 14,
+  "what": "织带从卷收器向上穿过导向环，再向下经过乘员肩部。导向环固定在车门后方靠近肩膀的位置。",
+  "en": "Shoulder belt guide"
+ },
+ "doorCard_203": {
+  "id": "doorCard",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorCard_204": {
+  "id": "doorCard",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "insideGrip_205": {
+  "id": "insideGrip",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "内开门把手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "拉起把手释放门锁。旁边更长的扶手用于拉回整扇车门。",
+  "en": "Interior door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "insideGrip_206": {
+  "id": "insideGrip",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "内开门把手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "拉起把手释放门锁。旁边更长的扶手用于拉回整扇车门。",
+  "en": "Interior door handle",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorPocket_207": {
+  "id": "doorPocket",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "门板储物袋",
+  "sys": "cabin",
+  "page": 123,
+  "what": "收纳小件物品。它位于扶手下方，向座舱一侧敞开。",
+  "en": "Door pocket",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorPocket_208": {
+  "id": "doorPocket",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "门板储物袋",
+  "sys": "cabin",
+  "page": 123,
+  "what": "收纳小件物品。它位于扶手下方，向座舱一侧敞开。",
+  "en": "Door pocket",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "windowSwitch_209": {
+  "id": "windowSwitch",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "windowSwitch_210": {
+  "id": "windowSwitch",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "windowSwitch_211": {
+  "id": "windowSwitch",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车窗升降开关",
+  "sys": "electric",
+  "page": 89,
+  "what": "按键给车门控制单元发送升降请求。带动车窗的是门板内部的电动机构。",
+  "en": "Window switches",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorSpeaker_212": {
+  "id": "doorSpeaker",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorSpeaker_213": {
+  "id": "doorSpeaker",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorSpeaker_214": {
+  "id": "doorSpeaker",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门扬声器",
+  "sys": "electric",
+  "page": 120,
+  "what": "振膜推动空气产生声音。门板上的圆形网罩提供保护并让声音传出来。",
+  "en": "Door speaker",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorHinge_215": {
+  "id": "doorHinge",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门铰链",
+  "sys": "body",
+  "page": 12,
+  "what": "上下两个铰链支撑车门。转动车门时，两个铰链沿同一条轴线工作。",
+  "en": "Door hinges",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorHinge_216": {
+  "id": "doorHinge",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门铰链",
+  "sys": "body",
+  "page": 12,
+  "what": "上下两个铰链支撑车门。转动车门时，两个铰链沿同一条轴线工作。",
+  "en": "Door hinges",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorBeam_217": {
+  "id": "doorBeam",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门防撞梁",
+  "sys": "body",
+  "page": 14,
+  "what": "横跨车门内部，侧碰时分散冲击载荷。拆下内饰板后能看到它与门框两端的连接。",
+  "en": "Side impact beam",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorLatch_218": {
+  "id": "doorLatch",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "门锁锁体",
+  "sys": "body",
+  "page": 13,
+  "what": "位于车门后缘。关门时锁爪扣住车身上的锁扣，拉动内把手可以释放。",
+  "en": "Door latch",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorLatch_219": {
+  "id": "doorLatch",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "门锁锁体",
+  "sys": "body",
+  "page": 13,
+  "what": "位于车门后缘。关门时锁爪扣住车身上的锁扣，拉动内把手可以释放。",
+  "en": "Door latch",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "regulator_220": {
+  "id": "regulator",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车窗升降导轨",
+  "sys": "electric",
+  "page": 89,
+  "what": "导轨约束玻璃在门内的路径。无框玻璃合门后需与车顶密封条重新贴合。",
+  "en": "Window regulator rails",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "windowMotor_221": {
+  "id": "windowMotor",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "升窗电机",
+  "sys": "electric",
+  "page": 89,
+  "what": "电机通过减速机构带动升降器。改变旋转方向就能让玻璃上升或下降。",
+  "en": "Window lift motor",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "windowMotor_222": {
+  "id": "windowMotor",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "升窗电机",
+  "sys": "electric",
+  "page": 89,
+  "what": "电机通过减速机构带动升降器。改变旋转方向就能让玻璃上升或下降。",
+  "en": "Window lift motor",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "carpet_223": {
+  "id": "carpet",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "座舱地毯",
+  "sys": "cabin",
+  "page": 122,
+  "what": "覆盖座舱地板并吸收部分噪声。座椅导轨的安装点穿过地毯连接车身。",
+  "en": "Carpeting"
+ },
+ "rearShelf_224": {
+  "id": "rearShelf",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后窗下饰板",
+  "sys": "cabin",
+  "page": 122,
+  "what": "位于后排靠背与后窗之间。它覆盖座舱后部和发动机舱之间的区域。",
+  "en": "Rear parcel shelf"
+ },
+ "rearShelf_225": {
+  "id": "rearShelf",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后窗下饰板",
+  "sys": "cabin",
+  "page": 122,
+  "what": "位于后排靠背与后窗之间。它覆盖座舱后部和发动机舱之间的区域。",
+  "en": "Rear parcel shelf"
+ },
+ "dash_226": {
+  "id": "dash",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台",
+  "sys": "cabin",
+  "page": 117,
+  "what": "托住仪表、中央显示屏和风口。驾驶者一侧有凸起遮光罩，副驾驶一侧保留舒展的横向饰条。",
+  "en": "Dashboard"
+ },
+ "dash_227": {
+  "id": "dash",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台",
+  "sys": "cabin",
+  "page": 117,
+  "what": "托住仪表、中央显示屏和风口。驾驶者一侧有凸起遮光罩，副驾驶一侧保留舒展的横向饰条。",
+  "en": "Dashboard"
+ },
+ "steeringWheel_228": {
+  "id": "steeringWheel",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "多功能方向盘",
+  "sys": "cabin",
+  "page": 117,
+  "what": "双手控制前轮的指向。透过上半个握圈可以看到中央发动机转速表。",
+  "en": "Multifunction steering wheel",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelAirbag_229": {
+  "id": "wheelAirbag",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "方向盘安全气囊",
+  "sys": "cabin",
+  "page": 15,
+  "what": "位于方向盘中央饰盖下方。袋体和气体发生器藏在模块内，外侧能看到的是饰盖。",
+  "en": "Driver airbag",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelHorn_230": {
+  "id": "wheelHorn",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "喇叭按压盖",
+  "sys": "cabin",
+  "page": 117,
+  "what": "按压中央区域可以接通喇叭开关。中间嵌入盾徽，盖板随方向盘一起旋转。",
+  "en": "Horn pad",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "handCrest_231": {
+  "id": "handCrest",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "方向盘盾徽",
+  "sys": "cabin",
+  "page": 117,
+  "what": "位于驾驶者正前方。和前盖盾徽相比，这一枚更小并嵌在圆形饰盖上。",
+  "en": "Steering wheel crest",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "paddle_232": {
+  "id": "paddle",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "PDK换挡拨片",
+  "sys": "cabin",
+  "page": 118,
+  "what": "左侧减挡，右侧升挡。拨动时向变速箱控制器发出请求，实际挡位还要满足控制条件。",
+  "en": "PDK shift paddle",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "paddle_233": {
+  "id": "paddle",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "PDK换挡拨片",
+  "sys": "cabin",
+  "page": 118,
+  "what": "左侧减挡，右侧升挡。拨动时向变速箱控制器发出请求，实际挡位还要满足控制条件。",
+  "en": "PDK shift paddle",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "lever_234": {
+  "id": "lever",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "转向柱组合拨杆",
+  "sys": "electric",
+  "page": 88,
+  "what": "驾驶者可在方向盘后侧操作转向灯或雨刮。拨杆固定在转向柱护罩两边。",
+  "en": "Steering column stalk"
+ },
+ "lever_235": {
+  "id": "lever",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "转向柱组合拨杆",
+  "sys": "electric",
+  "page": 88,
+  "what": "驾驶者可在方向盘后侧操作转向灯或雨刮。拨杆固定在转向柱护罩两边。",
+  "en": "Steering column stalk"
+ },
+ "paddle_236": {
+  "id": "paddle",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "PDK换挡拨片",
+  "sys": "cabin",
+  "page": 118,
+  "what": "左侧减挡，右侧升挡。拨动时向变速箱控制器发出请求，实际挡位还要满足控制条件。",
+  "en": "PDK shift paddle",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "paddle_237": {
+  "id": "paddle",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "PDK换挡拨片",
+  "sys": "cabin",
+  "page": 118,
+  "what": "左侧减挡，右侧升挡。拨动时向变速箱控制器发出请求，实际挡位还要满足控制条件。",
+  "en": "PDK shift paddle",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "lever_238": {
+  "id": "lever",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "转向柱组合拨杆",
+  "sys": "electric",
+  "page": 88,
+  "what": "驾驶者可在方向盘后侧操作转向灯或雨刮。拨杆固定在转向柱护罩两边。",
+  "en": "Steering column stalk"
+ },
+ "lever_239": {
+  "id": "lever",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "转向柱组合拨杆",
+  "sys": "electric",
+  "page": 88,
+  "what": "驾驶者可在方向盘后侧操作转向灯或雨刮。拨杆固定在转向柱护罩两边。",
+  "en": "Steering column stalk"
+ },
+ "dashTrim_240": {
+  "id": "dashTrim",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台饰条",
+  "sys": "cabin",
+  "page": 117,
+  "what": "横向饰条把仪表台和门板内饰连在视觉上。沿它的下缘找到通风口。",
+  "en": "Dashboard trim"
+ },
+ "dashTrim_241": {
+  "id": "dashTrim",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台饰条",
+  "sys": "cabin",
+  "page": 117,
+  "what": "横向饰条把仪表台和门板内饰连在视觉上。沿它的下缘找到通风口。",
+  "en": "Dashboard trim"
+ },
+ "cluster_242": {
+  "id": "cluster",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "左右数字仪表",
+  "sys": "electric",
+  "page": 118,
+  "what": "数字屏围绕中央机械指针表排列。左侧可显示车速，右侧可切换车辆信息。",
+  "en": "Digital instrument displays"
+ },
+ "cluster_243": {
+  "id": "cluster",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "左右数字仪表",
+  "sys": "electric",
+  "page": 118,
+  "what": "数字屏围绕中央机械指针表排列。左侧可显示车速，右侧可切换车辆信息。",
+  "en": "Digital instrument displays"
+ },
+ "tach_244": {
+  "id": "tach",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "转速表",
+  "sys": "electric",
+  "page": 118,
+  "what": "中央指针所指数字乘以一千，就是发动机每分钟的转数。升挡时车速可以继续上升，转速却可能回落。",
+  "en": "Analog tachometer"
+ },
+ "tach_245": {
+  "id": "tach",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "转速表",
+  "sys": "electric",
+  "page": 118,
+  "what": "中央指针所指数字乘以一千，就是发动机每分钟的转数。升挡时车速可以继续上升，转速却可能回落。",
+  "en": "Analog tachometer"
+ },
+ "tach_246": {
+  "id": "tach",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "转速表",
+  "sys": "electric",
+  "page": 118,
+  "what": "中央指针所指数字乘以一千，就是发动机每分钟的转数。升挡时车速可以继续上升，转速却可能回落。",
+  "en": "Analog tachometer"
+ },
+ "tach_247": {
+  "id": "tach",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "转速表",
+  "sys": "electric",
+  "page": 118,
+  "what": "中央指针所指数字乘以一千，就是发动机每分钟的转数。升挡时车速可以继续上升，转速却可能回落。",
+  "en": "Analog tachometer"
+ },
+ "tachNeedle_248": {
+  "id": "tachNeedle",
+  "place": "",
+  "side": 0,
+  "motion": "tach",
+  "name": "转速表指针",
+  "sys": "electric",
+  "page": 118,
+  "what": "转动角度反映发动机转速。观察变速箱升挡前后的指针位置。",
+  "en": "Tachometer needle",
+  "pivot": [
+   -0.565,
+   0.882,
+   0.384
+  ]
+ },
+ "tachNeedle_249": {
+  "id": "tachNeedle",
+  "place": "",
+  "side": 0,
+  "motion": "tach",
+  "name": "转速表指针",
+  "sys": "electric",
+  "page": 118,
+  "what": "转动角度反映发动机转速。观察变速箱升挡前后的指针位置。",
+  "en": "Tachometer needle",
+  "pivot": [
+   -0.565,
+   0.882,
+   0.384
+  ]
+ },
+ "pcm_250": {
+  "id": "pcm",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PCM中控触摸屏",
+  "sys": "cabin",
+  "page": 118,
+  "what": "右手侧的10.9英寸屏幕可调用地图、媒体和车辆设置。仪表屏和中控屏各有分工。",
+  "en": "PCM touchscreen"
+ },
+ "pcm_251": {
+  "id": "pcm",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PCM中控触摸屏",
+  "sys": "cabin",
+  "page": 118,
+  "what": "右手侧的10.9英寸屏幕可调用地图、媒体和车辆设置。仪表屏和中控屏各有分工。",
+  "en": "PCM touchscreen"
+ },
+ "passengerBox_252": {
+  "id": "passengerBox",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "手套箱",
+  "sys": "cabin",
+  "page": 122,
+  "what": "位于副驾前方的仪表台下部。打开盖板可取用小件物品。",
+  "en": "Glove compartment"
+ },
+ "passengerCup_253": {
+  "id": "passengerCup",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "副驾弹出杯架",
+  "sys": "cabin",
+  "page": 122,
+  "what": "收起时藏在副驾出风口下方。拉出后杯托承住饮料杯底。",
+  "en": "Passenger cup holder"
+ },
+ "vent_254": {
+  "id": "vent",
+  "place": "左侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_255": {
+  "id": "vent",
+  "place": "左侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_256": {
+  "id": "vent",
+  "place": "左侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_257": {
+  "id": "vent",
+  "place": "右侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_258": {
+  "id": "vent",
+  "place": "右侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_259": {
+  "id": "vent",
+  "place": "右侧",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_260": {
+  "id": "vent",
+  "place": "中央左",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_261": {
+  "id": "vent",
+  "place": "中央左",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_262": {
+  "id": "vent",
+  "place": "中央左",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_263": {
+  "id": "vent",
+  "place": "中央右",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_264": {
+  "id": "vent",
+  "place": "中央右",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "vent_265": {
+  "id": "vent",
+  "place": "中央右",
+  "side": 0,
+  "motion": "",
+  "name": "出风口",
+  "sys": "cabin",
+  "page": 121,
+  "what": "叶片改变气流方向。看左右侧风口与中控下方一对风口的位置。",
+  "en": "Air vent"
+ },
+ "switchKey_266": {
+  "id": "switchKey",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "点火起动开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "起动开关位于方向盘左边。它把驾驶者的操作传给车辆控制系统。",
+  "en": "Ignition switch"
+ },
+ "switchKey_267": {
+  "id": "switchKey",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "点火起动开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "起动开关位于方向盘左边。它把驾驶者的操作传给车辆控制系统。",
+  "en": "Ignition switch"
+ },
+ "switchKey_268": {
+  "id": "switchKey",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "点火起动开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "起动开关位于方向盘左边。它把驾驶者的操作传给车辆控制系统。",
+  "en": "Ignition switch"
+ },
+ "console_269": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ },
+ "console_270": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ },
+ "console_271": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ },
+ "centralCup_272": {
+  "id": "centralCup",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央杯架",
+  "sys": "cabin",
+  "page": 122,
+  "what": "中央通道上的独立杯架可以拆下。杯架和中央扶手之间留有取用空间。",
+  "en": "Center cup holder"
+ },
+ "centralCup_273": {
+  "id": "centralCup",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央杯架",
+  "sys": "cabin",
+  "page": 122,
+  "what": "中央通道上的独立杯架可以拆下。杯架和中央扶手之间留有取用空间。",
+  "en": "Center cup holder"
+ },
+ "valance_274": {
+  "id": "valance",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后保险杠下饰板",
+  "sys": "body",
+  "page": 18,
+  "what": "下方开口为两侧排气尾管留出空间。中间有窄条和网格，观察尾管出口和车尾中央的区别。",
+  "en": "Rear valance"
+ },
+ "chin_275": {
+  "id": "chin",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "前扰流唇",
+  "sys": "body",
+  "page": 16,
+  "what": "沿前保险杠下缘伸出，改变车头下方气流。向两侧看它怎样过渡到前轮拱附近。",
+  "en": "Front spoiler lip"
+ },
+ "intakeMesh_276": {
+  "id": "intakeMesh",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "valance_277": {
+  "id": "valance",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后保险杠下饰板",
+  "sys": "body",
+  "page": 18,
+  "what": "下方开口为两侧排气尾管留出空间。中间有窄条和网格，观察尾管出口和车尾中央的区别。",
+  "en": "Rear valance"
+ },
+ "valance_278": {
+  "id": "valance",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "后保险杠下饰板",
+  "sys": "body",
+  "page": 18,
+  "what": "下方开口为两侧排气尾管留出空间。中间有窄条和网格，观察尾管出口和车尾中央的区别。",
+  "en": "Rear valance"
+ },
+ "tailpipe_279": {
+  "id": "tailpipe",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "lampHousing_280": {
+  "id": "lampHousing",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "黑色外壳托住前灯光学件，后端接线束。拆开后比较壳体开口和外侧灯罩的形状。",
+  "en": "Headlamp housing",
+  "front": true
+ },
+ "tailpipe_281": {
+  "id": "tailpipe",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "lampHousing_282": {
+  "id": "lampHousing",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯壳体",
+  "sys": "electric",
+  "page": 87,
+  "what": "黑色外壳托住前灯光学件，后端接线束。拆开后比较壳体开口和外侧灯罩的形状。",
+  "en": "Headlamp housing",
+  "front": true
+ },
+ "lampBezel_283": {
+  "id": "lampBezel",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_284": {
+  "id": "lampBezel",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_285": {
+  "id": "lampBezel",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_286": {
+  "id": "lampBezel",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "projectorCup_287": {
+  "id": "projectorCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_288": {
+  "id": "projectorCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_289": {
+  "id": "projectorCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projector_290": {
+  "id": "projector",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯投射透镜",
+  "sys": "electric",
+  "page": 87,
+  "what": "透镜把光源的光线投向车前。它位于四个日行灯发光点之间。",
+  "en": "Projector lens",
+  "front": true
+ },
+ "projectorCup_291": {
+  "id": "projectorCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_292": {
+  "id": "projectorCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "dayLightCup_293": {
+  "id": "dayLightCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_294": {
+  "id": "dayLightCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_295": {
+  "id": "dayLightCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_296": {
+  "id": "dayLightCup",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "airSlat_297": {
+  "id": "airSlat",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "airSlat_298": {
+  "id": "airSlat",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "intakeMesh_299": {
+  "id": "intakeMesh",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "airInlet_300": {
+  "id": "airInlet",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "前部进风口框",
+  "sys": "body",
+  "page": 16,
+  "what": "左右开口引导空气流向热交换器。顺着车头向里看散热器安装区域。",
+  "en": "Air intake surround"
+ },
+ "tailpipe_301": {
+  "id": "tailpipe",
+  "place": "右",
+  "side": -1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "lampBezel_302": {
+  "id": "lampBezel",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_303": {
+  "id": "lampBezel",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_304": {
+  "id": "lampBezel",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "lampBezel_305": {
+  "id": "lampBezel",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前灯下饰条",
+  "sys": "body",
+  "page": 11,
+  "what": "衔接前灯下方的曲面。比较左右饰条与透明罩的位置关系。",
+  "en": "Headlamp trim",
+  "front": true
+ },
+ "projectorCup_306": {
+  "id": "projectorCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_307": {
+  "id": "projectorCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_308": {
+  "id": "projectorCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projector_309": {
+  "id": "projector",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯投射透镜",
+  "sys": "electric",
+  "page": 87,
+  "what": "透镜把光源的光线投向车前。它位于四个日行灯发光点之间。",
+  "en": "Projector lens",
+  "front": true
+ },
+ "projectorCup_310": {
+  "id": "projectorCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "projectorCup_311": {
+  "id": "projectorCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "大灯反光杯",
+  "sys": "electric",
+  "page": 87,
+  "what": "曲面把向四周散射的光折回照明方向。观察反光杯怎样包住透镜。",
+  "en": "Headlamp reflector",
+  "front": true
+ },
+ "dayLightCup_312": {
+  "id": "dayLightCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_313": {
+  "id": "dayLightCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_314": {
+  "id": "dayLightCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "dayLightCup_315": {
+  "id": "dayLightCup",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "日行灯导光架",
+  "sys": "electric",
+  "page": 87,
+  "what": "给四个发光点定位。弧面和内壁控制光线传播的方向。",
+  "en": "DRL light guide",
+  "front": true
+ },
+ "airSlat_316": {
+  "id": "airSlat",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "airSlat_317": {
+  "id": "airSlat",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "进风口横叶片",
+  "sys": "body",
+  "page": 16,
+  "what": "叶片改变进入前部开口的气流。观察它与后方散热器的相对方向。",
+  "en": "Intake louver"
+ },
+ "intakeMesh_318": {
+  "id": "intakeMesh",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "airInlet_319": {
+  "id": "airInlet",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "前部进风口框",
+  "sys": "body",
+  "page": 16,
+  "what": "左右开口引导空气流向热交换器。顺着车头向里看散热器安装区域。",
+  "en": "Air intake surround"
+ },
+ "tailpipe_320": {
+  "id": "tailpipe",
+  "place": "左",
+  "side": 1,
+  "motion": "",
+  "name": "排气尾喉",
+  "sys": "body",
+  "page": 18,
+  "what": "废气沿排气系统从此处离开。这个模型采用左右各一个椭圆出口的运动排气外观。",
+  "en": "Exhaust tip"
+ },
+ "intakeMesh_321": {
+  "id": "intakeMesh",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "进风防护网",
+  "sys": "body",
+  "page": 16,
+  "what": "网格让空气通过并拦下较大的路面碎屑。靠近看格栅与外罩之间的间隙。",
+  "en": "Intake grille"
+ },
+ "rim_322": {
+  "id": "rim",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "rim_323": {
+  "id": "rim",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "rim_324": {
+  "id": "rim",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "wheelCap_325": {
+  "id": "wheelCap",
+  "place": "右前",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   -0.7945
+  ]
+ },
+ "rim_326": {
+  "id": "rim",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "rim_327": {
+  "id": "rim",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "rim_328": {
+  "id": "rim",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "wheelCap_329": {
+  "id": "wheelCap",
+  "place": "右后",
+  "side": -1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   -0.7785
+  ]
+ },
+ "rim_330": {
+  "id": "rim",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "rim_331": {
+  "id": "rim",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "rim_332": {
+  "id": "rim",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "wheelCap_333": {
+  "id": "wheelCap",
+  "place": "左后",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": false,
+  "pivot": [
+   1.225,
+   0.3582,
+   0.7785
+  ]
+ },
+ "rim_334": {
+  "id": "rim",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "rim_335": {
+  "id": "rim",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "rim_336": {
+  "id": "rim",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "铝合金轮圈",
+  "sys": "chassis",
+  "page": 54,
+  "what": "支撑胎圈并把轮胎连接到轮毂。前轮 20 英寸，后轮 21 英寸，透过辐条可以看到制动器。",
+  "en": "Alloy wheel",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "wheelCap_337": {
+  "id": "wheelCap",
+  "place": "左前",
+  "side": 1,
+  "motion": "wheel",
+  "name": "轮圈中心盖",
+  "sys": "chassis",
+  "page": 55,
+  "what": "中心盖挡住轴心处的开口。沿圆周排列的是固定车轮的螺栓。",
+  "en": "Center cap",
+  "front": true,
+  "pivot": [
+   -1.225,
+   0.33975,
+   0.7945
+  ]
+ },
+ "steeringWheel_338": {
+  "id": "steeringWheel",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "多功能方向盘",
+  "sys": "cabin",
+  "page": 117,
+  "what": "双手控制前轮的指向。透过上半个握圈可以看到中央发动机转速表。",
+  "en": "Multifunction steering wheel",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "steeringWheel_339": {
+  "id": "steeringWheel",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "多功能方向盘",
+  "sys": "cabin",
+  "page": 117,
+  "what": "双手控制前轮的指向。透过上半个握圈可以看到中央发动机转速表。",
+  "en": "Multifunction steering wheel",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "steeringWheel_340": {
+  "id": "steeringWheel",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "多功能方向盘",
+  "sys": "cabin",
+  "page": 117,
+  "what": "双手控制前轮的指向。透过上半个握圈可以看到中央发动机转速表。",
+  "en": "Multifunction steering wheel",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelHorn_341": {
+  "id": "wheelHorn",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "喇叭按压盖",
+  "sys": "cabin",
+  "page": 117,
+  "what": "按压中央区域可以接通喇叭开关。中间嵌入盾徽，盖板随方向盘一起旋转。",
+  "en": "Horn pad",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelHorn_342": {
+  "id": "wheelHorn",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "喇叭按压盖",
+  "sys": "cabin",
+  "page": 117,
+  "what": "按压中央区域可以接通喇叭开关。中间嵌入盾徽，盖板随方向盘一起旋转。",
+  "en": "Horn pad",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelHorn_343": {
+  "id": "wheelHorn",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "喇叭按压盖",
+  "sys": "cabin",
+  "page": 117,
+  "what": "按压中央区域可以接通喇叭开关。中间嵌入盾徽，盖板随方向盘一起旋转。",
+  "en": "Horn pad",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_344": {
+  "id": "wheelSpoke",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_345": {
+  "id": "wheelSpoke",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_346": {
+  "id": "wheelSpoke",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_347": {
+  "id": "wheelKey",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_348": {
+  "id": "wheelKey",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_349": {
+  "id": "wheelKey",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_350": {
+  "id": "wheelKey",
+  "place": "左",
+  "side": 1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_351": {
+  "id": "wheelSpoke",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_352": {
+  "id": "wheelSpoke",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_353": {
+  "id": "wheelSpoke",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_354": {
+  "id": "wheelSpoke",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelSpoke_355": {
+  "id": "wheelSpoke",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘轮辐",
+  "sys": "cabin",
+  "page": 117,
+  "what": "左右和下方的轮辐把握圈与盘心相连。感受驾驶者的手力怎样传向转向柱。",
+  "en": "Steering wheel spoke",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_356": {
+  "id": "wheelKey",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_357": {
+  "id": "wheelKey",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_358": {
+  "id": "wheelKey",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "wheelKey_359": {
+  "id": "wheelKey",
+  "place": "右",
+  "side": -1,
+  "motion": "hand",
+  "name": "方向盘按键组",
+  "sys": "cabin",
+  "page": 118,
+  "what": "拇指触及的滚轮和按键用于调节音量、处理电话或浏览仪表信息。注意它们和后面的换挡拨片分属两层。",
+  "en": "Steering wheel controls",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_360": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_361": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_362": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_363": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_364": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "driveMode_365": {
+  "id": "driveMode",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "驾驶模式旋钮",
+  "sys": "cabin",
+  "page": 117,
+  "what": "配有模式开关时可从握圈下方切换驾驶模式。观察它和换挡拨片的区别。",
+  "en": "Mode switch",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "doorCard_366": {
+  "id": "doorCard",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorRest_367": {
+  "id": "doorRest",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门扶手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "前臂常靠在这块软垫上。升窗开关就在手指附近。",
+  "en": "Door armrest",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorCard_368": {
+  "id": "doorCard",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorRest_369": {
+  "id": "doorRest",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门扶手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "前臂常靠在这块软垫上。升窗开关就在手指附近。",
+  "en": "Door armrest",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "dash_370": {
+  "id": "dash",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台",
+  "sys": "cabin",
+  "page": 117,
+  "what": "托住仪表、中央显示屏和风口。驾驶者一侧有凸起遮光罩，副驾驶一侧保留舒展的横向饰条。",
+  "en": "Dashboard"
+ },
+ "wheelHorn_371": {
+  "id": "wheelHorn",
+  "place": "",
+  "side": 0,
+  "motion": "hand",
+  "name": "喇叭按压盖",
+  "sys": "cabin",
+  "page": 117,
+  "what": "按压中央区域可以接通喇叭开关。中间嵌入盾徽，盖板随方向盘一起旋转。",
+  "en": "Horn pad",
+  "pivot": [
+   -0.443,
+   0.814,
+   0.384
+  ]
+ },
+ "armrest_372": {
+  "id": "armrest",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央扶手",
+  "sys": "cabin",
+  "page": 122,
+  "what": "托住前排乘员肘部。软质上盖下方设有储物空间。",
+  "en": "Center armrest"
+ },
+ "seatBase_373": {
+  "id": "seatBase",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBase_374": {
+  "id": "seatBase",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBase_375": {
+  "id": "seatBase",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBolster_376": {
+  "id": "seatBolster",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅侧翼",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两侧突出的软垫帮助乘员在转弯时保持坐姿。它们从靠背一直延伸到座垫边缘。",
+  "en": "Front seat bolsters",
+  "front": true
+ },
+ "seatBolster_377": {
+  "id": "seatBolster",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅侧翼",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两侧突出的软垫帮助乘员在转弯时保持坐姿。它们从靠背一直延伸到座垫边缘。",
+  "en": "Front seat bolsters",
+  "front": true
+ },
+ "seatBack_378": {
+  "id": "seatBack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatBack_379": {
+  "id": "seatBack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatBack_380": {
+  "id": "seatBack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatHead_381": {
+  "id": "seatHead",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排头枕",
+  "sys": "cabin",
+  "page": 117,
+  "what": "支承头部后方。它与靠背的相对位置会影响头颈的支撑。",
+  "en": "Front head restraint",
+  "front": true
+ },
+ "seatHead_382": {
+  "id": "seatHead",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排头枕",
+  "sys": "cabin",
+  "page": 117,
+  "what": "支承头部后方。它与靠背的相对位置会影响头颈的支撑。",
+  "en": "Front head restraint",
+  "front": true
+ },
+ "seatBack_383": {
+  "id": "seatBack",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatControl_384": {
+  "id": "seatControl",
+  "place": "右前",
+  "side": -1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "doorCard_385": {
+  "id": "doorCard",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "doorRest_386": {
+  "id": "doorRest",
+  "place": "右",
+  "side": -1,
+  "motion": "door",
+  "name": "车门扶手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "前臂常靠在这块软垫上。升窗开关就在手指附近。",
+  "en": "Door armrest",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   -0.8078
+  ]
+ },
+ "seatBase_387": {
+  "id": "seatBase",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBase_388": {
+  "id": "seatBase",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBase_389": {
+  "id": "seatBase",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座垫",
+  "sys": "cabin",
+  "page": 117,
+  "what": "承托大腿与臀部。坐垫两侧较高的支撑区会减少转弯时身体横向移动。",
+  "en": "Front seat cushion",
+  "front": true
+ },
+ "seatBolster_390": {
+  "id": "seatBolster",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅侧翼",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两侧突出的软垫帮助乘员在转弯时保持坐姿。它们从靠背一直延伸到座垫边缘。",
+  "en": "Front seat bolsters",
+  "front": true
+ },
+ "seatBolster_391": {
+  "id": "seatBolster",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅侧翼",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两侧突出的软垫帮助乘员在转弯时保持坐姿。它们从靠背一直延伸到座垫边缘。",
+  "en": "Front seat bolsters",
+  "front": true
+ },
+ "seatBack_392": {
+  "id": "seatBack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatBack_393": {
+  "id": "seatBack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatBack_394": {
+  "id": "seatBack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatHead_395": {
+  "id": "seatHead",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排头枕",
+  "sys": "cabin",
+  "page": 117,
+  "what": "支承头部后方。它与靠背的相对位置会影响头颈的支撑。",
+  "en": "Front head restraint",
+  "front": true
+ },
+ "seatHead_396": {
+  "id": "seatHead",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排头枕",
+  "sys": "cabin",
+  "page": 117,
+  "what": "支承头部后方。它与靠背的相对位置会影响头颈的支撑。",
+  "en": "Front head restraint",
+  "front": true
+ },
+ "seatBack_397": {
+  "id": "seatBack",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "前排座椅靠背",
+  "sys": "cabin",
+  "page": 117,
+  "what": "从腰部到肩部支撑身体。双手握住方向盘时，背部应能贴住靠背。",
+  "en": "Front seat backrest",
+  "front": true
+ },
+ "seatControl_398": {
+  "id": "seatControl",
+  "place": "左前",
+  "side": 1,
+  "motion": "",
+  "name": "座椅调节开关",
+  "sys": "cabin",
+  "page": 117,
+  "what": "座椅外侧的开关对应高度和靠背角度等调节。开关数量随座椅配置改变。",
+  "en": "Seat adjustment controls",
+  "front": true
+ },
+ "doorCard_399": {
+  "id": "doorCard",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门内饰板",
+  "sys": "cabin",
+  "page": 123,
+  "what": "乘员手肘靠近的门板。内拉手、扬声器和车窗开关都在这一侧。",
+  "en": "Door trim panel",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "doorRest_400": {
+  "id": "doorRest",
+  "place": "左",
+  "side": 1,
+  "motion": "door",
+  "name": "车门扶手",
+  "sys": "cabin",
+  "page": 123,
+  "what": "前臂常靠在这块软垫上。升窗开关就在手指附近。",
+  "en": "Door armrest",
+  "pivot": [
+   -0.65384,
+   0.681134,
+   0.808017
+  ]
+ },
+ "armrest_401": {
+  "id": "armrest",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央扶手",
+  "sys": "cabin",
+  "page": 122,
+  "what": "托住前排乘员肘部。软质上盖下方设有储物空间。",
+  "en": "Center armrest"
+ },
+ "chrono_402": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "chrono_403": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "chrono_404": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "chrono_405": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "chrono_406": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "chrono_407": {
+  "id": "chrono",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "Sport Chrono 计时表",
+  "sys": "cabin",
+  "page": 117,
+  "what": "装有运动计时套件时，仪表台中央有一只计时表。中央指针沿秒刻度走，另一只位于方向盘正前方的指针表才显示发动机转速。",
+  "en": "Sport Chrono stopwatch"
+ },
+ "dashSwitch_408": {
+  "id": "dashSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中控快捷拨键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "位于中央触摸屏下方。常用功能通过这排实体开关直接操作。",
+  "en": "Center switches"
+ },
+ "dashSwitch_409": {
+  "id": "dashSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中控快捷拨键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "位于中央触摸屏下方。常用功能通过这排实体开关直接操作。",
+  "en": "Center switches"
+ },
+ "dashSwitch_410": {
+  "id": "dashSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中控快捷拨键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "位于中央触摸屏下方。常用功能通过这排实体开关直接操作。",
+  "en": "Center switches"
+ },
+ "dashSwitch_411": {
+  "id": "dashSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中控快捷拨键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "位于中央触摸屏下方。常用功能通过这排实体开关直接操作。",
+  "en": "Center switches"
+ },
+ "console_412": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ },
+ "console_413": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ },
+ "climatePanel_414": {
+  "id": "climatePanel",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "双区温控面板",
+  "sys": "cabin",
+  "page": 121,
+  "what": "主副驾可以各自设定温度。观察两侧温度拨键与中间风量调节区域。",
+  "en": "Dual-zone climate controls"
+ },
+ "parkSwitch_415": {
+  "id": "parkSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "驻车挡按键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "请求接合变速箱驻车锁。它与夹紧后轮制动器的电子驻车制动分属不同机构。",
+  "en": "Park button"
+ },
+ "parkSwitch_416": {
+  "id": "parkSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "驻车挡按键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "请求接合变速箱驻车锁。它与夹紧后轮制动器的电子驻车制动分属不同机构。",
+  "en": "Park button"
+ },
+ "parkSwitch_417": {
+  "id": "parkSwitch",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "驻车挡按键",
+  "sys": "cabin",
+  "page": 118,
+  "what": "请求接合变速箱驻车锁。它与夹紧后轮制动器的电子驻车制动分属不同机构。",
+  "en": "Park button"
+ },
+ "pdkSelector_418": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "pdkSelector_419": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "pdkSelector_420": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "pdkSelector_421": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "pdkSelector_422": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "pdkSelector_423": {
+  "id": "pdkSelector",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "PDK电子选挡杆",
+  "sys": "cabin",
+  "page": 118,
+  "what": "小拨杆把选挡意图交给控制单元。驾驶者手里的是开关，真正的变速箱在座舱后方。",
+  "en": "PDK selector"
+ },
+ "climatePanel_424": {
+  "id": "climatePanel",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "双区温控面板",
+  "sys": "cabin",
+  "page": 121,
+  "what": "主副驾可以各自设定温度。观察两侧温度拨键与中间风量调节区域。",
+  "en": "Dual-zone climate controls"
+ },
+ "climatePanel_425": {
+  "id": "climatePanel",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "双区温控面板",
+  "sys": "cabin",
+  "page": 121,
+  "what": "主副驾可以各自设定温度。观察两侧温度拨键与中间风量调节区域。",
+  "en": "Dual-zone climate controls"
+ },
+ "climatePanel_426": {
+  "id": "climatePanel",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "双区温控面板",
+  "sys": "cabin",
+  "page": 121,
+  "what": "主副驾可以各自设定温度。观察两侧温度拨键与中间风量调节区域。",
+  "en": "Dual-zone climate controls"
+ },
+ "climatePanel_427": {
+  "id": "climatePanel",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "双区温控面板",
+  "sys": "cabin",
+  "page": 121,
+  "what": "主副驾可以各自设定温度。观察两侧温度拨键与中间风量调节区域。",
+  "en": "Dual-zone climate controls"
+ },
+ "mediaKnob_428": {
+  "id": "mediaKnob",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "音量旋钮",
+  "sys": "cabin",
+  "page": 120,
+  "what": "旋钮用来调节音量。相同功能也可以通过方向盘按键操作。",
+  "en": "Volume control"
+ },
+ "mediaKnob_429": {
+  "id": "mediaKnob",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "音量旋钮",
+  "sys": "cabin",
+  "page": 120,
+  "what": "旋钮用来调节音量。相同功能也可以通过方向盘按键操作。",
+  "en": "Volume control"
+ },
+ "mediaKnob_430": {
+  "id": "mediaKnob",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "音量旋钮",
+  "sys": "cabin",
+  "page": 120,
+  "what": "旋钮用来调节音量。相同功能也可以通过方向盘按键操作。",
+  "en": "Volume control"
+ },
+ "dash_431": {
+  "id": "dash",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "仪表台",
+  "sys": "cabin",
+  "page": 117,
+  "what": "托住仪表、中央显示屏和风口。驾驶者一侧有凸起遮光罩，副驾驶一侧保留舒展的横向饰条。",
+  "en": "Dashboard"
+ },
+ "console_432": {
+  "id": "console",
+  "place": "",
+  "side": 0,
+  "motion": "",
+  "name": "中央通道",
+  "sys": "cabin",
+  "page": 117,
+  "what": "两个前座之间的台面集中了挡位和温控操作。沿它向后看杯架和扶手。",
+  "en": "Center console"
+ }
+}
