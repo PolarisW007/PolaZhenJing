@@ -7,3 +7,7 @@
 3. 切换时校验失败则换回。后续回退前确认无新发布，检查原版本清单，交换回上版目录并复核页面与健康检查。
 
 重新出图可执行 python scripts/auto_atlas/render_gallery.py --output AutoIndustry/assets/atlas，使用两车当前工坊的本地几何、材质与灯光。新增车型时在汽车目录数据中登记专题、参数与图片前缀，准备三张车型视角图和八张系统图，再运行生成及容量检查。
+
+## 图片加载增量
+
+第一版 6696d6c 的 2,731 个文件与生产清单匹配，14 个公网地址的内容与提交一致，两个专题的移动端往返正常。第二次仅更新 AutoIndustry/index.html 和 AutoIndustry/assets/atlas.js。沿用上述发布与回退流程，以上一版清单为基准。

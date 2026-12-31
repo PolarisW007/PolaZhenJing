@@ -75,7 +75,22 @@ def workshop(page):
 
 
 def portal(page, base, urls):
+    # Use distinct cold caches. Chromium can resolve a previously seen lazy image
+    # in memory during parsing even when its containing view is hidden.
+    cold = page.context.browser.new_page(viewport=page.viewport_size, reduced_motion='reduce')
+    first = []
+    cold.on('request',lambda req: first.append(req.url))
+    try:
+        goto(cold,base,'AutoIndustry/index.html?lang=zh#models')
+        cold.locator('#tab-porsche911 img').evaluate('img => img.decode()')
+        expect(cold.locator('#principles')).to_be_hidden()
+        assert not any(re.search(r'/p-(expanded|cut|front)\.webp',u) for u in first)
+    finally:
+        cold.close()
     goto(page,base,'AutoIndustry/index.html')
+    page.locator('#exploded img').evaluate('img => img.decode()')
+    assert not any(re.search(r'/(p-(cut|front)|[mp]-show)\.webp',u) for u in urls)
+    print('Only the chosen landing view fetched its plates')
     expect(page.locator('#models')).to_be_hidden()
     expect(page.locator('#principles')).to_be_visible()
     for pane, art in [('exploded','p-expanded'),('transparent','p-cut'),('exterior','p-front')]:

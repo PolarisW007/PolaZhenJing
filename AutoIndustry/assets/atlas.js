@@ -186,6 +186,31 @@
     }
   }));
 
+  // Don't fetch the hidden landing view. Give visible cards or the current 911
+  // plate priority over the chapter thumbnails below them.
+  function prioritizeView(openModels, target) {
+    let lead;
+    if (openModels) {
+      const box = rail.getBoundingClientRect();
+      lead = cards.filter(card => {
+        const rect = card.getBoundingClientRect();
+        return rect.left >= box.left - 1 && rect.right <= box.right + 1;
+      });
+      if (!lead.length) lead = [cards[models.index]];
+    } else {
+      const selector = target?.matches('.index-row, #systems, #power')
+        ? '.index-row[open]' : '.switch-plate [data-pane]:not([hidden])';
+      lead = [principles.querySelector(selector)];
+    }
+    for (const panel of lead) {
+      const image = panel?.querySelector('img');
+      if (image) {
+        image.fetchPriority = 'high';
+        image.loading = 'eager';
+      }
+    }
+  }
+
   function route(initial = false) {
     const address = new URL(location.href);
     const hash = address.hash.slice(1);
@@ -213,6 +238,8 @@
     const target = document.getElementById(hash);
     if (target?.matches('details.index-row')) target.open = true;
     if (changed || initial) {
+      prioritizeView(openModels, target);
+      document.documentElement.classList.remove('atlas-start');
       if (!openModels && target && principles.contains(target) && hash !== 'overview') {
         target.scrollIntoView({block:'start',behavior:'instant'});
       } else if (hash || changed) {

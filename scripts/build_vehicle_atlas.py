@@ -54,9 +54,7 @@ def a(file, label, cls=''):
 def art(name, alt='', eager=False, prefix=ASSETS):
     w, h = {'p-cut': (1824, 1080), 'p-expanded': (1824, 1080),
             'p-front': (1440, 810), 'm-front': (1440, 810)}.get(name, (1000, 636))
-    load = 'fetchpriority="high"' if eager else (
-        'loading="eager" fetchpriority="low"' if prefix == 'assets' and name in ('p-cut','p-front')
-        else 'loading="lazy"')
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return f'<img src="{prefix}/atlas/{name}.webp" width="{w}" height="{h}" alt="{escape(alt)}" {load} decoding="async">'
 
 
@@ -75,7 +73,15 @@ def head(title, desc, kind, vehicle=None):
     files = '\n  '.join(f'<script defer src="{name[1:] if name.startswith("/") else base+"/"+name}.js"></script>' for name in scripts)
     if portal:
         styles = styles.replace('atlas.css"', 'atlas.css?v=gallery1"')
-        files = files.replace('atlas.js"', 'atlas.js?v=gallery1"')
+        files = files.replace('atlas.js"', 'atlas.js?v=gallery2"')
+        # Wait for the deferred router before native lazy loading measures the images.
+        # The listener also restores the original markup if either external script fails.
+        files = """<script>
+    document.documentElement.classList.add('atlas-start');
+    document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('atlas-start'));
+  </script>
+  <style>.atlas-start .portal main img {display:none}</style>
+  """ + files
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -265,7 +271,7 @@ def systems():
 
 
 def portal():
-    views = [('exploded',bi('拆解','Exploded'),art('p-expanded','Porsche 911 Carrera S · 992.1',True,'assets')),
+    views = [('exploded',bi('拆解','Exploded'),art('p-expanded','Porsche 911 Carrera S · 992.1',False,'assets')),
              ('transparent',bi('透视','X-ray'),art('p-cut','Porsche 911 Carrera S · 992.1',False,'assets')),
              ('exterior',bi('整车','Exterior'),art('p-front','Porsche 911 Carrera S · 992.1',False,'assets'))]
     ref = 'https://afdc.energy.gov/vehicles/how-do-'

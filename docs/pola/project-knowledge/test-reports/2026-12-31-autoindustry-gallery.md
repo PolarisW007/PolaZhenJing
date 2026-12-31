@@ -21,3 +21,7 @@ python scripts/vehicle_atlas_harness.py --base http://127.0.0.1:8000/ --full
 python scripts/vehicle_atlas_harness.py --base http://127.0.0.1:8000/ --mobile
 python scripts/vehicle_atlas_harness.py --base http://127.0.0.1:8000/ --legacy
 ```
+
+## 冷启动复验
+
+在两个独立浏览器环境分别进入原理首页和车型详解，避免将内存缓存命中误算作网络下载。原理首页首批仅请求 911 拆解图和车身示意图，直接打开车型详解时不请求拆解、透视或整车大图。桌面、手机、九车、返回与旧锚点复验通过。回归检查已纳入 scripts/vehicle_atlas_harness.py。

@@ -12,8 +12,13 @@
   <link rel="stylesheet" href="assets/atlas.css?v=gallery1">
   <link rel="stylesheet" href="assets/gallery.css">
   <script>window.atlasEnglishTitle = "Auto Industry · How a car works · PolaZhenjing";</script>
+  <script>
+    document.documentElement.classList.add('atlas-start');
+    document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('atlas-start'));
+  </script>
+  <style>.atlas-start .portal main img {display:none}</style>
   <script defer src="assets/language.js"></script>
-  <script defer src="assets/atlas.js?v=gallery1"></script>
+  <script defer src="assets/atlas.js?v=gallery2"></script>
 </head>
 <body class="atlas portal">
 <a class="skip-link" href="#main-content">跳到正文</a>
@@ -35,9 +40,9 @@
     </div>
     <div class="cover-visual">
       <div class="switch switch-plate" data-switch="plate" data-selected="exploded"><div class="switch-nav"><a id="tab-exploded" href="#exploded" data-tab="exploded"><span><span data-ai-lang="zh" lang="zh-CN">拆解</span><span data-ai-lang="en" lang="en">Exploded</span></span></a><a id="tab-transparent" href="#transparent" data-tab="transparent"><span><span data-ai-lang="zh" lang="zh-CN">透视</span><span data-ai-lang="en" lang="en">X-ray</span></span></a><a id="tab-exterior" href="#exterior" data-tab="exterior"><span><span data-ai-lang="zh" lang="zh-CN">整车</span><span data-ai-lang="en" lang="en">Exterior</span></span></a></div>
-<div id="exploded" class="switch-panel" data-pane="exploded"><img src="assets/atlas/p-expanded.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" fetchpriority="high" decoding="async"></div>
-<div id="transparent" class="switch-panel" data-pane="transparent"><img src="assets/atlas/p-cut.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" loading="eager" fetchpriority="low" decoding="async"></div>
-<div id="exterior" class="switch-panel" data-pane="exterior"><img src="assets/atlas/p-front.webp" width="1440" height="810" alt="Porsche 911 Carrera S · 992.1" loading="eager" fetchpriority="low" decoding="async"></div></div>
+<div id="exploded" class="switch-panel" data-pane="exploded"><img src="assets/atlas/p-expanded.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" loading="lazy" decoding="async"></div>
+<div id="transparent" class="switch-panel" data-pane="transparent"><img src="assets/atlas/p-cut.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" loading="lazy" decoding="async"></div>
+<div id="exterior" class="switch-panel" data-pane="exterior"><img src="assets/atlas/p-front.webp" width="1440" height="810" alt="Porsche 911 Carrera S · 992.1" loading="lazy" decoding="async"></div></div>
       <a class="plate-label" href="../Porsche911/index.html">911 Carrera S &nbsp; / &nbsp; 992.1 <span aria-hidden="true">↗</span></a>
     </div>
   </section>
