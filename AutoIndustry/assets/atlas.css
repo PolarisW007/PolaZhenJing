@@ -28,7 +28,7 @@
 .atlas h1, .atlas h2, .atlas h3 { text-wrap: balance; }
 .atlas h1, .atlas h2 { font-weight: 650; }
 .atlas :is(h1,h2,h3,p) { overflow-wrap: anywhere; }
-.atlas :is(.kicker,.sec-no), .plate-label, .edition {
+.atlas :is(.kicker,.sec-no), .plate-label {
   color: var(--gold); font: 500 .76rem/1.55 var(--mono), var(--sans); letter-spacing: .14em;
 }
 .atlas .kicker { margin-bottom: .85rem; }
@@ -65,7 +65,7 @@
 .atlas-cover h1 { font-size: clamp(2.45rem,4.8vw,5.05rem); line-height: 1.18; letter-spacing: .035em; }
 .atlas-cover .deck { max-width: 25em; margin: 1.55rem 0 2rem; font-size: clamp(1rem,1.21vw,1.2rem); line-height: 1.92; color: #c2c3c2; }
 .cover-visual { position: relative; margin: 0 0 0 -3%; padding-top: 1.5rem; }
-.cover-visual::before, .car-art::before {
+.cover-visual::before {
   content:""; position:absolute; pointer-events:none; z-index:-1; inset:0;
   background: radial-gradient(ellipse 65% 60% at 52% 46%, #333b44 0%, #1b21287f 52%, transparent 82%);
 }
@@ -96,19 +96,6 @@
 }
 .flow li { display:flex; align-items:center; }
 .flow li+li::before { content:"→"; font:400 1.13em var(--latin); color:var(--gold); margin:0 clamp(.5rem,1.5vw,1.5rem); }
-.switch-model .switch-nav { position: absolute; top:clamp(65px,6.9vw,109px); right:0; gap:clamp(18px,3vw,42px); }
-.atlas .switch-model .switch-nav a { font: 500 clamp(1.05rem,1.6vw,1.35rem)/1.7 var(--latin); }
-.atlas .switch-model .switch-nav small { color: var(--muted); font: .7em var(--mono); padding-left:.22em; }
-.model-card { display: grid; grid-template-columns: minmax(0,1.21fr) minmax(0,1fr); gap:5%; align-items:center; margin-top:2.25rem; }
-.model-card .car-art { position:relative; isolation:isolate; }
-.car-art::before { background:radial-gradient(ellipse 64% 49% at 50% 50%,#45505c 0%,#272d3566 60%,transparent 81%); }
-.model-p .car-art::before { background:radial-gradient(ellipse 64% 49% at 50% 50%,#33473e 0%,#24322d66 60%,transparent 81%); }
-.car-art img { filter:drop-shadow(0 18px 12px #000c); width:100%; }
-.edition { font-size:.84rem; letter-spacing:.05em; margin-bottom:.7rem; }
-.car-notes h3 { font-size:clamp(2rem,3vw,3rem); margin:0 0 .9rem; }
-.car-notes > p:not(.edition) { max-width:34em; color:#c8cbca; }
-.mechanical { display:grid; grid-template-columns: 1.12fr 1fr; margin:1.5rem 0 1.65rem; gap:.93rem 1.1rem; }
-.mechanical > div { padding-top:.72rem; border-top:1px solid var(--line); }
 .atlas dt { font-size:.81rem; color:var(--muted); }
 .atlas dd { margin:0; color:var(--ink); font-weight:540; }
 .index-row { border-top: 1px solid var(--line); }
@@ -250,7 +237,6 @@
   .atlas .atlas-actions { gap:.65rem 1rem; }
   .atlas .cta { padding:.8rem .95rem; }
   .atlas .power { grid-template-columns:32% minmax(0,1fr); gap:4%; }
-  .model-card { grid-template-columns: .98fr 1.12fr; gap:3%; }
   .index-row summary { grid-template-columns:2rem minmax(0,1fr) minmax(0,.93fr) 1rem; gap:.85rem; }
   .atlas .topic-variant { font-size:.86rem; }
   .atlas .topic-actions a { gap:.4em; }
@@ -284,7 +270,7 @@
   .atlas .atlas-actions :is(.text-cta,.cta) { font-size:.9rem; }
 }
 @media(max-width:720px) {
-  .atlas-cover,.model-card,.index-body,.atlas .power { display:block; }
+  .atlas-cover,.index-body,.atlas .power { display:block; }
   .atlas .cover-copy { padding:2.1rem 0 0; }
   .atlas .cover-copy .kicker { font-size:.79rem; margin-bottom:.72rem; }
   .atlas .kicker { font-size:.72rem; }
@@ -301,17 +287,6 @@
   .flow { font-size:.95rem; flex-wrap:wrap; gap:.45rem 0; margin-top:1.15rem; }
   .flow li+li::before { margin:0 .6em; }
   .switch-power p { font-size:.96rem; line-height:1.85; }
-  .switch-model .switch-nav { position:static; margin-top:1rem; }
-  .switch-model .switch-nav small { display:none; }
-  .atlas .switch-model .switch-nav a { font-size:1.02rem; }
-  .model-card { margin-top:.85rem; }
-  .car-art { display:block; }
-  .car-art img { max-height:300px; object-fit:contain; }
-  .car-notes { margin-top:1.1rem; }
-  .car-notes h3 { font-size:1.75rem; margin-bottom:.7rem; }
-  .car-notes p { font-size:.97rem; }
-  .car-notes .edition { font-size:.78rem; }
-  .mechanical { font-size:.93rem; gap:.65rem 1rem; margin:1.18rem 0 1.25rem; }
   .index-row:first-of-type { margin-top:1.4rem; }
   .index-row summary { grid-template-columns:1.7rem minmax(0,1fr) 1rem; font-size:1.04rem; gap:.66rem; padding-block:1.12rem; }
   .index-row .sec-intro { display:none; }

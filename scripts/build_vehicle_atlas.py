@@ -19,6 +19,7 @@ BMW_KIT = PRESS + 'download/c12295cd-e38a-483d-a584-a1cfa07138a8/202607221141232
 BMW_BRAKES = 'https://newsroom.bmwgroup.com/americas/the-all-new-2018-bmw-m5-the-quintessential-high-performance-sedan'
 BMW_HISTORY = 'https://www.bmw-m.com/en/topics/magazine-article-pool/der-bmw-m5-f90-von-2017.html.html'
 PORSCHE_SPEC = 'https://newsroom.porsche.com/dam/jcr%3Ac96d5ec7-0422-48c9-941a-216511da809c/2020_911_Carrera_S_and_911_Carrera_4S_PDK_and_manual_transmission_US_specifications.pdf'
+PORSCHE_ARTIST = 'https://sketchfab.com/3d-models/porsche-911-c4s-2020-aerokit-ee69c474a1cc4085944cde4cb7ae87db'
 M5_ARTIST = 'https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3'
 PORSCHE_LAB = 'https://porsche-911-lab.mesird.chatgpt.site/'
 ARROW = '<span aria-hidden="true">↗</span>'
@@ -51,11 +52,10 @@ def a(file, label, cls=''):
 
 
 def art(name, alt='', eager=False, prefix=ASSETS):
-    w, h = {'m-cut':(1800,1040),'m-expanded':(1640,1060),'m-front':(1440,810),
-            'p-front':(1440,810)}.get(name, (1000,636))
-    # Small, initially hidden views should decode before the first tab change.
+    w, h = {'p-cut': (1824, 1080), 'p-expanded': (1824, 1080),
+            'p-front': (1440, 810), 'm-front': (1440, 810)}.get(name, (1000, 636))
     load = 'fetchpriority="high"' if eager else (
-        'loading="eager" fetchpriority="low"' if prefix == 'assets' and name in ('m-cut','m-front','p-front')
+        'loading="eager" fetchpriority="low"' if prefix == 'assets' and name in ('p-cut','p-front')
         else 'loading="lazy"')
     return f'<img src="{prefix}/atlas/{name}.webp" width="{w}" height="{h}" alt="{escape(alt)}" {load} decoding="async">'
 
@@ -64,6 +64,8 @@ def head(title, desc, kind, vehicle=None):
     portal = vehicle is None
     base = 'assets' if portal else ASSETS
     css = ['reader','language'] + ([] if portal else ['workshop']) + ['atlas']
+    if portal:
+        css.append('gallery')
     scripts = ['language','atlas']
     if vehicle == P:
         scripts.insert(0,'i18n/index.en')
@@ -71,6 +73,9 @@ def head(title, desc, kind, vehicle=None):
         scripts += ['reader','/reading-map','workshop']
     styles = '\n  '.join(f'<link rel="stylesheet" href="{base}/{name}.css">' for name in css)
     files = '\n  '.join(f'<script defer src="{name[1:] if name.startswith("/") else base+"/"+name}.js"></script>' for name in scripts)
+    if portal:
+        styles = styles.replace('atlas.css"', 'atlas.css?v=gallery1"')
+        files = files.replace('atlas.js"', 'atlas.js?v=gallery1"')
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -92,9 +97,9 @@ def head(title, desc, kind, vehicle=None):
 
 def top(vehicle, kind):
     brand = a('https://aipd.me/articles', 'PolaZhenjing', 'brand')
-    back = a('../AutoIndustry/index.html' if vehicle else '#main-content', bi('汽车工业','Auto Industry'), 'collection')
+    back = a('../AutoIndustry/index.html' if vehicle else '#overview', bi('汽车工业','Auto Industry'), 'collection')
     if not vehicle:
-        choices = (('#power','动力原理','Powertrains'),('#models','车型详解','Models'),('#systems','系统索引','Systems'))
+        choices = (('#overview','汽车原理','How it works'),('#models','车型详解','Models'))
         links = ''.join(a(url,bi(zh,en)) for url,zh,en in choices)
     else:
         links = ''.join(f'<a href="../{v.folder}/index.html"' +
@@ -156,24 +161,90 @@ def energy():
   </section>"""
 
 
+MODEL_LIMIT = 9
+
+
 def model_card(v):
-    facts = (('动力布局','Layout',v.driven), ('发动机','Engine',v.engine),
-             ('变速箱','Transmission',v.gearbox), ('轴距','Wheelbase',(v.wheelbase,)*2))
-    row = ''.join(f'<div><dt>{bi(zh,en)}</dt><dd>{pair(x) if x[0]!=x[1] else x[0]}</dd></div>' for zh,en,x in facts)
-    base = '../'+v.folder+'/index.html'
-    return f"""<div class="model-card model-{v.art}">
-      <a class="car-art" href="{base}" aria-label="{v.name[1]} · 3D">{art(v.art+'-front',prefix='assets')}</a>
-      <div class="car-notes">
-        <p class="edition">{v.code} &nbsp; / &nbsp; {pair(v.edition)}</p>
-        <h3>{pair(v.name)}</h3>
-        <p>{pair(v.layout)}</p>
-        <dl class="mechanical">{row}</dl>
-        <div class="atlas-actions">
-          {a(base, CUBE+bi('进入 '+v.label+' 专题','Explore '+v.label)+ARROW,'cta')}
-          {a(base+'#book-catalog',bi('查看各系统','Browse systems')+ARROW,'text-cta')}
+    """A card selects a vehicle. Its paired panel owns all navigation links."""
+    slug = v.folder.lower()
+    label = escape(v.label)
+    art_id = escape(v.art)
+    title = escape(v.name[1])
+    return f"""<a id="tab-{slug}" href="#{slug}" data-tab="{slug}" class="car-tile tone-{art_id}">
+        <span class="tile-id"><span>{title}</span><small>{escape(v.code)}</small></span>
+        <span class="tile-selection" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m5 10 3.5 3.5L15 7"/></svg></span>
+        <span class="type-shadow" aria-hidden="true">{label}</span>
+        <span class="tile-photo">
+          <img src="assets/atlas/{art_id}-show.webp" data-show="assets/atlas/{art_id}-show.webp" data-side="assets/atlas/{art_id}-side.webp" data-rear="assets/atlas/{art_id}-rear.webp" width="1280" height="604" decoding="async" loading="lazy" alt="">
+        </span>
+        <span class="tile-spec"><span>{pair(v.engine)}</span><span>{pair(v.driven)}</span></span>
+      </a>"""
+
+
+def model_panel(v):
+    slug = v.folder.lower()
+    facts = (('最大功率','Power',(v.power,)*2), ('峰值扭矩','Torque',(v.torque,)*2),
+             ('轴距','Wheelbase',(v.wheelbase,)*2), ('变速箱','Transmission',v.gearbox))
+    row = ''.join(f'<div><dt>{bi(zh,en)}</dt><dd>{pair(x) if x[0]!=x[1] else escape(x[0])}</dd></div>' for zh,en,x in facts)
+    base = '../'+v.folder+'/'
+    shortcuts = ''.join(f'<a href="{base}{s.file}.html">{art(v.art+"-"+s.key, prefix="assets")}'
+                        f'<span>{pair(s.name)}</span>{ARROW}</a>' for s in SYSTEMS)
+    return f"""<div id="{slug}" class="model-panel switch-panel" data-pane="{slug}">
+        <div class="selected-vehicle">
+          <div class="car-notes">
+            <p class="edition">{pair(v.edition)}</p>
+            <h2>{pair(v.name)}</h2>
+            <p>{pair(v.layout)}</p>
+          </div>
+          <div class="vehicle-options">
+            <dl class="mechanical">{row}</dl>
+            <div class="atlas-actions">
+              {a(base+'index.html',CUBE+bi('进入 '+v.label+' 专题','Explore '+v.label)+ARROW,'cta')}
+              {a(base+'index.html#book-catalog',bi('查看系统目录','Browse systems')+ARROW,'text-cta')}
+            </div>
+          </div>
         </div>
+        <div class="vehicle-systems">
+          <h3>{bi('系统直达','Explore a system')}</h3>
+          <div class="vehicle-links">{shortcuts}</div>
+        </div>
+      </div>"""
+
+
+def model_gallery(vehicles):
+    slugs = [v.folder.lower() for v in vehicles]
+    if not 1 <= len(slugs) <= MODEL_LIMIT:
+        raise ValueError(f'车型数量必须在 1 到 {MODEL_LIMIT} 之间')
+    if len(set(slugs)) != len(slugs) or not all(re.fullmatch('[a-z][a-z0-9-]*', s) for s in slugs):
+        raise ValueError('车型标识须为不重复的 URL 短名')
+    tiles = '\n      '.join(model_card(v) for v in vehicles)
+    panels = '\n      '.join(model_panel(v) for v in vehicles)
+    options = ''.join(f'<option value="{slug}">{escape(v.name[1])} · {escape(v.code)}</option>'
+                      for v, slug in zip(vehicles, slugs, strict=True))
+    angle = ''.join(f'<button type="button" data-angle="{key}" aria-pressed="{str(key=="show").lower()}">'
+                    f'{bi(zh,en)}</button>' for key,zh,en in (
+                        ('show','前侧','Front'), ('side','正侧','Side'), ('rear','后侧','Rear')))
+    dots = ''.join(f'<i aria-hidden="true"></i>' for _ in vehicles)
+    arrow = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
+    return f"""<section class="models" id="models" aria-labelledby="gallery-title">
+    <div class="gallery-head">
+      <h1 id="gallery-title" tabindex="-1">{bi('车型详解','Explore models')}</h1>
+      <div class="camera-bar js-only" role="group" data-label-zh="车身视角" data-label-en="Viewing angle">{angle}</div>
+    </div>
+    <div class="switch switch-model" data-switch="model" data-selected="{slugs[0]}" data-count="{len(vehicles)}">
+      <div class="switch-nav car-rail">{tiles}</div>
+      <div class="garage-control js-only"{' hidden' if len(vehicles)==1 else ''}>
+        <button type="button" data-dir="-1" data-label-zh="上一款车型" data-label-en="Previous model">{arrow}</button>
+        <span class="model-position" aria-hidden="true"><b>01</b><span class="model-marks">{dots}</span>{len(vehicles):02}</span>
+        <button type="button" data-dir="1" data-label-zh="下一款车型" data-label-en="Next model">{arrow}</button>
+        <label class="model-picker"><span>{bi('选择车型','Select model')}</span><svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 6 5 5 5-5"/></svg>
+          <select data-model-picker data-label-zh="选择车型" data-label-en="Select a model">{options}</select>
+        </label>
       </div>
-    </div>"""
+      <span class="model-announcement" aria-live="polite" aria-atomic="true"></span>
+      {panels}
+    </div>
+  </section>"""
 
 
 def systems():
@@ -183,7 +254,7 @@ def systems():
         parts.append(f"""<details name="overview" class="index-row" id="system-{s.key}"{' open' if i==1 else ''}>
         <summary><span class="sec-no">{i:02}</span><span>{pair(s.name)}</span><span class="sec-intro">{pair(s.brief)}</span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          {art('m-'+s.key,prefix='assets')}
+          {art('p-'+s.key,prefix='assets')}
           <div><h3>{pair(s.brief)}</h3><p>{pair(s.principle)}</p>
             <p class="path">{pair(s.path)}</p>
             <div class="inline-links">{bi('车型图解','See in')}{entries}</div>
@@ -194,49 +265,44 @@ def systems():
 
 
 def portal():
-    views = [('exploded',bi('拆解','Exploded'),art('m-expanded','BMW M5 F90',True,'assets')),
-             ('transparent',bi('透视','X-ray'),art('m-cut','BMW M5 F90',False,'assets')),
-             ('exterior',bi('整车','Exterior'),art('m-front','BMW M5 F90',False,'assets'))]
-    options = [(v.folder.lower(),v.name[1] + f' <small>{v.code}</small>',model_card(v)) for v in MODELS]
+    views = [('exploded',bi('拆解','Exploded'),art('p-expanded','Porsche 911 Carrera S · 992.1',True,'assets')),
+             ('transparent',bi('透视','X-ray'),art('p-cut','Porsche 911 Carrera S · 992.1',False,'assets')),
+             ('exterior',bi('整车','Exterior'),art('p-front','Porsche 911 Carrera S · 992.1',False,'assets'))]
     ref = 'https://afdc.energy.gov/vehicles/how-do-'
     power_links = ' '.join(ext(ref+suffix+'-work',name) for name,suffix in [('ICE','gasoline-cars'),('HEV','hybrid-electric-cars'),('PHEV','plug-in-hybrid-electric-cars'),('BEV','all-electric-cars')])
     return head(('汽车工业 · 整车构造与原理','Auto Industry · How a car works'),
                 '从燃油、混动和纯电的动力原理出发，按系统拆解汽车，进入保时捷 911 和宝马 M5 的三维互动专题。','portal') + f"""
+  <div id="principles">
   <section id="overview" class="atlas-cover">
     <div class="cover-copy">
       <p class="kicker">{bi('整车构造与原理','Automotive engineering')}</p>
-      <h1>{bi('汽车如何运转','How a car works')}</h1>
+      <h1 tabindex="-1">{bi('汽车如何运转','How a car works')}</h1>
       <p class="deck">{bi('从踏板到轮胎，动力怎样传到路面？打开车身，看发动机、传动和底盘怎样配合，让车加速、转弯和停下。','From pedal to pavement, follow the powertrain, chassis and controls that make a car accelerate, turn and stop.')}</p>
       <div class="atlas-actions">
-        {a('#models', CUBE+bi('车型详解','Explore models') + DOWN,'cta')}
-        {a('#systems',bi('整车系统','Vehicle systems')+DOWN,'text-cta')}
+        {a('#models', CUBE+bi('车型详解','Explore models') + ARROW,'cta')}
+        {a('#power',bi('动力与系统','Power & systems')+DOWN,'text-cta')}
       </div>
     </div>
     <div class="cover-visual">
       {tabs('plate',views)}
-      <p class="plate-label">BMW M5 &nbsp; / &nbsp; F90</p>
+      <a class="plate-label" href="../Porsche911/index.html">911 Carrera S &nbsp; / &nbsp; 992.1 {ARROW}</a>
     </div>
   </section>
   {energy()}
-  <section class="models block" id="models">
-    <div class="block-title">
-      <p class="kicker">02 &nbsp; / &nbsp; MODEL STUDIES</p>
-      <h2>{bi('车型详解','Explore by model')}</h2>
-    </div>
-    {tabs('model',options)}
-  </section>
   <section class="systems block" id="systems">
     <div class="block-title">
-      <p class="kicker">03 &nbsp; / &nbsp; SYSTEM INDEX</p>
+      <p class="kicker">02 &nbsp; / &nbsp; SYSTEM INDEX</p>
       <h2>{bi('整车系统','Vehicle systems')}</h2>
     </div>
     {systems()}
   </section>
+  </div>
+  {model_gallery(MODELS)}
   <aside class="credits">
     <p>{bi('动力原理','Powertrains')} · U.S. Department of Energy &nbsp; {power_links}</p>
     <p>{bi('车型资料','Technical data')} &nbsp; {ext(PORSCHE_SPEC,'Porsche 911')} {ext(BMW_SPEC,'BMW M5')}</p>
-    <p>{bi('图示来自本站的互动工坊。M5 外观基于 RES1N 的模型，经过分组、材质与机盖调整。','Plates from our workshops. The M5 exterior adapts a RES1N model with changes to geometry, grouping and materials.')}
-       {ext(M5_ARTIST,'RES1N')} · {ext('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')} · {ext(PORSCHE_LAB,bi('911 工坊原作','Original 911 workshop'))}</p>
+    <p>{bi('插图由本站工坊渲染，车身模型经过分组、几何与材质调整。','Workshop renders use adapted body geometry, grouping and materials.')}
+       {ext(PORSCHE_ARTIST,'911 · JK3Dstudios')} {ext(M5_ARTIST,'M5 · RES1N')} {ext('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')} {ext(PORSCHE_LAB,bi('911 工坊原作','Original 911 workshop'))}</p>
   </aside>
 """ + footer(bi('汽车工业','Auto Industry'))
 

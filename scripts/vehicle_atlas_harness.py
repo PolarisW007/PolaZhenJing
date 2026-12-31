@@ -42,7 +42,19 @@ def check_links():
         assert doc.select_one('main > #workshop + .catalog-block')
         assert doc.select_one('.workshop-open')['href'] == v.lab+'/index.html'
         assert [n['data-system'] for n in doc.select('[data-system]')] == [s.key for s in SYSTEMS]
-    assert len(chapters[HOME/'index.html'].select('.switch-model [data-tab]')) == len(MODELS)
+    portal = chapters[HOME/'index.html']
+    assert [n['href'] for n in portal.select('.atlas-nav a')] == ['#overview', '#models']
+    assert portal.select_one('#principles > #power + #systems')
+    assert portal.select_one('#principles + #models')
+    assert len(portal.select('.car-rail [data-tab]')) == len(MODELS)
+    for v in MODELS:
+        tile = portal.select_one(f'#tab-{v.folder.lower()} img')
+        for name in ('show', 'side', 'rear'):
+            image = tile['data-'+name]
+            assert image == f'assets/atlas/{v.art}-{name}.webp' and (HOME/image).is_file()
+        panel = portal.find(id=v.folder.lower())
+        assert [a['href'] for a in panel.select('.vehicle-links a')] == [
+            f'../{v.folder}/{s.file}.html' for s in SYSTEMS]
     print('Static links OK:', count, 'in', len(chapters), 'pages')
 
 
@@ -64,6 +76,10 @@ def workshop(page):
 
 def portal(page, base, urls):
     goto(page,base,'AutoIndustry/index.html')
+    expect(page.locator('#models')).to_be_hidden()
+    expect(page.locator('#principles')).to_be_visible()
+    for pane, art in [('exploded','p-expanded'),('transparent','p-cut'),('exterior','p-front')]:
+        expect(page.locator(f'#{pane} img')).to_have_attribute('src', f'assets/atlas/{art}.webp')
     for t in ('exterior','transparent','exploded','hybrid','bev','ice'):
         page.locator('#tab-'+t).click()
         expect(page.locator('#'+t)).to_be_visible()
@@ -71,12 +87,30 @@ def portal(page, base, urls):
         page.locator(f'[data-ai-language={key}]').click()
         expect(page.locator("html")).to_have_attribute('data-ai-mode',key)
         sized(page)
+    page.locator(".cover-copy a.cta").click()
+    expect(page.locator("#models")).to_be_visible()
+    expect(page.locator("#principles")).to_be_hidden()
+    expect(page.locator('a[aria-current=page]')).to_have_attribute('href', '#models')
+    for angle in ('side', 'rear', 'show'):
+        page.locator(f'[data-angle="{angle}"]').click()
+        for v in MODELS:
+            expect(page.locator(f'#tab-{v.folder.lower()} img')).to_have_attribute(
+                'src',f'assets/atlas/{v.art}-{angle}.webp',timeout=20000)
+    page.locator('[data-dir="-1"]').click()
+    expect(page.locator('#bmwm5')).to_be_visible()
+    page.locator('[data-model-picker]').select_option('porsche911')
     page.locator("#tab-porsche911").click()
     page.locator("#tab-porsche911").press('ArrowRight')
     expect(page.locator("#bmwm5")).to_be_visible()
     expect(page.locator("#porsche911")).to_be_hidden()
     page.reload(wait_until="domcontentloaded")
     expect(page.locator("#bmwm5")).to_be_visible()
+    expect(page.locator('[data-model-picker]')).to_have_value("bmwm5")
+    page.locator('.atlas-nav a[href="#overview"]').click()
+    expect(page.locator("#models")).to_be_hidden()
+    goto(page, base, 'AutoIndustry/index.html?model=porsche911#systems')
+    expect(page.locator('#systems h2')).to_be_in_viewport()
+    expect(page.locator('#principles')).to_be_visible()
     for sys in SYSTEMS:
         row = page.locator('#system-'+sys.key)
         if not row.evaluate('n=>n.open'):
@@ -85,9 +119,81 @@ def portal(page, base, urls):
         for v in MODELS:
             expect(row.locator(f'a[href*="/{v.folder}/{sys.file}.html"]')).to_have_count(1)
     assert not any(re.search(r'\.glb|workshop-frame|m5-start\.bin|/[\w-]+-lab/',u) for u in urls)
+    page.locator('.atlas-nav a[href="#models"]').click()
+    expect(page.locator('#porsche911')).to_be_visible()
+    page.locator('[data-dir="1"]').click()
     page.locator('#bmwm5 a.cta').click()
     page.wait_for_url('**/BMWM5/**')
     print('Portal tabs, keyboard, reload, cross-links and deferred model loading OK')
+
+
+def capacity(page):
+    """Exercise the real generator and rail with throwaway data, entirely offline."""
+    from dataclasses import replace
+    from build_vehicle_atlas import model_gallery
+
+    extra = tuple(replace((P, M)[i % 2], folder=f'Preview{i}', code=f'T{i}', label=f'{i:02}',
+                          name=(f'测试车型 {i}', f'Preview {i}')) for i in range(3, 10))
+    cars = (P, M) + extra
+    for invalid in ((), (M, M), cars + (replace(M, folder='Tenth'),)):
+        try:
+            model_gallery(invalid)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError('Invalid model list accepted')
+    source = (HOME/'index.html').read_text()
+    original = model_gallery(MODELS)
+    assert source.count(original) == 1, 'Regenerate the portal first'
+    doc = ''
+
+    def preview(route):
+        path = urlsplit(route.request.url).path
+        if path == '/AutoIndustry/':
+            return route.fulfill(content_type='text/html; charset=utf-8',body=doc)
+        file = (ROOT/path.lstrip('/')).resolve()
+        if file.is_relative_to(HOME/'assets') and file.is_file():
+            return route.fulfill(path=file)
+        route.abort()
+
+    page.route('**/*', preview)
+    for num in (1, 9):
+        doc = source.replace(original,model_gallery(cars[:num]))
+        page.goto(f'https://preview.invalid/AutoIndustry/?n={num}&lang=bilingual#models')
+        expect(page.locator('.car-tile')).to_have_count(num)
+        sized(page)
+        if num == 1:
+            expect(page.locator('.garage-control')).to_be_hidden()
+            expect(page.locator('#porsche911')).to_be_visible()
+            continue
+        picker = page.locator('[data-model-picker]')
+        rail = page.locator('.car-rail')
+        def active(i):
+            name = cars[i].folder.lower()
+            expect(picker).to_have_value(name)
+            expect(page.locator('.model-panel:visible')).to_have_attribute('id',name)
+            expect(page.locator('.car-tile[aria-selected=true]')).to_have_attribute('data-tab',name)
+            expect(page.locator('.model-position b')).to_have_text(f'{i+1:02}')
+            page.wait_for_function("""() => {
+                const rail = document.querySelector('.car-rail').getBoundingClientRect();
+                const rect = document.querySelector('.car-tile[aria-selected=true]').getBoundingClientRect();
+                return rect.left >= rail.left - 2 && rect.right <= rail.right + 2
+            }""",timeout=3000)
+            sized(page)
+        active(0)
+        page.locator('#tab-porsche911').press('End')
+        active(8)
+        page.locator('[data-dir="1"]').click()
+        active(0)
+        page.locator('[data-dir="-1"]').click()
+        active(8)
+        for i in (4, 7, 2, 6, 3, 5, 8, 0, 1):
+            picker.select_option(index=i)
+            active(i)
+        page.reload()
+        active(1)
+        assert rail.evaluate('r => r.scrollWidth > r.clientWidth')
+    print('Single and nine-model previews, invalid counts, keyboard, picker and wraparound OK')
 
 
 def paint(frame):
@@ -175,6 +281,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base',default=ROOT.as_uri()+'/')
     parser.add_argument('--mobile',action='store_true')
+    parser.add_argument('--capacity',action='store_true',help='Test 1–9 cards using local fixtures only')
     parser.add_argument('--full',action='store_true')
     parser.add_argument('--legacy',action='store_true')
     args=parser.parse_args()
@@ -188,7 +295,9 @@ def main():
         page.on('pageerror',lambda e: errors.append(str(e)))
         page.on('response',lambda r: errors.append((r.status,r.url)) if r.status>=400 else None)
         page.on('request',lambda r: urls.append(r.url))
-        if args.legacy:
+        if args.capacity:
+            capacity(page)
+        elif args.legacy:
             old(page,args.base)
         else:
             portal(page,args.base,urls)

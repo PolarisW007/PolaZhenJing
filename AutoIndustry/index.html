@@ -9,34 +9,36 @@
   <title>汽车工业 · 整车构造与原理 · PolaZhenjing</title>
   <link rel="stylesheet" href="assets/reader.css">
   <link rel="stylesheet" href="assets/language.css">
-  <link rel="stylesheet" href="assets/atlas.css">
+  <link rel="stylesheet" href="assets/atlas.css?v=gallery1">
+  <link rel="stylesheet" href="assets/gallery.css">
   <script>window.atlasEnglishTitle = "Auto Industry · How a car works · PolaZhenjing";</script>
   <script defer src="assets/language.js"></script>
-  <script defer src="assets/atlas.js"></script>
+  <script defer src="assets/atlas.js?v=gallery1"></script>
 </head>
 <body class="atlas portal">
 <a class="skip-link" href="#main-content">跳到正文</a>
 <header class="topbar"><div class="topbar-inner">
-  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="#main-content"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
-  <nav class="atlas-nav" aria-label="页面导航"><a class="" href="#power"><span data-ai-lang="zh" lang="zh-CN">动力原理</span><span data-ai-lang="en" lang="en">Powertrains</span></a><a class="" href="#models"><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Models</span></a><a class="" href="#systems"><span data-ai-lang="zh" lang="zh-CN">系统索引</span><span data-ai-lang="en" lang="en">Systems</span></a></nav>
+  <a class="brand" href="https://aipd.me/articles">PolaZhenjing</a><a class="collection" href="#overview"><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></a>
+  <nav class="atlas-nav" aria-label="页面导航"><a class="" href="#overview"><span data-ai-lang="zh" lang="zh-CN">汽车原理</span><span data-ai-lang="en" lang="en">How it works</span></a><a class="" href="#models"><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Models</span></a></nav>
 </div></header>
 <main id="main-content" class="layout">
+  <div id="principles">
   <section id="overview" class="atlas-cover">
     <div class="cover-copy">
       <p class="kicker"><span data-ai-lang="zh" lang="zh-CN">整车构造与原理</span><span data-ai-lang="en" lang="en">Automotive engineering</span></p>
-      <h1><span data-ai-lang="zh" lang="zh-CN">汽车如何运转</span><span data-ai-lang="en" lang="en">How a car works</span></h1>
+      <h1 tabindex="-1"><span data-ai-lang="zh" lang="zh-CN">汽车如何运转</span><span data-ai-lang="en" lang="en">How a car works</span></h1>
       <p class="deck"><span data-ai-lang="zh" lang="zh-CN">从踏板到轮胎，动力怎样传到路面？打开车身，看发动机、传动和底盘怎样配合，让车加速、转弯和停下。</span><span data-ai-lang="en" lang="en">From pedal to pavement, follow the powertrain, chassis and controls that make a car accelerate, turn and stop.</span></p>
       <div class="atlas-actions">
-        <a class="cta" href="#models"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Explore models</span><span aria-hidden="true">↓</span></a>
-        <a class="text-cta" href="#systems"><span data-ai-lang="zh" lang="zh-CN">整车系统</span><span data-ai-lang="en" lang="en">Vehicle systems</span><span aria-hidden="true">↓</span></a>
+        <a class="cta" href="#models"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Explore models</span><span aria-hidden="true">↗</span></a>
+        <a class="text-cta" href="#power"><span data-ai-lang="zh" lang="zh-CN">动力与系统</span><span data-ai-lang="en" lang="en">Power &amp; systems</span><span aria-hidden="true">↓</span></a>
       </div>
     </div>
     <div class="cover-visual">
       <div class="switch switch-plate" data-switch="plate" data-selected="exploded"><div class="switch-nav"><a id="tab-exploded" href="#exploded" data-tab="exploded"><span><span data-ai-lang="zh" lang="zh-CN">拆解</span><span data-ai-lang="en" lang="en">Exploded</span></span></a><a id="tab-transparent" href="#transparent" data-tab="transparent"><span><span data-ai-lang="zh" lang="zh-CN">透视</span><span data-ai-lang="en" lang="en">X-ray</span></span></a><a id="tab-exterior" href="#exterior" data-tab="exterior"><span><span data-ai-lang="zh" lang="zh-CN">整车</span><span data-ai-lang="en" lang="en">Exterior</span></span></a></div>
-<div id="exploded" class="switch-panel" data-pane="exploded"><img src="assets/atlas/m-expanded.webp" width="1640" height="1060" alt="BMW M5 F90" fetchpriority="high" decoding="async"></div>
-<div id="transparent" class="switch-panel" data-pane="transparent"><img src="assets/atlas/m-cut.webp" width="1800" height="1040" alt="BMW M5 F90" loading="eager" fetchpriority="low" decoding="async"></div>
-<div id="exterior" class="switch-panel" data-pane="exterior"><img src="assets/atlas/m-front.webp" width="1440" height="810" alt="BMW M5 F90" loading="eager" fetchpriority="low" decoding="async"></div></div>
-      <p class="plate-label">BMW M5 &nbsp; / &nbsp; F90</p>
+<div id="exploded" class="switch-panel" data-pane="exploded"><img src="assets/atlas/p-expanded.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" fetchpriority="high" decoding="async"></div>
+<div id="transparent" class="switch-panel" data-pane="transparent"><img src="assets/atlas/p-cut.webp" width="1824" height="1080" alt="Porsche 911 Carrera S · 992.1" loading="eager" fetchpriority="low" decoding="async"></div>
+<div id="exterior" class="switch-panel" data-pane="exterior"><img src="assets/atlas/p-front.webp" width="1440" height="810" alt="Porsche 911 Carrera S · 992.1" loading="eager" fetchpriority="low" decoding="async"></div></div>
+      <a class="plate-label" href="../Porsche911/index.html">911 Carrera S &nbsp; / &nbsp; 992.1 <span aria-hidden="true">↗</span></a>
     </div>
   </section>
   <section id="power" class="power block">
@@ -49,48 +51,15 @@
 <div id="hybrid" class="switch-panel" data-pane="hybrid"><ol class="flow"><li><span data-ai-lang="zh" lang="zh-CN">燃油与电池</span><span data-ai-lang="en" lang="en">Fuel and battery</span></li><li><span data-ai-lang="zh" lang="zh-CN">发动机与电机</span><span data-ai-lang="en" lang="en">Engine and motor</span></li><li><span data-ai-lang="zh" lang="zh-CN">动力耦合机构</span><span data-ai-lang="en" lang="en">Power coupling</span></li><li><span data-ai-lang="zh" lang="zh-CN">驱动轮</span><span data-ai-lang="en" lang="en">Driven wheels</span></li></ol><p><span data-ai-lang="zh" lang="zh-CN">以并联混动为例，发动机与电机都能驱动车轮。电机可以起步、助力，也能在减速时发电。普通混动主要靠发动机和制动回收补电，插电式混动还能连接外部电源。</span><span data-ai-lang="en" lang="en">In a parallel hybrid, the engine and motor can both drive the wheels. The motor can assist at launch and generate electricity on deceleration. A plug-in hybrid also accepts energy from an external supply.</span></p></div>
 <div id="bev" class="switch-panel" data-pane="bev"><ol class="flow"><li><span data-ai-lang="zh" lang="zh-CN">动力电池</span><span data-ai-lang="en" lang="en">Traction battery</span></li><li><span data-ai-lang="zh" lang="zh-CN">逆变器与电机</span><span data-ai-lang="en" lang="en">Inverter and motor</span></li><li><span data-ai-lang="zh" lang="zh-CN">减速器</span><span data-ai-lang="en" lang="en">Reduction gear</span></li><li><span data-ai-lang="zh" lang="zh-CN">驱动轮</span><span data-ai-lang="en" lang="en">Driven wheels</span></li></ol><p><span data-ai-lang="zh" lang="zh-CN">动力电池提供直流电，逆变器调节送往交流电机的电流，电机经减速器带动车轮。减速时电机可以回收一部分能量。当电池可接受的功率有限时，摩擦制动补足所需制动力。</span><span data-ai-lang="en" lang="en">A battery supplies DC power. The inverter controls current to an AC motor, which drives a reduction gear. The motor can regenerate during deceleration. Friction brakes provide additional braking when the battery cannot accept all available power.</span></p></div></div>
   </section>
-  <section class="models block" id="models">
-    <div class="block-title">
-      <p class="kicker">02 &nbsp; / &nbsp; MODEL STUDIES</p>
-      <h2><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Explore by model</span></h2>
-    </div>
-    <div class="switch switch-model" data-switch="model" data-selected="porsche911"><div class="switch-nav"><a id="tab-porsche911" href="#porsche911" data-tab="porsche911"><span>Porsche 911 <small>992.1</small></span></a><a id="tab-bmwm5" href="#bmwm5" data-tab="bmwm5"><span>BMW M5 <small>F90</small></span></a></div>
-<div id="porsche911" class="switch-panel" data-pane="porsche911"><div class="model-card model-p">
-      <a class="car-art" href="../Porsche911/index.html" aria-label="Porsche 911 · 3D"><img src="assets/atlas/p-front.webp" width="1440" height="810" alt="" loading="eager" fetchpriority="low" decoding="async"></a>
-      <div class="car-notes">
-        <p class="edition">992.1 &nbsp; / &nbsp; <span data-ai-lang="zh" lang="zh-CN">2020 年款美规 Carrera S Coupé</span><span data-ai-lang="en" lang="en">2020 US Carrera S Coupé</span></p>
-        <h3><span data-ai-lang="zh" lang="zh-CN">保时捷 911</span><span data-ai-lang="en" lang="en">Porsche 911</span></h3>
-        <p><span data-ai-lang="zh" lang="zh-CN">打开前盖，看到的是行李舱。双涡轮水平对置六缸在后轴后方，PDK 向前伸入车身。动力从车尾送到两只后轮。</span><span data-ai-lang="en" lang="en">The front lid opens over luggage space. The twin-turbo flat-six sits behind the rear axle and the PDK extends forward. Drive goes to the rear wheels.</span></p>
-        <dl class="mechanical"><div><dt><span data-ai-lang="zh" lang="zh-CN">动力布局</span><span data-ai-lang="en" lang="en">Layout</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">后置后驱</span><span data-ai-lang="en" lang="en">Rear engine · RWD</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">发动机</span><span data-ai-lang="en" lang="en">Engine</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">3.0 L 水平对置六缸</span><span data-ai-lang="en" lang="en">3.0 L flat-six</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">变速箱</span><span data-ai-lang="en" lang="en">Transmission</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">八挡 PDK 双离合</span><span data-ai-lang="en" lang="en">8-speed PDK</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">轴距</span><span data-ai-lang="en" lang="en">Wheelbase</span></dt><dd>2,450 mm</dd></div></dl>
-        <div class="atlas-actions">
-          <a class="cta" href="../Porsche911/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">进入 911 专题</span><span data-ai-lang="en" lang="en">Explore 911</span><span aria-hidden="true">↗</span></a>
-          <a class="text-cta" href="../Porsche911/index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">查看各系统</span><span data-ai-lang="en" lang="en">Browse systems</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </div></div>
-<div id="bmwm5" class="switch-panel" data-pane="bmwm5"><div class="model-card model-m">
-      <a class="car-art" href="../BMWM5/index.html" aria-label="BMW M5 · 3D"><img src="assets/atlas/m-front.webp" width="1440" height="810" alt="" loading="eager" fetchpriority="low" decoding="async"></a>
-      <div class="car-notes">
-        <p class="edition">F90 &nbsp; / &nbsp; <span data-ai-lang="zh" lang="zh-CN">2017 年首发标准版 · 欧洲规格</span><span data-ai-lang="en" lang="en">2017 launch model · European specification</span></p>
-        <h3><span data-ai-lang="zh" lang="zh-CN">宝马 M5</span><span data-ai-lang="en" lang="en">BMW M5</span></h3>
-        <p><span data-ai-lang="zh" lang="zh-CN">V8 纵向安放在前舱。变速箱后方的分动箱调节前后轴扭矩，后桥的主动式 M 差速器再调节左右后轮之间的锁止程度。</span><span data-ai-lang="en" lang="en">A longitudinal V8 sits up front. A transfer case after the transmission varies drive between axles. The Active M Differential controls locking between the rear wheels.</span></p>
-        <dl class="mechanical"><div><dt><span data-ai-lang="zh" lang="zh-CN">动力布局</span><span data-ai-lang="en" lang="en">Layout</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">前置纵置 · M xDrive</span><span data-ai-lang="en" lang="en">Front engine · M xDrive</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">发动机</span><span data-ai-lang="en" lang="en">Engine</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">4.4 L 双涡轮 V8</span><span data-ai-lang="en" lang="en">4.4 L twin-turbo V8</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">变速箱</span><span data-ai-lang="en" lang="en">Transmission</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">八挡 M Steptronic</span><span data-ai-lang="en" lang="en">8-speed M Steptronic</span></dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">轴距</span><span data-ai-lang="en" lang="en">Wheelbase</span></dt><dd>2,982 mm</dd></div></dl>
-        <div class="atlas-actions">
-          <a class="cta" href="../BMWM5/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">进入 M5 专题</span><span data-ai-lang="en" lang="en">Explore M5</span><span aria-hidden="true">↗</span></a>
-          <a class="text-cta" href="../BMWM5/index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">查看各系统</span><span data-ai-lang="en" lang="en">Browse systems</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </div></div></div>
-  </section>
   <section class="systems block" id="systems">
     <div class="block-title">
-      <p class="kicker">03 &nbsp; / &nbsp; SYSTEM INDEX</p>
+      <p class="kicker">02 &nbsp; / &nbsp; SYSTEM INDEX</p>
       <h2><span data-ai-lang="zh" lang="zh-CN">整车系统</span><span data-ai-lang="en" lang="en">Vehicle systems</span></h2>
     </div>
     <details name="overview" class="index-row" id="system-body" open>
         <summary><span class="sec-no">01</span><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">车身怎样支撑一辆车？</span><span data-ai-lang="en" lang="en">What carries the loads?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-body.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-body.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">车身怎样支撑一辆车？</span><span data-ai-lang="en" lang="en">What carries the loads?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">车轮受到的力通过悬架传到车身。承载式车身用纵梁、横梁和门槛梁连接前后部，立柱和车顶边梁围出乘员舱。碰撞时，前后结构可以有序变形，乘员舱则尽量保留生存空间。</span><span data-ai-lang="en" lang="en">Suspension mounts feed wheel loads into the body. Rails, crossmembers and sills join the ends of a unibody. Pillars and roof rails surround the cabin. Crumple zones deform to absorb energy while the passenger cell preserves space.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">悬架安装点 → 纵梁和横梁 → 乘员舱骨架</span><span data-ai-lang="en" lang="en">Suspension mounts → rails and crossmembers → cabin structure</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/body.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/body.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -100,7 +69,7 @@
 <details name="overview" class="index-row" id="system-engine">
         <summary><span class="sec-no">02</span><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">活塞怎样转动曲轴？</span><span data-ai-lang="en" lang="en">How do pistons turn the crankshaft?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-engine.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-engine.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">活塞怎样转动曲轴？</span><span data-ai-lang="en" lang="en">How do pistons turn the crankshaft?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">汽油机进气后，活塞压缩气缸里的混合气。火花塞点火，燃烧产生的压力推动活塞。连杆推着偏离主轴线的曲柄销，让曲轴持续转动。四冲程发动机每完成一次进气、压缩、做功、排气，曲轴转两圈。</span><span data-ai-lang="en" lang="en">A petrol engine draws in air, compresses the charge and ignites it with a spark. Gas pressure moves the piston. The rod acts on an offset crankpin to turn the shaft. Intake, compression, power and exhaust take two crank revolutions.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">燃烧压力 → 活塞 → 连杆 → 曲轴</span><span data-ai-lang="en" lang="en">Cylinder pressure → piston → rod → crankshaft</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/engine.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/engine.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -110,7 +79,7 @@
 <details name="overview" class="index-row" id="system-drive">
         <summary><span class="sec-no">03</span><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">低挡为什么更容易起步？</span><span data-ai-lang="en" lang="en">Why start in a low gear?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-drive.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-drive.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">低挡为什么更容易起步？</span><span data-ai-lang="en" lang="en">Why start in a low gear?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">低挡的传动比大，输入轴转很多圈，输出轴才转一圈。忽略损失，转速按比例下降，扭矩按比例增加。差速器让弯道外侧车轮比内侧转得快，半轴把扭矩送到车轮。</span><span data-ai-lang="en" lang="en">A low gear trades output speed for more torque. Ignoring losses, the torque multiplication matches the speed reduction. The differential allows the outside wheel to turn faster in a bend. Half-shafts deliver torque to the wheels.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">变速机构 → 主减速器 → 差速器 → 半轴</span><span data-ai-lang="en" lang="en">Gearset → final drive → differential → half-shafts</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/transmission.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/transmission.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -120,7 +89,7 @@
 <details name="overview" class="index-row" id="system-chassis">
         <summary><span class="sec-no">04</span><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">车轮过坎，车身为什么只晃几下？</span><span data-ai-lang="en" lang="en">Why does the body settle after a bump?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-chassis.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-chassis.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">车轮过坎，车身为什么只晃几下？</span><span data-ai-lang="en" lang="en">Why does the body settle after a bump?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">轮胎先变形，悬架连杆引导车轮上移。弹簧受压储能，回弹时释放。减振器让油液通过受限通道，把一部分振动能量转为热，车身就不会反复起伏。</span><span data-ai-lang="en" lang="en">The tire deflects first. Links guide the wheel upward and the spring stores energy. As it rebounds, the damper meters oil through restricted passages and dissipates vibration energy as heat.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">接地面 → 轮毂 → 悬架连杆、弹簧和减振器 → 车身</span><span data-ai-lang="en" lang="en">Contact patch → hub → links, spring and damper → body</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/suspension.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/suspension.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -130,7 +99,7 @@
 <details name="overview" class="index-row" id="system-control">
         <summary><span class="sec-no">05</span><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">转弯和刹车为什么会互相影响？</span><span data-ai-lang="en" lang="en">Why do braking and cornering interact?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-control.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-control.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">转弯和刹车为什么会互相影响？</span><span data-ai-lang="en" lang="en">Why do braking and cornering interact?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">转向改变前轮朝向，轮胎产生侧向力。刹车时，轮胎还要提供纵向力。两者共享有限的附着能力。控制器根据轮速、方向盘转角和车身旋转速度，必要时调节各轮制动力或驱动扭矩。</span><span data-ai-lang="en" lang="en">Steering sets the front wheel angles so the tires build lateral force. Braking demands longitudinal force from the same finite grip. Wheel speeds, steering angle and yaw rate help the controller adjust brake forces or drive torque.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">驾驶输入 → 转向机与制动器 → 轮胎受力 → 车身响应</span><span data-ai-lang="en" lang="en">Driver input → steering and brakes → tire forces → vehicle motion</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/control.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/control.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -140,7 +109,7 @@
 <details name="overview" class="index-row" id="system-electric">
         <summary><span class="sec-no">06</span><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">一脚油门怎样变成扭矩？</span><span data-ai-lang="en" lang="en">How does pedal travel become torque?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-electric.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-electric.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">一脚油门怎样变成扭矩？</span><span data-ai-lang="en" lang="en">How does pedal travel become torque?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">踏板位置传感器把脚的动作变成电信号。控制器结合挡位、转速和轮胎打滑情况确定可输出的扭矩，再指挥发动机或电机执行。低压电源为传感器、控制器和车灯供电。</span><span data-ai-lang="en" lang="en">Pedal sensors report the driver’s input. Controllers combine it with gear, speed and wheel slip to request torque from the engine or motor. A low-voltage supply powers sensors, controllers and lights.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">传感器 → 控制器与车载网络 → 执行器 → 测量反馈</span><span data-ai-lang="en" lang="en">Sensors → controllers and network → actuators → feedback</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/electronics.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/electronics.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -150,7 +119,7 @@
 <details name="overview" class="index-row" id="system-aux">
         <summary><span class="sec-no">07</span><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">发动机和座舱怎样保持合适的温度？</span><span data-ai-lang="en" lang="en">How are the engine and cabin cooled?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-aux.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-aux.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">发动机和座舱怎样保持合适的温度？</span><span data-ai-lang="en" lang="en">How are the engine and cabin cooled?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">冷却液把发动机的热带到散热器，机油在润滑的同时带走局部热量。座舱制冷时，制冷剂在蒸发器吸热，到冷凝器向外放热。电动车还要管理电池、电机和功率电子的温度。</span><span data-ai-lang="en" lang="en">Coolant carries heat to the radiator. Oil lubricates and cools local surfaces. Cabin refrigerant absorbs heat at the evaporator and rejects it at the condenser. Electric cars also manage battery, motor and power electronics temperatures.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">热源 → 工作介质 → 换热器 → 外界空气</span><span data-ai-lang="en" lang="en">Heat source → working fluid → heat exchanger → outside air</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/thermal.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/thermal.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -160,7 +129,7 @@
 <details name="overview" class="index-row" id="system-cabin">
         <summary><span class="sec-no">08</span><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span><span class="sec-intro"><span data-ai-lang="zh" lang="zh-CN">驾驶者怎样知道车在做什么？</span><span data-ai-lang="en" lang="en">How does the car communicate with its driver?</span></span><i aria-hidden="true"></i></summary>
         <div class="index-body">
-          <img src="assets/atlas/m-cabin.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
+          <img src="assets/atlas/p-cabin.webp" width="1000" height="636" alt="" loading="lazy" decoding="async">
           <div><h3><span data-ai-lang="zh" lang="zh-CN">驾驶者怎样知道车在做什么？</span><span data-ai-lang="en" lang="en">How does the car communicate with its driver?</span></h3><p><span data-ai-lang="zh" lang="zh-CN">方向盘、踏板和换挡装置接收驾驶输入，仪表显示速度、挡位和警告。座椅支撑身体并决定视野，安全带和气囊配合车身结构，限制碰撞中乘员相对座舱的运动。</span><span data-ai-lang="en" lang="en">The wheel, pedals and shifter take driver input. Instruments report speed, gear and warnings. Seats support the body and set sight lines. Belts and airbags work with the structure to manage occupant motion in a crash.</span></p>
             <p class="path"><span data-ai-lang="zh" lang="zh-CN">驾驶者 → 操作件 → 车辆执行 → 仪表与触感反馈</span><span data-ai-lang="en" lang="en">Driver → controls → response → instrument and tactile feedback</span></p>
             <div class="inline-links"><span data-ai-lang="zh" lang="zh-CN">车型图解</span><span data-ai-lang="en" lang="en">See in</span><a class="" href="../Porsche911/cabin.html">Porsche 911 <span aria-hidden="true">↗</span></a><a class="" href="../BMWM5/cabin.html">BMW M5 <span aria-hidden="true">↗</span></a></div>
@@ -168,11 +137,87 @@
         </div>
       </details>
   </section>
+  </div>
+  <section class="models" id="models" aria-labelledby="gallery-title">
+    <div class="gallery-head">
+      <h1 id="gallery-title" tabindex="-1"><span data-ai-lang="zh" lang="zh-CN">车型详解</span><span data-ai-lang="en" lang="en">Explore models</span></h1>
+      <div class="camera-bar js-only" role="group" data-label-zh="车身视角" data-label-en="Viewing angle"><button type="button" data-angle="show" aria-pressed="true"><span data-ai-lang="zh" lang="zh-CN">前侧</span><span data-ai-lang="en" lang="en">Front</span></button><button type="button" data-angle="side" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">正侧</span><span data-ai-lang="en" lang="en">Side</span></button><button type="button" data-angle="rear" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">后侧</span><span data-ai-lang="en" lang="en">Rear</span></button></div>
+    </div>
+    <div class="switch switch-model" data-switch="model" data-selected="porsche911" data-count="2">
+      <div class="switch-nav car-rail"><a id="tab-porsche911" href="#porsche911" data-tab="porsche911" class="car-tile tone-p">
+        <span class="tile-id"><span>Porsche 911</span><small>992.1</small></span>
+        <span class="tile-selection" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m5 10 3.5 3.5L15 7"/></svg></span>
+        <span class="type-shadow" aria-hidden="true">911</span>
+        <span class="tile-photo">
+          <img src="assets/atlas/p-show.webp" data-show="assets/atlas/p-show.webp" data-side="assets/atlas/p-side.webp" data-rear="assets/atlas/p-rear.webp" width="1280" height="604" decoding="async" loading="lazy" alt="">
+        </span>
+        <span class="tile-spec"><span><span data-ai-lang="zh" lang="zh-CN">3.0 L 水平对置六缸</span><span data-ai-lang="en" lang="en">3.0 L flat-six</span></span><span><span data-ai-lang="zh" lang="zh-CN">后置后驱</span><span data-ai-lang="en" lang="en">Rear engine · RWD</span></span></span>
+      </a>
+      <a id="tab-bmwm5" href="#bmwm5" data-tab="bmwm5" class="car-tile tone-m">
+        <span class="tile-id"><span>BMW M5</span><small>F90</small></span>
+        <span class="tile-selection" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m5 10 3.5 3.5L15 7"/></svg></span>
+        <span class="type-shadow" aria-hidden="true">M5</span>
+        <span class="tile-photo">
+          <img src="assets/atlas/m-show.webp" data-show="assets/atlas/m-show.webp" data-side="assets/atlas/m-side.webp" data-rear="assets/atlas/m-rear.webp" width="1280" height="604" decoding="async" loading="lazy" alt="">
+        </span>
+        <span class="tile-spec"><span><span data-ai-lang="zh" lang="zh-CN">4.4 L 双涡轮 V8</span><span data-ai-lang="en" lang="en">4.4 L twin-turbo V8</span></span><span><span data-ai-lang="zh" lang="zh-CN">前置纵置 · M xDrive</span><span data-ai-lang="en" lang="en">Front engine · M xDrive</span></span></span>
+      </a></div>
+      <div class="garage-control js-only">
+        <button type="button" data-dir="-1" data-label-zh="上一款车型" data-label-en="Previous model"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <span class="model-position" aria-hidden="true"><b>01</b><span class="model-marks"><i aria-hidden="true"></i><i aria-hidden="true"></i></span>02</span>
+        <button type="button" data-dir="1" data-label-zh="下一款车型" data-label-en="Next model"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <label class="model-picker"><span><span data-ai-lang="zh" lang="zh-CN">选择车型</span><span data-ai-lang="en" lang="en">Select model</span></span><svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 6 5 5 5-5"/></svg>
+          <select data-model-picker data-label-zh="选择车型" data-label-en="Select a model"><option value="porsche911">Porsche 911 · 992.1</option><option value="bmwm5">BMW M5 · F90</option></select>
+        </label>
+      </div>
+      <span class="model-announcement" aria-live="polite" aria-atomic="true"></span>
+      <div id="porsche911" class="model-panel switch-panel" data-pane="porsche911">
+        <div class="selected-vehicle">
+          <div class="car-notes">
+            <p class="edition"><span data-ai-lang="zh" lang="zh-CN">2020 年款美规 Carrera S Coupé</span><span data-ai-lang="en" lang="en">2020 US Carrera S Coupé</span></p>
+            <h2><span data-ai-lang="zh" lang="zh-CN">保时捷 911</span><span data-ai-lang="en" lang="en">Porsche 911</span></h2>
+            <p><span data-ai-lang="zh" lang="zh-CN">打开前盖，看到的是行李舱。双涡轮水平对置六缸在后轴后方，PDK 向前伸入车身。动力从车尾送到两只后轮。</span><span data-ai-lang="en" lang="en">The front lid opens over luggage space. The twin-turbo flat-six sits behind the rear axle and the PDK extends forward. Drive goes to the rear wheels.</span></p>
+          </div>
+          <div class="vehicle-options">
+            <dl class="mechanical"><div><dt><span data-ai-lang="zh" lang="zh-CN">最大功率</span><span data-ai-lang="en" lang="en">Power</span></dt><dd>443 hp</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">峰值扭矩</span><span data-ai-lang="en" lang="en">Torque</span></dt><dd>390 lb·ft</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">轴距</span><span data-ai-lang="en" lang="en">Wheelbase</span></dt><dd>2,450 mm</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">变速箱</span><span data-ai-lang="en" lang="en">Transmission</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">八挡 PDK 双离合</span><span data-ai-lang="en" lang="en">8-speed PDK</span></dd></div></dl>
+            <div class="atlas-actions">
+              <a class="cta" href="../Porsche911/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">进入 911 专题</span><span data-ai-lang="en" lang="en">Explore 911</span><span aria-hidden="true">↗</span></a>
+              <a class="text-cta" href="../Porsche911/index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">查看系统目录</span><span data-ai-lang="en" lang="en">Browse systems</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="vehicle-systems">
+          <h3><span data-ai-lang="zh" lang="zh-CN">系统直达</span><span data-ai-lang="en" lang="en">Explore a system</span></h3>
+          <div class="vehicle-links"><a href="../Porsche911/body.html"><img src="assets/atlas/p-body.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/engine.html"><img src="assets/atlas/p-engine.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/transmission.html"><img src="assets/atlas/p-drive.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/suspension.html"><img src="assets/atlas/p-chassis.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/control.html"><img src="assets/atlas/p-control.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/electronics.html"><img src="assets/atlas/p-electric.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/thermal.html"><img src="assets/atlas/p-aux.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span><span aria-hidden="true">↗</span></a><a href="../Porsche911/cabin.html"><img src="assets/atlas/p-cabin.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span><span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+      <div id="bmwm5" class="model-panel switch-panel" data-pane="bmwm5">
+        <div class="selected-vehicle">
+          <div class="car-notes">
+            <p class="edition"><span data-ai-lang="zh" lang="zh-CN">2017 年首发标准版 · 欧洲规格</span><span data-ai-lang="en" lang="en">2017 launch model · European specification</span></p>
+            <h2><span data-ai-lang="zh" lang="zh-CN">宝马 M5</span><span data-ai-lang="en" lang="en">BMW M5</span></h2>
+            <p><span data-ai-lang="zh" lang="zh-CN">V8 纵向安放在前舱。变速箱后方的分动箱调节前后轴扭矩，后桥的主动式 M 差速器再调节左右后轮之间的锁止程度。</span><span data-ai-lang="en" lang="en">A longitudinal V8 sits up front. A transfer case after the transmission varies drive between axles. The Active M Differential controls locking between the rear wheels.</span></p>
+          </div>
+          <div class="vehicle-options">
+            <dl class="mechanical"><div><dt><span data-ai-lang="zh" lang="zh-CN">最大功率</span><span data-ai-lang="en" lang="en">Power</span></dt><dd>441 kW</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">峰值扭矩</span><span data-ai-lang="en" lang="en">Torque</span></dt><dd>750 N·m</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">轴距</span><span data-ai-lang="en" lang="en">Wheelbase</span></dt><dd>2,982 mm</dd></div><div><dt><span data-ai-lang="zh" lang="zh-CN">变速箱</span><span data-ai-lang="en" lang="en">Transmission</span></dt><dd><span data-ai-lang="zh" lang="zh-CN">八挡 M Steptronic</span><span data-ai-lang="en" lang="en">8-speed M Steptronic</span></dd></div></dl>
+            <div class="atlas-actions">
+              <a class="cta" href="../BMWM5/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><span data-ai-lang="zh" lang="zh-CN">进入 M5 专题</span><span data-ai-lang="en" lang="en">Explore M5</span><span aria-hidden="true">↗</span></a>
+              <a class="text-cta" href="../BMWM5/index.html#book-catalog"><span data-ai-lang="zh" lang="zh-CN">查看系统目录</span><span data-ai-lang="en" lang="en">Browse systems</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="vehicle-systems">
+          <h3><span data-ai-lang="zh" lang="zh-CN">系统直达</span><span data-ai-lang="en" lang="en">Explore a system</span></h3>
+          <div class="vehicle-links"><a href="../BMWM5/body.html"><img src="assets/atlas/m-body.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">车身与承载结构</span><span data-ai-lang="en" lang="en">Body structure</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/engine.html"><img src="assets/atlas/m-engine.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">发动机本体</span><span data-ai-lang="en" lang="en">Engine internals</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/transmission.html"><img src="assets/atlas/m-drive.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">传动系统</span><span data-ai-lang="en" lang="en">Drivetrain</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/suspension.html"><img src="assets/atlas/m-chassis.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">悬架、车轮与轮胎</span><span data-ai-lang="en" lang="en">Suspension and tires</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/control.html"><img src="assets/atlas/m-control.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">转向、制动与车辆运动控制</span><span data-ai-lang="en" lang="en">Steering, brakes and stability</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/electronics.html"><img src="assets/atlas/m-electric.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">电气电子系统</span><span data-ai-lang="en" lang="en">Electrical and electronic systems</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/thermal.html"><img src="assets/atlas/m-aux.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">发动机辅助系统与座舱暖通</span><span data-ai-lang="en" lang="en">Engine support and climate</span></span><span aria-hidden="true">↗</span></a><a href="../BMWM5/cabin.html"><img src="assets/atlas/m-cabin.webp" width="1000" height="636" alt="" loading="lazy" decoding="async"><span><span data-ai-lang="zh" lang="zh-CN">座舱与用车体验</span><span data-ai-lang="en" lang="en">Cabin and everyday use</span></span><span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <aside class="credits">
     <p><span data-ai-lang="zh" lang="zh-CN">动力原理</span><span data-ai-lang="en" lang="en">Powertrains</span> · U.S. Department of Energy &nbsp; <a href="https://afdc.energy.gov/vehicles/how-do-gasoline-cars-work" target="_blank" rel="noopener noreferrer">ICE <span aria-hidden="true">↗</span></a> <a href="https://afdc.energy.gov/vehicles/how-do-hybrid-electric-cars-work" target="_blank" rel="noopener noreferrer">HEV <span aria-hidden="true">↗</span></a> <a href="https://afdc.energy.gov/vehicles/how-do-plug-in-hybrid-electric-cars-work" target="_blank" rel="noopener noreferrer">PHEV <span aria-hidden="true">↗</span></a> <a href="https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work" target="_blank" rel="noopener noreferrer">BEV <span aria-hidden="true">↗</span></a></p>
     <p><span data-ai-lang="zh" lang="zh-CN">车型资料</span><span data-ai-lang="en" lang="en">Technical data</span> &nbsp; <a href="https://newsroom.porsche.com/dam/jcr%3Ac96d5ec7-0422-48c9-941a-216511da809c/2020_911_Carrera_S_and_911_Carrera_4S_PDK_and_manual_transmission_US_specifications.pdf" target="_blank" rel="noopener noreferrer">Porsche 911 <span aria-hidden="true">↗</span></a> <a href="https://newsroom.bmwgroup.com/global/download/532fbfa8-3331-4692-abda-1b9e4ec6cdd0/20260722114123374-696.pdf" target="_blank" rel="noopener noreferrer">BMW M5 <span aria-hidden="true">↗</span></a></p>
-    <p><span data-ai-lang="zh" lang="zh-CN">图示来自本站的互动工坊。M5 外观基于 RES1N 的模型，经过分组、材质与机盖调整。</span><span data-ai-lang="en" lang="en">Plates from our workshops. The M5 exterior adapts a RES1N model with changes to geometry, grouping and materials.</span>
-       <a href="https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3" target="_blank" rel="noopener noreferrer">RES1N <span aria-hidden="true">↗</span></a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0 <span aria-hidden="true">↗</span></a> · <a href="https://porsche-911-lab.mesird.chatgpt.site/" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">911 工坊原作</span><span data-ai-lang="en" lang="en">Original 911 workshop</span> <span aria-hidden="true">↗</span></a></p>
+    <p><span data-ai-lang="zh" lang="zh-CN">插图由本站工坊渲染，车身模型经过分组、几何与材质调整。</span><span data-ai-lang="en" lang="en">Workshop renders use adapted body geometry, grouping and materials.</span>
+       <a href="https://sketchfab.com/3d-models/porsche-911-c4s-2020-aerokit-ee69c474a1cc4085944cde4cb7ae87db" target="_blank" rel="noopener noreferrer">911 · JK3Dstudios <span aria-hidden="true">↗</span></a> <a href="https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3" target="_blank" rel="noopener noreferrer">M5 · RES1N <span aria-hidden="true">↗</span></a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0 <span aria-hidden="true">↗</span></a> <a href="https://porsche-911-lab.mesird.chatgpt.site/" target="_blank" rel="noopener noreferrer"><span data-ai-lang="zh" lang="zh-CN">911 工坊原作</span><span data-ai-lang="en" lang="en">Original 911 workshop</span> <span aria-hidden="true">↗</span></a></p>
   </aside>
 </main>
 <footer class="page-footer"><span class="byline">熾駒 Polaris</span><span><span data-ai-lang="zh" lang="zh-CN">汽车工业</span><span data-ai-lang="en" lang="en">Auto Industry</span></span><a href="#main-content">回到顶部 ↑</a></footer>
