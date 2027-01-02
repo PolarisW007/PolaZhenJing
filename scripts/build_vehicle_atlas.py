@@ -193,6 +193,8 @@ def model_panel(v):
              ('轴距','Wheelbase',(v.wheelbase,)*2), ('变速箱','Transmission',v.gearbox))
     row = ''.join(f'<div><dt>{bi(zh,en)}</dt><dd>{pair(x) if x[0]!=x[1] else escape(x[0])}</dd></div>' for zh,en,x in facts)
     base = '../'+v.folder+'/'
+    compare = a(base+'index.html#compare',bi('三款 911 对照','Compare three 911s')+ARROW,'text-cta') if v is P else ''
+    extra_link = '\n              ' + compare if compare else ''
     shortcuts = ''.join(f'<a href="{base}{s.file}.html">{art(v.art+"-"+s.key, prefix="assets")}'
                         f'<span>{pair(s.name)}</span>{ARROW}</a>' for s in SYSTEMS)
     return f"""<div id="{slug}" class="model-panel switch-panel" data-pane="{slug}">
@@ -206,7 +208,7 @@ def model_panel(v):
             <dl class="mechanical">{row}</dl>
             <div class="atlas-actions">
               {a(base+'index.html',CUBE+bi('进入 '+v.label+' 专题','Explore '+v.label)+ARROW,'cta')}
-              {a(base+'index.html#book-catalog',bi('查看系统目录','Browse systems')+ARROW,'text-cta')}
+              {a(base+'index.html#book-catalog',bi('查看系统目录','Browse systems')+ARROW,'text-cta')}{extra_link}
             </div>
           </div>
         </div>
@@ -321,7 +323,7 @@ def topic_top(v):
     <h1>{pair(v.name)}</h1>
     <div class="topic-variant"><strong>{v.code}</strong> <span>{pair(v.edition)}</span></div>
     <div class="topic-actions">
-      {a('#book-catalog',bi('系统图解','Systems')+DOWN)}{action}
+      {a('#book-catalog',bi('系统图解','Systems')+DOWN)}{a('#compare',bi('车型对照','Compare')+DOWN) if v is P else ''}{action}
     </div>
   </header>
   <section class="workshop" id="workshop" aria-labelledby="workshop-title">
@@ -334,6 +336,111 @@ def topic_top(v):
     </nav>
     <div class="workshop-stage"><noscript>{a(v.lab+'/index.html',bi('单独打开三维工坊','Open the workshop'))}</noscript></div>
     <nav class="workshop-foot" aria-label="图解与章节"></nav>
+  </section>"""
+
+
+def compare_911():
+    views = [('front','前侧','Front'), ('back','后侧','Rear'), ('open','座舱','Cabin'), ('separate','拆轮','Wheels')]
+    cars = [
+        ('carrera', 'Carrera S', '2020', [
+            ('从圆灯沿翼子板看到车门，后轮拱前的侧面平滑连贯。','Trace the front fender past the door. The flank flows smoothly into the rear arch.'),
+            ('尾部看升降式扰流板收起后，如何与后盖连成一体。','The retractable spoiler sits flush with the rear deck when stowed.'),
+            ('前排两张独立座椅之间是中央通道，后方还有两张小座椅。','A console separates the front seats. Two smaller seats sit behind them.'),
+            ('看轮圈中心周围的五颗螺栓。制动机构可在上方工坊单独拆看。','Look for five bolts around the hub. Explore the brakes in the main workshop above.')]),
+        ('turbo', 'Turbo S', '2021', [
+            ('后轮拱前多了侧进气口。再看前保险杠两侧的进气开口。','An intake appears just ahead of each rear wheel. Compare the openings in the front bumper.'),
+            ('从车尾看宽大的后翼子板，再看尾翼和后盖之间的空隙。','Notice the broad rear fenders and the gap between the spoiler and rear deck.'),
+            ('保留前后两排座椅。沿座舱两侧向后看，能找到侧进气口的位置。','Two rows of seats remain. Follow the outer edges of the cabin back to the side intakes.'),
+            ('金色卡钳夹在制动盘边缘。旋转下方的轮组，观察它与轮辐之间的间距。','The gold caliper straddles the disc. Rotate the 3D wheel to inspect the clearance behind the spokes.')]),
+        ('cup', 'GT3 Cup', '2021', [
+            ('前盖开孔，车头下沿的前唇向前伸出。尾翼在这个角度也很醒目。','Look for the front lid vents, the projecting splitter and the high rear wing.'),
+            ('高位尾翼通过支架固定。对照另外两辆车，看翼面离后盖有多高。','Brackets hold the fixed wing well above the rear deck. Compare its height with both road cars.'),
+            ('沿交叉的防滚架钢管看向驾驶位，后排空间也被纳入防护结构。','Follow the roll cage around the driver and back through the space occupied by rear seats in the road cars.'),
+            ('观察轮圈中心的红色锁紧件，再与 Carrera S 的五颗螺栓对照。','Compare the red center lock with the five wheel bolts on the Carrera S.')])
+    ]
+    topics = [
+        ('all','全轮组','Assembly','沿车轴从内向外看，制动盘藏在轮圈内，轮胎包住轮圈。','The brake disc fits inside the rim. The tire wraps around the rim.'),
+        ('caliper','制动卡钳','Caliper','卡钳固定在轮架一侧。踩下制动踏板时，活塞推动摩擦片夹紧旋转的制动盘。','The caliper stays with the wheel carrier. Its pistons press the pads against the spinning disc.'),
+        ('disc','制动盘与轮心','Disc & hub','制动盘随车轮旋转。摩擦片夹住盘面，车轮减速，动能转化为热。','The disc turns with the wheel. Friction at the pads slows it down and converts kinetic energy to heat.'),
+        ('rim','轮圈','Rim','轮辐把轮心与外圈连在一起。换到内侧观察轮圈给卡钳留出的空间。','The spokes connect the hub to the rim. Rotate to the inside to see the space for the caliper.'),
+        ('tire','轮胎','Tire','胎面接触路面，胎侧在负载下弯曲。切换两车，比较胎面花纹。','The tread meets the road and the sidewall flexes under load. Switch cars to compare tread patterns.')
+    ]
+    def toggle(key, value, title, active=False):
+        return f'<button type="button" data-{key}="{value}" aria-pressed="{str(active).lower()}">{title}</button>'
+
+    selectors = ''.join(toggle('angle', key, bi(zh,en), key=='front') for key, zh, en in views)
+    targets = ''.join(toggle('sample',key,label,key=='turbo') for key,label,_,_ in cars[1:])
+    parts = ''.join(toggle('piece', key, bi(zh,en), key=='all') for key, zh, en, *_ in topics)
+    notes = ''.join(f'<p data-info="{k}"{" hidden" if k!="all" else ""}>{bi(zh,en)}</p>' for k, _, _, zh, en in topics)
+    cards = []
+    for key,model,year,captions in cars:
+        desc = ''.join(f'<span data-caption="{v}"{" hidden" if v!="front" else ""}>{pair(text)}</span>'
+                       for (v,_,_),text in zip(views,captions,strict=True))
+        cards.append(f"""<article class="detail-card">
+        <header><h3>911 {model}</h3><small>{year}</small></header>
+        <button type="button" data-car="{key}" aria-haspopup="dialog">
+          <img src="compare/{key}-front.webp" width="1280" height="760" loading="lazy" decoding="async" alt="911 {model}">
+          <span class="expand-icon" aria-hidden="true">⤢</span>
+        </button>
+        <p>{desc}</p>
+      </article>""")
+    close = f'<button type="button" class="close-detail" data-close>{bi("关闭","Close")} <span aria-hidden="true">×</span></button>'
+    return f"""
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="detail-head">
+      <div><p class="kicker">992 &nbsp; / &nbsp; {bi('车型对照','Model comparison')}</p>
+        <h2 id="compare-title">{bi('三款 911 并排看','Three takes on the 911')}</h2>
+      </div>
+      <div class="detail-switch" role="group" aria-label="视角 / View">{selectors}</div>
+    </div>
+    <div class="detail-grid">{''.join(cards)}</div>
+    <div class="detail-wheel">
+      <div><h3>{bi('拆开左后轮','Inside the left rear wheel')}</h3>
+        <p>{bi('选择一辆车，旋转轮组，分离轮胎、轮圈和制动部件。','Choose a car, rotate its wheel and separate the tire, rim and brakes.')}</p>
+      </div>
+      <div class="detail-launch">
+        <button type="button" data-load="turbo" aria-haspopup="dialog">{CUBE} Turbo S <span>3D ↗</span></button>
+        <button type="button" data-load="cup" aria-haspopup="dialog">{CUBE} GT3 Cup <span>3D ↗</span></button>
+      </div>
+    </div>
+    <div class="detail-focus">
+      <strong>{bi('Carrera S 局部特写','Carrera S close-ups')}</strong>
+      {a('911-lab/index.html#part=tire&detail=solo',bi('胎纹与规格','Tread and markings')+ARROW)}
+      {a('911-lab/index.html#part=seatBack&detail=solo',bi('座椅靠背','Seat backrest')+ARROW)}
+    </div>
+    <p class="detail-credit">{bi('点击车图可放大。三车按同一视角渲染，配色为示意，画面比例和拆分间距已调整。','Select an image to enlarge it. The views share a camera angle. Colors are illustrative and scale and spacing vary.')}</p>
+    <dialog id="detail-photo" aria-labelledby="detail-name">
+      <div class="detail-bar"><h3 id="detail-name"></h3>{close}</div>
+      <img width="1280" height="760" alt="">
+      <div class="detail-bar"><button type="button" data-prev>← {bi('上一辆','Previous')}</button>
+        <button type="button" data-next>{bi('下一辆','Next')} →</button></div>
+    </dialog>
+    <dialog id="detail-viewer" aria-labelledby="wheel-title">
+      <div class="detail-bar">
+        <h3 id="wheel-title">{bi('左后轮拆解','Left rear wheel')}</h3>
+        <div class="detail-switch">{targets}</div>{close}
+      </div>
+      <div class="wheel-display">
+        <div class="wheel-stage">
+          <div class="wheel-canvas" tabindex="0" role="group" aria-label="方向键旋转，加减键缩放 / Arrow keys rotate, plus and minus zoom"></div>
+          <p role="status" data-wait>{bi('正在加载轮组…','Loading wheel…')}</p>
+          <div data-failed hidden role="status"><img alt="">
+            <p>{bi('三维暂不可用，先看拆分图。','3D is unavailable. Showing the exploded view.')}</p>
+            <button type="button" data-retry>{bi('重试','Retry')}</button>
+          </div>
+        </div>
+        <aside>
+          <div class="detail-switch">{parts}</div>
+          <div class="wheel-notes" aria-live="polite">{notes}</div>
+        </aside>
+      </div>
+      <div class="detail-bar wheel-control">
+        <button type="button" data-fit>{bi('合拢','Assemble')}</button>
+        <label><span>{bi('拆分','Spread')}</span><input type="range" min="0" max="100" value="100"><output>100%</output></label>
+        <button type="button" data-reset>{bi('复位','Reset')}</button>
+      </div>
+      <p class="wheel-tips">{bi('拖动旋转，滚轮或双指缩放。选择「全轮组」调节拆分距离。','Drag to rotate. Scroll or pinch to zoom. Select Assembly to adjust the spacing.')}</p>
+    </dialog>
   </section>"""
 
 
@@ -419,7 +526,11 @@ def porsche():
                 article = article.replace('<aside class="sidebar">', '<aside class="sidebar">\n      '+cover_link)
             intro = head(('保时捷 911 整车构造与原理图解','Porsche 911 · Engineering and components'),
                 '以北美 2020 年款 911 Carrera S Coupé 为案例，图解七大系统、水平对置发动机与座舱。','topic porsche',P)
-            existing = (intro + topic_top(P) + chapter_cards(P) + '\n' + article + '\n' +
+            intro = intro.replace('</head>', """  <link rel="stylesheet" href="compare/detail.css">
+  <script type="importmap">{"imports":{"three":"./911-lab/vendor/three.module.min.js"}}</script>
+  <script defer src="compare/detail.js"></script>
+</head>""")
+            existing = (intro + topic_top(P) + compare_911() + chapter_cards(P) + '\n' + article + '\n' +
                         more_models(P) + '\n' + footer(bi('保时捷 911 整车图解','Porsche 911 illustrated'),True))
         put(file,existing)
 

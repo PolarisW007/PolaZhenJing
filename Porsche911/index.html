@@ -18,6 +18,9 @@
   <script defer src="../AutoIndustry/assets/reader.js"></script>
   <script defer src="reading-map.js"></script>
   <script defer src="../AutoIndustry/assets/workshop.js"></script>
+  <link rel="stylesheet" href="compare/detail.css">
+  <script type="importmap">{"imports":{"three":"./911-lab/vendor/three.module.min.js"}}</script>
+  <script defer src="compare/detail.js"></script>
 </head>
 <body class="atlas topic porsche">
 <a class="skip-link" href="#main-content">跳到正文</a>
@@ -30,7 +33,7 @@
     <h1><span data-ai-lang="zh" lang="zh-CN">保时捷 911</span><span data-ai-lang="en" lang="en">Porsche 911</span></h1>
     <div class="topic-variant"><strong>992.1</strong> <span><span data-ai-lang="zh" lang="zh-CN">2020 年款美规 Carrera S Coupé</span><span data-ai-lang="en" lang="en">2020 US Carrera S Coupé</span></span></div>
     <div class="topic-actions">
-      <a class="" href="#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统图解</span><span data-ai-lang="en" lang="en">Systems</span><span aria-hidden="true">↓</span></a><a class="specs-link" href="911-specs.html"><span data-ai-lang="zh" lang="zh-CN">双语参数手册</span><span data-ai-lang="en" lang="en">Specs &amp; audio</span><span aria-hidden="true">↗</span></a>
+      <a class="" href="#book-catalog"><span data-ai-lang="zh" lang="zh-CN">系统图解</span><span data-ai-lang="en" lang="en">Systems</span><span aria-hidden="true">↓</span></a><a class="" href="#compare"><span data-ai-lang="zh" lang="zh-CN">车型对照</span><span data-ai-lang="en" lang="en">Compare</span><span aria-hidden="true">↓</span></a><a class="specs-link" href="911-specs.html"><span data-ai-lang="zh" lang="zh-CN">双语参数手册</span><span data-ai-lang="en" lang="en">Specs &amp; audio</span><span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <section class="workshop" id="workshop" aria-labelledby="workshop-title">
@@ -43,6 +46,83 @@
     </nav>
     <div class="workshop-stage"><noscript><a class="" href="911-lab/index.html"><span data-ai-lang="zh" lang="zh-CN">单独打开三维工坊</span><span data-ai-lang="en" lang="en">Open the workshop</span></a></noscript></div>
     <nav class="workshop-foot" aria-label="图解与章节"></nav>
+  </section>
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="detail-head">
+      <div><p class="kicker">992 &nbsp; / &nbsp; <span data-ai-lang="zh" lang="zh-CN">车型对照</span><span data-ai-lang="en" lang="en">Model comparison</span></p>
+        <h2 id="compare-title"><span data-ai-lang="zh" lang="zh-CN">三款 911 并排看</span><span data-ai-lang="en" lang="en">Three takes on the 911</span></h2>
+      </div>
+      <div class="detail-switch" role="group" aria-label="视角 / View"><button type="button" data-angle="front" aria-pressed="true"><span data-ai-lang="zh" lang="zh-CN">前侧</span><span data-ai-lang="en" lang="en">Front</span></button><button type="button" data-angle="back" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">后侧</span><span data-ai-lang="en" lang="en">Rear</span></button><button type="button" data-angle="open" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">座舱</span><span data-ai-lang="en" lang="en">Cabin</span></button><button type="button" data-angle="separate" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">拆轮</span><span data-ai-lang="en" lang="en">Wheels</span></button></div>
+    </div>
+    <div class="detail-grid"><article class="detail-card">
+        <header><h3>911 Carrera S</h3><small>2020</small></header>
+        <button type="button" data-car="carrera" aria-haspopup="dialog">
+          <img src="compare/carrera-front.webp" width="1280" height="760" loading="lazy" decoding="async" alt="911 Carrera S">
+          <span class="expand-icon" aria-hidden="true">⤢</span>
+        </button>
+        <p><span data-caption="front"><span data-ai-lang="zh" lang="zh-CN">从圆灯沿翼子板看到车门，后轮拱前的侧面平滑连贯。</span><span data-ai-lang="en" lang="en">Trace the front fender past the door. The flank flows smoothly into the rear arch.</span></span><span data-caption="back" hidden><span data-ai-lang="zh" lang="zh-CN">尾部看升降式扰流板收起后，如何与后盖连成一体。</span><span data-ai-lang="en" lang="en">The retractable spoiler sits flush with the rear deck when stowed.</span></span><span data-caption="open" hidden><span data-ai-lang="zh" lang="zh-CN">前排两张独立座椅之间是中央通道，后方还有两张小座椅。</span><span data-ai-lang="en" lang="en">A console separates the front seats. Two smaller seats sit behind them.</span></span><span data-caption="separate" hidden><span data-ai-lang="zh" lang="zh-CN">看轮圈中心周围的五颗螺栓。制动机构可在上方工坊单独拆看。</span><span data-ai-lang="en" lang="en">Look for five bolts around the hub. Explore the brakes in the main workshop above.</span></span></p>
+      </article><article class="detail-card">
+        <header><h3>911 Turbo S</h3><small>2021</small></header>
+        <button type="button" data-car="turbo" aria-haspopup="dialog">
+          <img src="compare/turbo-front.webp" width="1280" height="760" loading="lazy" decoding="async" alt="911 Turbo S">
+          <span class="expand-icon" aria-hidden="true">⤢</span>
+        </button>
+        <p><span data-caption="front"><span data-ai-lang="zh" lang="zh-CN">后轮拱前多了侧进气口。再看前保险杠两侧的进气开口。</span><span data-ai-lang="en" lang="en">An intake appears just ahead of each rear wheel. Compare the openings in the front bumper.</span></span><span data-caption="back" hidden><span data-ai-lang="zh" lang="zh-CN">从车尾看宽大的后翼子板，再看尾翼和后盖之间的空隙。</span><span data-ai-lang="en" lang="en">Notice the broad rear fenders and the gap between the spoiler and rear deck.</span></span><span data-caption="open" hidden><span data-ai-lang="zh" lang="zh-CN">保留前后两排座椅。沿座舱两侧向后看，能找到侧进气口的位置。</span><span data-ai-lang="en" lang="en">Two rows of seats remain. Follow the outer edges of the cabin back to the side intakes.</span></span><span data-caption="separate" hidden><span data-ai-lang="zh" lang="zh-CN">金色卡钳夹在制动盘边缘。旋转下方的轮组，观察它与轮辐之间的间距。</span><span data-ai-lang="en" lang="en">The gold caliper straddles the disc. Rotate the 3D wheel to inspect the clearance behind the spokes.</span></span></p>
+      </article><article class="detail-card">
+        <header><h3>911 GT3 Cup</h3><small>2021</small></header>
+        <button type="button" data-car="cup" aria-haspopup="dialog">
+          <img src="compare/cup-front.webp" width="1280" height="760" loading="lazy" decoding="async" alt="911 GT3 Cup">
+          <span class="expand-icon" aria-hidden="true">⤢</span>
+        </button>
+        <p><span data-caption="front"><span data-ai-lang="zh" lang="zh-CN">前盖开孔，车头下沿的前唇向前伸出。尾翼在这个角度也很醒目。</span><span data-ai-lang="en" lang="en">Look for the front lid vents, the projecting splitter and the high rear wing.</span></span><span data-caption="back" hidden><span data-ai-lang="zh" lang="zh-CN">高位尾翼通过支架固定。对照另外两辆车，看翼面离后盖有多高。</span><span data-ai-lang="en" lang="en">Brackets hold the fixed wing well above the rear deck. Compare its height with both road cars.</span></span><span data-caption="open" hidden><span data-ai-lang="zh" lang="zh-CN">沿交叉的防滚架钢管看向驾驶位，后排空间也被纳入防护结构。</span><span data-ai-lang="en" lang="en">Follow the roll cage around the driver and back through the space occupied by rear seats in the road cars.</span></span><span data-caption="separate" hidden><span data-ai-lang="zh" lang="zh-CN">观察轮圈中心的红色锁紧件，再与 Carrera S 的五颗螺栓对照。</span><span data-ai-lang="en" lang="en">Compare the red center lock with the five wheel bolts on the Carrera S.</span></span></p>
+      </article></div>
+    <div class="detail-wheel">
+      <div><h3><span data-ai-lang="zh" lang="zh-CN">拆开左后轮</span><span data-ai-lang="en" lang="en">Inside the left rear wheel</span></h3>
+        <p><span data-ai-lang="zh" lang="zh-CN">选择一辆车，旋转轮组，分离轮胎、轮圈和制动部件。</span><span data-ai-lang="en" lang="en">Choose a car, rotate its wheel and separate the tire, rim and brakes.</span></p>
+      </div>
+      <div class="detail-launch">
+        <button type="button" data-load="turbo" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg> Turbo S <span>3D ↗</span></button>
+        <button type="button" data-load="cup" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg> GT3 Cup <span>3D ↗</span></button>
+      </div>
+    </div>
+    <div class="detail-focus">
+      <strong><span data-ai-lang="zh" lang="zh-CN">Carrera S 局部特写</span><span data-ai-lang="en" lang="en">Carrera S close-ups</span></strong>
+      <a class="" href="911-lab/index.html#part=tire&amp;detail=solo"><span data-ai-lang="zh" lang="zh-CN">胎纹与规格</span><span data-ai-lang="en" lang="en">Tread and markings</span><span aria-hidden="true">↗</span></a>
+      <a class="" href="911-lab/index.html#part=seatBack&amp;detail=solo"><span data-ai-lang="zh" lang="zh-CN">座椅靠背</span><span data-ai-lang="en" lang="en">Seat backrest</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="detail-credit"><span data-ai-lang="zh" lang="zh-CN">点击车图可放大。三车按同一视角渲染，配色为示意，画面比例和拆分间距已调整。</span><span data-ai-lang="en" lang="en">Select an image to enlarge it. The views share a camera angle. Colors are illustrative and scale and spacing vary.</span></p>
+    <dialog id="detail-photo" aria-labelledby="detail-name">
+      <div class="detail-bar"><h3 id="detail-name"></h3><button type="button" class="close-detail" data-close><span data-ai-lang="zh" lang="zh-CN">关闭</span><span data-ai-lang="en" lang="en">Close</span> <span aria-hidden="true">×</span></button></div>
+      <img width="1280" height="760" alt="">
+      <div class="detail-bar"><button type="button" data-prev>← <span data-ai-lang="zh" lang="zh-CN">上一辆</span><span data-ai-lang="en" lang="en">Previous</span></button>
+        <button type="button" data-next><span data-ai-lang="zh" lang="zh-CN">下一辆</span><span data-ai-lang="en" lang="en">Next</span> →</button></div>
+    </dialog>
+    <dialog id="detail-viewer" aria-labelledby="wheel-title">
+      <div class="detail-bar">
+        <h3 id="wheel-title"><span data-ai-lang="zh" lang="zh-CN">左后轮拆解</span><span data-ai-lang="en" lang="en">Left rear wheel</span></h3>
+        <div class="detail-switch"><button type="button" data-sample="turbo" aria-pressed="true">Turbo S</button><button type="button" data-sample="cup" aria-pressed="false">GT3 Cup</button></div><button type="button" class="close-detail" data-close><span data-ai-lang="zh" lang="zh-CN">关闭</span><span data-ai-lang="en" lang="en">Close</span> <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="wheel-display">
+        <div class="wheel-stage">
+          <div class="wheel-canvas" tabindex="0" role="group" aria-label="方向键旋转，加减键缩放 / Arrow keys rotate, plus and minus zoom"></div>
+          <p role="status" data-wait><span data-ai-lang="zh" lang="zh-CN">正在加载轮组…</span><span data-ai-lang="en" lang="en">Loading wheel…</span></p>
+          <div data-failed hidden role="status"><img alt="">
+            <p><span data-ai-lang="zh" lang="zh-CN">三维暂不可用，先看拆分图。</span><span data-ai-lang="en" lang="en">3D is unavailable. Showing the exploded view.</span></p>
+            <button type="button" data-retry><span data-ai-lang="zh" lang="zh-CN">重试</span><span data-ai-lang="en" lang="en">Retry</span></button>
+          </div>
+        </div>
+        <aside>
+          <div class="detail-switch"><button type="button" data-piece="all" aria-pressed="true"><span data-ai-lang="zh" lang="zh-CN">全轮组</span><span data-ai-lang="en" lang="en">Assembly</span></button><button type="button" data-piece="caliper" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">制动卡钳</span><span data-ai-lang="en" lang="en">Caliper</span></button><button type="button" data-piece="disc" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">制动盘与轮心</span><span data-ai-lang="en" lang="en">Disc &amp; hub</span></button><button type="button" data-piece="rim" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">轮圈</span><span data-ai-lang="en" lang="en">Rim</span></button><button type="button" data-piece="tire" aria-pressed="false"><span data-ai-lang="zh" lang="zh-CN">轮胎</span><span data-ai-lang="en" lang="en">Tire</span></button></div>
+          <div class="wheel-notes" aria-live="polite"><p data-info="all"><span data-ai-lang="zh" lang="zh-CN">沿车轴从内向外看，制动盘藏在轮圈内，轮胎包住轮圈。</span><span data-ai-lang="en" lang="en">The brake disc fits inside the rim. The tire wraps around the rim.</span></p><p data-info="caliper" hidden><span data-ai-lang="zh" lang="zh-CN">卡钳固定在轮架一侧。踩下制动踏板时，活塞推动摩擦片夹紧旋转的制动盘。</span><span data-ai-lang="en" lang="en">The caliper stays with the wheel carrier. Its pistons press the pads against the spinning disc.</span></p><p data-info="disc" hidden><span data-ai-lang="zh" lang="zh-CN">制动盘随车轮旋转。摩擦片夹住盘面，车轮减速，动能转化为热。</span><span data-ai-lang="en" lang="en">The disc turns with the wheel. Friction at the pads slows it down and converts kinetic energy to heat.</span></p><p data-info="rim" hidden><span data-ai-lang="zh" lang="zh-CN">轮辐把轮心与外圈连在一起。换到内侧观察轮圈给卡钳留出的空间。</span><span data-ai-lang="en" lang="en">The spokes connect the hub to the rim. Rotate to the inside to see the space for the caliper.</span></p><p data-info="tire" hidden><span data-ai-lang="zh" lang="zh-CN">胎面接触路面，胎侧在负载下弯曲。切换两车，比较胎面花纹。</span><span data-ai-lang="en" lang="en">The tread meets the road and the sidewall flexes under load. Switch cars to compare tread patterns.</span></p></div>
+        </aside>
+      </div>
+      <div class="detail-bar wheel-control">
+        <button type="button" data-fit><span data-ai-lang="zh" lang="zh-CN">合拢</span><span data-ai-lang="en" lang="en">Assemble</span></button>
+        <label><span><span data-ai-lang="zh" lang="zh-CN">拆分</span><span data-ai-lang="en" lang="en">Spread</span></span><input type="range" min="0" max="100" value="100"><output>100%</output></label>
+        <button type="button" data-reset><span data-ai-lang="zh" lang="zh-CN">复位</span><span data-ai-lang="en" lang="en">Reset</span></button>
+      </div>
+      <p class="wheel-tips"><span data-ai-lang="zh" lang="zh-CN">拖动旋转，滚轮或双指缩放。选择「全轮组」调节拆分距离。</span><span data-ai-lang="en" lang="en">Drag to rotate. Scroll or pinch to zoom. Select Assembly to adjust the spacing.</span></p>
+    </dialog>
   </section>
   <section class="catalog-block" aria-labelledby="book-catalog">
     <div class="chart-head" id="book-catalog">

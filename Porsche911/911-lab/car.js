@@ -9,9 +9,41 @@ export const V=(...x)=>new T.Vector3(...x), PI=Math.PI,clip=(x,a=0,b=1)=>Math.ma
 export const family={
  hood:'crest',door:'doorGrip window windowSeal mirror mirrorTrim mirrorStem mirrorGlass doorCard doorRest insideGrip doorPocket windowSwitch doorSpeaker doorHinge doorBeam doorLatch regulator windowMotor woofer',lampLens:'lampHousing projector projectorCup dayLightCup dayLight frontSignal lampBezel',tailBar:'stopLight tailCasing reflector stopCenter',frontBumper:'intakeMesh airInlet airSlat marker',deck:'deckSlats spoiler spoilerArm',rim:'wheelCap wheelBolt wheelCrest valveStem tire tpms',battery:'fuseBox mainWire',radiator:'fan supply returnPipe tankCool thermostat',compressor:'acLines condenser expansion climate blower evap heater duct',brakePedal:'booster master brakeLine abs',steeringWheel:'wheelAirbag wheelHorn handCrest wheelSpoke wheelKey paddle driveMode',dash:'dashTrim cluster pcm dashSwitch passengerBox passengerCup vent switchKey',cluster:'tach tachNeedle',console:'pdkSelector parkSwitch climatePanel mediaKnob centralCup armrest',caliper:'rotor pad padBack pistonBrake',steerRack:'eps tieRod steerShaft rackBar',turbo:'impeller turbine wastegate',seatBase:'seatBack seatHead seatBolster seatTrack seatHeater seatControl buckle belt'
 }
+// The shell stores vertices in car coordinates. Shade those rest positions so
+// the same pattern stays on the part as it moves or swaps to its fine geometry.
+const rubber=/* glsl */`
+ bool frontTire=grainPoint.x<0.;
+ vec2 axle=frontTire?vec2(-1.225,.33975):vec2(1.225,.3582);
+ vec2 local=grainPoint.xy-axle;
+ float radius=length(local), width=abs(grainPoint.z)-(frontTire?.7945:.7785);
+ float crown=axle.y-radius;
+ float radiusAtLabel=frontTire?.292:.307;
+ float theta=atan(local.x*sign(grainPoint.z),local.y)/6.2831853;
+ float lateral=abs(width)/(frontTire?.0925:.1225);
+ float turn=theta*62.+.36*lateral+.18*step(0.,width);
+ float grooves=abs(fract(turn)-.5);
+ float clarity=1.-smoothstep(.002,.009,length(fwidth(grainPoint)));
+ float edge=(1.-smoothstep(.03,.105,grooves))*smoothstep(.1,.3,lateral);
+ float cuts=edge*(1.-smoothstep(.001,.009,crown))*clarity;
+ float band=radius-radiusAtLabel;
+ float side=step(.1,width)*(1.-smoothstep(.02,.027,abs(band)));
+ float ridge=1.-smoothstep(.00035,.00165,abs(abs(band)-.019));
+ float relief=side*ridge*.54;
+ diffuseColor.rgb*=1.+relief-.74*cuts;
+ roughnessFactor+=.12*cuts-.22*relief;
+`
+const upholstery=/* glsl */`
+ vec2 panel=vec2(grainPoint.x+grainPoint.y,grainPoint.z)/.005;
+ panel.y+=.5*mod(floor(panel.x),2.);
+ float hole=1.-smoothstep(.125,.24,length(fract(panel)-.5));
+ float fabric=1.-smoothstep(.001,.0038,length(fwidth(grainPoint)));
+ diffuseColor.rgb*=1.-.81*hole*fabric;
+ roughnessFactor+=.11*hole*fabric;
+`
 function grain(mat,kind){
  mat.customProgramCacheKey=()=>kind
  mat.onBeforeCompile=shader=>{
+  const tire=kind==='tyre'
   shader.vertexShader='varying vec3 grainPoint;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n grainPoint=position;')
   shader.fragmentShader='varying vec3 grainPoint;\n'+shader.fragmentShader.replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>
    vec3 cells=fract(floor(grainPoint*741.)*.1031);
@@ -20,7 +52,7 @@ function grain(mat,kind){
    float sharp=1.-smoothstep(.00055,.0025,length(fwidth(grainPoint)));
    roughnessFactor+=fleck*.32*sharp;
    diffuseColor.rgb*=1.+fleck*.38*sharp;
-  `)
+  `+(tire?rubber:kind==='seatPanel'?upholstery:''))
  }
 }
 const aliases={}
@@ -71,7 +103,7 @@ export async function createCar(detail=1,automatic=true){
   }else if(kind==='tyre'){mat.roughness=.676;mat.color.set(0x202226)}
   else if(kind==='alloy'){mat.color.set(0xc2c7cc);mat.metalness=.73;mat.roughness=.245}
   if(kind==='tyre')mat.color.setHex(0x3b3e42)
-  if(kind==='leather'||kind==='suede'||kind==='tyre'||kind==='seam'){
+  if(['leather','suede','tyre','seam','seatPanel','seatHide','hide'].includes(kind)){
    mat.roughness=kind==='tyre'?.76:kind==='suede'?.86:.61;mat.metalness=.042
    if(detail&&kind!=='seam')grain(mat,kind)
   }

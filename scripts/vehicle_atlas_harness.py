@@ -39,7 +39,8 @@ def check_links():
             count += 1
     for v in MODELS:
         doc = chapters[ROOT/v.folder/'index.html']
-        assert doc.select_one('main > #workshop + .catalog-block')
+        middle = '#compare + ' if v is P else ''
+        assert doc.select_one(f'main > #workshop + {middle}.catalog-block')
         assert doc.select_one('.workshop-open')['href'] == v.lab+'/index.html'
         assert [n['data-system'] for n in doc.select('[data-system]')] == [s.key for s in SYSTEMS]
     portal = chapters[HOME/'index.html']

@@ -49,6 +49,13 @@ def main():
             """)
             stream.write(code)
             stream.write(b"\n})();\n")
+        wheel = Path(directory) / 'wheel.js'
+        subprocess.run([
+            str(Path(args.esbuild).resolve()), '../compare/wheel.js', '--bundle', '--format=iife',
+            '--global-name=polaWheel', '--target=es2022', '--minify', '--legal-comments=inline',
+            '--alias:three=./vendor/three.module.min.js', '--outfile='+str(wheel)
+        ], cwd=LAB, check=True)
+        wheel.replace(output.parent / wheel.name)
         stage.replace(output)
     print(f"Local workshop ready, {output.stat().st_size:,} bytes")
 
